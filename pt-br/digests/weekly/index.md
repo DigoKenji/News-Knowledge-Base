@@ -1,3 +1,4 @@
 # Resumos semanais
 
+- [2026-W48](/pt-br/digests/weekly/2026-W48.md) — 23–29 nov: limites de agentes em produção aplicados em código, conhecimento autoritativo para agentes, verificar o verificador. 35 notas
 - [2026-W47](/pt-br/digests/weekly/2026-W47.md) — 16–22 nov: decisões tipadas e baratas na frente de LLMs, regras em código de harness, modernização orientada a capacidades. 97 notas
