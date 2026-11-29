@@ -16,6 +16,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Design pattern](/concepts/software-engineering/design-pattern.md) — core · **draft**
 - [Technical debt](/concepts/software-engineering/technical-debt.md) — core · **draft**
 - ↗ [Domain-driven design (DDD)](/concepts/architecture/domain-driven-design.md) — home: Architecture
+- [Blast radius](/concepts/software-engineering/blast-radius.md) — **draft**
 
 ## Testing
 

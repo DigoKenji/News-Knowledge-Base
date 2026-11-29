@@ -54,6 +54,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Speculative decoding](/concepts/ai-ml/speculative-decoding.md)
 - [Structured decision model](/concepts/ai-ml/structured-decision-model.md)
 - [Hallucination](/concepts/ai-ml/hallucination.md) — **draft**
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md) — **draft**
 
 ## Retrieval and RAG
 
@@ -77,6 +78,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - ↗ [Indirect prompt injection](/concepts/security/indirect-prompt-injection.md) — home: Cybersecurity
 - ↗ [Memory poisoning](/concepts/security/memory-poisoning.md) — home: Cybersecurity
 - ↗ [Sandboxed Execution](/concepts/security/sandboxed-execution.md) — home: Cybersecurity
+- [Turn detection](/concepts/ai-ml/turn-detection.md) — **draft**
 
 ## Evaluation
 

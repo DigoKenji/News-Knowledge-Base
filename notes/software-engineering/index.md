@@ -1,5 +1,7 @@
 # Notes — Software Engineering Practice
 
+- [Three LLM inflection points in twelve months](/notes/software-engineering/2026-11-29-three-llm-inflection-points-in-twelve-months.md) — Coding agents passed three inflection points in a year, and Fable-class frontier models now set the baseline for what to expect.
+- [Netflix Builds Quasar to Measure the Blast Radius of Library API Changes](/notes/software-engineering/2026-11-29-netflix-builds-quasar-to-measure-the-blast-radius-of-library.md) — Netflix's Quasar maps library API changes to actual consumer repositories, but missing references never prove an API is unused.
 - [The Best Developer Is No Longer the One Who Writes the Best Code](/notes/software-engineering/2026-11-27-the-best-developer-is-no-longer-the-one-who-writes-the-best.md) — Spec-driven development shifts developer value from coding speed to precise intent and rigorous verification, raising the bar.
 - [15 self-hosted apps that quietly replaced my paid subscriptions](/notes/software-engineering/2026-11-26-15-self-hosted-apps-that-quietly-replaced-my-paid-subscripti.md) — Fifteen self-hosted apps on one small box can replace most paid subscriptions, but only if you accept running and backing up the server.
 - [After waterfall, agile, and DevOps — Anthropic’s AI-Native SDLC playbook](/notes/software-engineering/2026-11-25-after-waterfall-agile-and-devops-anthropics-ai-native-sdlc-p.md) — AI-native SDLC replaces handoff meetings with versioned artifacts and write-time governance, since faster coding alone leaves the pipeline slow.

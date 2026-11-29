@@ -1,5 +1,7 @@
 # Notes — AI/ML Engineering
 
+- [The American DeepSeek Is Here, and It Just Beat Opus 5 on a Viral Test](/notes/ai-ml/2026-11-29-the-american-deepseek-is-here-and-it-just-beat-opus-5-on-a-v.md) — Reflection AI's open Beam roughly matches China's last-generation open models, and its real case is efficiency rather than leadership.
+- [20 Open-Source Projects for AI Agents In Production](/notes/ai-ml/2026-11-29-20-open-source-projects-for-ai-agents-in-production.md) — Production agents need explicit boundaries for permissions, state, isolation, evaluation and spending, not just a better model.
 - [OKF + RAG: The Ultimate AI Agent Architecture](/notes/ai-ml/2026-11-28-okf-rag-the-ultimate-ai-agent-architecture.md) — Curated Markdown knowledge plus RAG search gives agents deterministic facts and broad reach, avoiding hallucinated answers on critical data.
 - [10 Upcoming AI Projects in 2027 That Could Change the Future of Technology](/notes/ai-ml/2026-11-27-10-upcoming-ai-projects-in-2027-that-could-change-the-future.md) — AI is shifting from answering questions toward acting in digital and physical worlds, and reliability is the hard part.
 - [15 Open Source Projects for AI Agents in Production](/notes/ai-ml/2026-11-26-15-open-source-projects-for-ai-agents-in-production.md) — Choose production agent tools by the job each component performs, and separate named deployments from mere vendor claims.

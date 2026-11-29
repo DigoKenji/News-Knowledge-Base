@@ -1,5 +1,8 @@
 # Log
 
+## 2026-11-29
+- **Creation:** Daily run (theme day: software-engineering): 5 notes (1 architecture-lane pick from Architecture & Governance Magazine on enterprise architecture models for AI agents, 2 software-engineering theme picks: Simon Willison on three LLM inflection points and InfoQ on Netflix Quasar measuring the blast radius of library API changes, 2 Medium deep dives from the PC run on Reflection AI's Beam and open-source infrastructure for production agents), 3 draft concepts (blast radius, open-weight model, turn detection), 3 foundation candidates, digest /digests/daily/2026-11-29.md. Inbox empty; PC queue at 8, no refill; no Fetched Medium rows left waiting.
+
 ## 2026-11-28
 - **Creation:** Daily run (theme day: security): 5 notes (1 architecture-lane MIT SMR Brasil item on high-reliability organizations, 2 security theme picks: OpenAI and Cisco's Shirudo and an arXiv paper on validating re-identification tests under the EDPB anonymisation guidelines, 2 Medium deep dives from the PC run on ontologies/semantic layers and OKF + RAG), 5 draft concepts (hallucination, human-in-the-loop, ontology, differential privacy, membership inference), 6 foundation candidates, digest /digests/daily/2026-11-28.md. Inbox empty; PC queue at 8, no refill; 2 Fetched Medium rows wait for the next days.
 

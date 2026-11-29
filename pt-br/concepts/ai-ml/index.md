@@ -54,6 +54,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Decodificação especulativa](/pt-br/concepts/ai-ml/speculative-decoding.md)
 - [Modelo de decisão estruturado](/pt-br/concepts/ai-ml/structured-decision-model.md)
 - [Alucinação](/pt-br/concepts/ai-ml/hallucination.md) — **rascunho**
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md) — **rascunho**
 
 ## Recuperação e RAG
 
@@ -77,6 +78,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Prompt injection indireta](/pt-br/concepts/security/indirect-prompt-injection.md) — origem: Cibersegurança
 - ↗ [Envenenamento de memória](/pt-br/concepts/security/memory-poisoning.md) — origem: Cibersegurança
 - ↗ [Execução em Sandbox](/pt-br/concepts/security/sandboxed-execution.md) — origem: Cibersegurança
+- [Detecção de turno](/pt-br/concepts/ai-ml/turn-detection.md) — **rascunho**
 
 ## Avaliação
 

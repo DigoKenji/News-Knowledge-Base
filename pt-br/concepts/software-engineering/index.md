@@ -16,6 +16,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Padrão de projeto (design pattern)](/pt-br/concepts/software-engineering/design-pattern.md) — core · **rascunho**
 - [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md) — core · **rascunho**
 - ↗ [Domain-driven design (DDD)](/pt-br/concepts/architecture/domain-driven-design.md) — origem: Arquitetura
+- [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md) — **rascunho**
 
 ## Testes
 

@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md) — Enterprise architecture should move from comprehensive modelling toward connected context, provisioned by task for both people and AI agents.
 - [Ontologies, Knowledge Graphs, and a Semantic Layer: The Architecture That Makes AI Stop Guessing](/notes/architecture/2026-11-28-ontologies-knowledge-graphs-and-a-semantic-layer-the-archite.md) — Correct AI answers in structured domains need an ontology for meaning, a knowledge graph for facts and an orchestration layer to validate both before generation.
 - [À procura da HRO, a organização muito confiável (em que pesem os paradoxos)](/notes/architecture/2026-11-28-a-procura-da-hro-a-organizacao-muito-confiavel-em-que-pesem.md) — Governance meant to keep humans in AI-assisted threat detection can quietly erode the frontline judgment reliable detection depends on.
 - [Como construir IA apesar do paradoxo da base inacabada](/notes/architecture/2026-11-27-como-construir-ia-apesar-do-paradoxo-da-base-inacabada.md) — Generative AI is not yet a mature platform, so firms should invest in learning, complementary assets and organizational capability that survive architectural change.

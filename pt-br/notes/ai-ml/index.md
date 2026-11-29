@@ -1,5 +1,7 @@
 # Notas — Engenharia de AI/ML
 
+- [The American DeepSeek Is Here, and It Just Beat Opus 5 on a Viral Test](/pt-br/notes/ai-ml/2026-11-29-the-american-deepseek-is-here-and-it-just-beat-opus-5-on-a-v.md) — O Beam aberto da Reflection AI aproximadamente se equipara aos modelos abertos chineses da geração anterior, e seu verdadeiro argumento é a eficiência, não a liderança.
+- [20 Open-Source Projects for AI Agents In Production](/pt-br/notes/ai-ml/2026-11-29-20-open-source-projects-for-ai-agents-in-production.md) — Agentes em produção precisam de limites explícitos para permissões, estado, isolamento, avaliação e gastos, e não apenas de um modelo melhor.
 - [OKF + RAG: The Ultimate AI Agent Architecture](/pt-br/notes/ai-ml/2026-11-28-okf-rag-the-ultimate-ai-agent-architecture.md) — Conhecimento curado em Markdown somado à busca RAG dá aos agentes fatos determinísticos e amplo alcance, evitando respostas alucinadas em dados críticos.
 - [10 Próximos Projetos de IA em 2027 que Podem Mudar o Futuro da Tecnologia](/pt-br/notes/ai-ml/2026-11-27-10-upcoming-ai-projects-in-2027-that-could-change-the-future.md) — A IA está passando de responder perguntas para agir em mundos digitais e físicos, e a confiabilidade é a parte difícil.
 - [15 projetos open source para agentes de IA em produção](/pt-br/notes/ai-ml/2026-11-26-15-open-source-projects-for-ai-agents-in-production.md) — Escolha ferramentas para agentes em produção pela tarefa que cada componente executa, e separe implantações nomeadas de simples afirmações de fornecedores.
