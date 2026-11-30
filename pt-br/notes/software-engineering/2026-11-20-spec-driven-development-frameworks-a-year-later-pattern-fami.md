@@ -25,6 +25,7 @@ concepts:
 - adr
 - agent-harness
 - llm-as-a-judge
+- spec-driven-development
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -285,3 +286,6 @@ Esta é a sua interpretação, não a do autor. A ordem de decisão do artigo (t
 - Agarwal e coautores (CMU e Google), estudo de 2026 — a distinção entre desvio de implementação e decaimento da especificação e os números de 81,5% e 77,6%.
 - Piloto de revisores de Garg (InfoQ, setembro de 2026) — revocação versus atribuição ao revisar contra uma especificação aprovada.
 - Issues #1246 e #1387 do OpenSpec, conforme citadas no artigo — o problema de deltas sobrepostos e de base desatualizada e a lacuna que ainda resta.
+
+## 🔗 Conceitos
+- [Desenvolvimento orientado a especificação](/pt-br/concepts/software-engineering/spec-driven-development.md)

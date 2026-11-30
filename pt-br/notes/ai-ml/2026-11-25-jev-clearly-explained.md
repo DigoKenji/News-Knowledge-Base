@@ -28,6 +28,8 @@ concepts:
 - inference-tradeoffs
 - model-evaluation
 - logit
+- reinforcement-learning
+- ai-gateway
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -565,3 +567,5 @@ O conselho do autor: não comece reconstruindo um agente em torno de um modelo d
 - [inference-tradeoffs](/pt-br/concepts/ai-ml/inference-tradeoffs.md)
 - [model-evaluation](/pt-br/concepts/ai-ml/model-evaluation.md)
 - [logit](/pt-br/concepts/ai-ml/logit.md)
+- [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
+- [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)

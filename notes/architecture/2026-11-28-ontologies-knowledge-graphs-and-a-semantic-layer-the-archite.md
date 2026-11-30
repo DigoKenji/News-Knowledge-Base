@@ -34,6 +34,8 @@ concepts:
 - context-engineering
 - large-language-model
 - ontology
+- machine-learning
+- hallucination
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -70,7 +72,7 @@ RDF is the fact model. Every statement is a triple of Subject, Predicate and Obj
 POLE+O is a structural framework from law enforcement and intelligence analysis. The four pillars are Person, Object, Location and Event, which the author says most real-world domains reduce to. The "+O" is the ontology layer that gives the pillars formal meaning, for example how a Customer (Person) relates to an Order (Object), and how an Order connects to a Warehouse (Location) through a Shipment (Event). Without the ontology, the author says POLE is "just a filing system"; with it, connections become queryable, inferable and semantically grounded.
 
 ### GraphRAG
-The article uses GraphRAG as the baseline to beat. It reduces hallucination but does not enforce meaning. It is introduced here and examined in section 4.
+The article uses GraphRAG as the baseline to beat. It reduces [hallucination](/concepts/ai-ml/hallucination.md) but does not enforce meaning. It is introduced here and examined in section 4.
 
 ## 1. Ontologies: The Rules Engine for Meaning
 The author stresses that an ontology is not a schema. A schema says which fields exist; an ontology says what things mean. For a product domain, an ontology defines:
@@ -214,7 +216,7 @@ GraphRAG is "a technique", not an architecture, and techniques without structure
 
 "The model is the last step, not the first." The specific framework (LangGraph, LlamaIndex or a custom loop) "matters less than the pattern": something must enforce the semantic contract between user intent and the structured domain before the model generates. Most teams skip that step, and the author says that is where correctness is lost.
 
-The article's topics are listed as: Ontologies · Semantic Layer · AI · Machine Learning · Langgraph.
+The article's topics are listed as: Ontologies · Semantic Layer · AI · [Machine Learning](/concepts/ai-ml/machine-learning.md) · Langgraph.
 
 ## 🧠 Mental models
 ### Meaning, truth and language
@@ -278,3 +280,5 @@ This is your interpretation, not the author's. In an architect's work, this patt
 - [Context engineering](/concepts/ai-ml/context-engineering.md)
 - [Large language model and foundation model](/concepts/ai-ml/large-language-model.md)
 - [Ontology](/concepts/data/ontology.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)
+- [Hallucination](/concepts/ai-ml/hallucination.md)

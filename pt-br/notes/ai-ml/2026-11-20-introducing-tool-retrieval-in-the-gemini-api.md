@@ -21,6 +21,8 @@ published: '2026-11-19'
 domain: ai-ml
 concepts:
 - model-context-protocol
+- embedding
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -211,3 +213,7 @@ Esta é a sua interpretação, não a do autor. O carregamento de ferramentas é
 - Prefix caching — por que um prefixo estável do prompt mantém a computação em cache válida entre turnos.
 - Model Context Protocol (MCP) — o padrão aberto por trás da integração com servidores MCP remotos.
 - Precisão na seleção de ferramentas com catálogos grandes — como o tamanho da lista de candidatas afeta a escolha do modelo.
+
+## 🔗 Conceitos
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

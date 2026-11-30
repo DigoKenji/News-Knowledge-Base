@@ -20,7 +20,9 @@ source_type: blog
 published: '2026-11-17'
 domain: data
 subdomain: data-engineering
-concepts: []
+concepts:
+- agent-memory
+- embedding
 selected_by: forwarded
 content: open
 complete: 'yes'
@@ -224,3 +226,7 @@ Esta é a sua interpretação, não a do autor. Para trabalho de arquitetura, o 
 - Especificação da linguagem openCypher e seu TCK — o kit de conformidade contra o qual a página diz que o Relate é testado.
 - Documentação do Cypher do Neo4j — para comparar com as diferenças que a página diz estarem listadas na sua documentação.
 - Registros de decisões de arquitetura (ADRs) — o rodapé linka os registros de decisão do projeto, que combinam com a sua prática de ADRs.
+
+## 🔗 Conceitos
+- [Memória de agente](/pt-br/concepts/ai-ml/agent-memory.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)

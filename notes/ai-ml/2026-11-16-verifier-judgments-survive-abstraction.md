@@ -25,6 +25,7 @@ subdomain: ai-agents
 concepts:
 - llm-as-a-judge
 - multi-agent-orchestration
+- observability
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d81ffbfd4cd7380001ea9
@@ -36,7 +37,7 @@ notion_url: https://app.notion.com/p/41abaf74172d81ffbfd4cd7380001ea9
 **Authors:** Disha Sheshanarayana, Sai Linisha Reddy Goli (equal contribution)
 **Institution:** Manipal University Jaipur
 **Published:** 13 Nov 2026 (arXiv v1) | **Venue:** Preprint; workshop paper, "Who Verifies the Agents? Toward Reliable Agent Development," NeurIPS 2026
-**Tags:** #agent-evaluation #llm-as-a-judge #verification #observability
+**Tags:** #agent-evaluation #llm-as-a-judge #verification #[observability](/concepts/cloud-infra/observability.md)
 
 ---
 
@@ -147,3 +148,6 @@ The main text has no limitations section. Appendix G states that only three cont
 
 ---
 *Summary generated: 2026-11-16*
+
+## 🔗 Concepts
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)

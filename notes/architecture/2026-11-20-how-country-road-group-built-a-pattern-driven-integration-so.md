@@ -26,6 +26,13 @@ subdomain: software-architecture
 concepts:
 - idempotency
 - saga-pattern
+- serverless
+- infrastructure-as-code
+- spec-driven-development
+- ci-cd
+- dead-letter-queue
+- identity-access-management
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -68,15 +75,15 @@ The goal is to decommission BizTalk 2013 and its unsupported VMware and Broadcom
 SIP consolidates BizTalk, Workato, Apollo and Kafka into one integration solution with one engineering skillset. Fewer tools means fewer runtimes to patch, fewer vendor contracts and fewer kinds of expertise to hire for.
 
 ### Low velocity
-The platform adopts API-first and continuous integration and continuous delivery (CI/CD) practices so that new partner integrations ship faster. Velocity is treated as an architecture concern, not only a delivery-process concern.
+The platform adopts API-first and [continuous integration and continuous delivery](/concepts/software-engineering/ci-cd.md) (CI/CD) practices so that new partner integrations ship faster. Velocity is treated as an architecture concern, not only a delivery-process concern.
 
 ### Security and resiliency risk
-The section sets two rules. Authentication and authorization are standardized across every interface. Dead-letter queues (DLQs) are treated as data stores, because a failed message holds a full copy of a customer payload. DLQs therefore need the same encryption, retention and access controls as the primary channel to stay within data residency and retention requirements.
+The section sets two rules. Authentication and authorization are standardized across every interface. Dead-letter queues (DLQs) are treated as data stores, because a failed message holds a full copy of a customer payload. DLQs therefore need the same [encryption](/concepts/security/encryption.md), retention and access controls as the primary channel to stay within data residency and retention requirements.
 
 > ❌ **Anti-pattern — disposable dead-letter queues:** Treating a DLQ as a temporary holding area with looser controls than the main channel. **Why people do it:** failed messages look like transient debris, and the queue is rarely reviewed. **Consequence:** a failure path leaks customer data outside the controls that protect the primary path. **Fix:** give DLQs the same encryption, retention and access rules as the primary channel, as the article prescribes.
 
 ## SIP architecture overview
-The SIP follows a "Compose on Cloud-Native" strategy. It combines AWS serverless compute (Spring Boot on AWS Lambda, AWS Step Functions and Amazon EventBridge) with Apache Camel on Amazon Elastic Container Service (Amazon ECS) with AWS Fargate for long-running and stateful flows. The architecture has three layers, shown in Figure 1, and traffic flows through a four-lane, pattern-led service bus shown in Figure 2.
+The SIP follows a "Compose on Cloud-Native" strategy. It combines AWS [serverless](/concepts/cloud-infra/serverless.md) compute (Spring Boot on AWS Lambda, AWS Step Functions and Amazon EventBridge) with Apache Camel on Amazon Elastic Container Service (Amazon ECS) with AWS Fargate for long-running and stateful flows. The architecture has three layers, shown in Figure 1, and traffic flows through a four-lane, pattern-led service bus shown in Figure 2.
 
 ### Compose on Cloud-Native
 The strategy chooses the runtime by workload. Serverless compute handles most event processing, and a container runtime with Apache Camel handles flows that run longer or keep state. Each lane routes to the right runtime based on payload characteristics and processing duration.
@@ -114,7 +121,7 @@ This lane handles direct database connectivity for bulk extractions. It routes t
 This lane manages asynchronous flows. External events enter through API Gateway and internal events route through Amazon EventBridge, with Amazon SNS for fan-out broadcasting and Amazon SQS for buffered consumption.
 
 ### Error Management System (EMS)
-Across all four lanes, EMS provides one error-handling layer. Failed transactions route to a dead-letter queue in Amazon SQS. EMS stores the error metadata in DynamoDB and the payload in S3, and every failure carries a correlation ID and a standard JSON error contract. EMS is built on Spring Boot on Lambda, with a `Next.js` front end on AWS Amplify.
+Across all four lanes, EMS provides one error-handling layer. Failed transactions route to a [dead-letter queue](/concepts/backend-systems/dead-letter-queue.md) in Amazon SQS. EMS stores the error metadata in DynamoDB and the payload in S3, and every failure carries a correlation ID and a standard JSON error contract. EMS is built on Spring Boot on Lambda, with a `Next.js` front end on AWS Amplify.
 
 L1 and L2 operators use the EMS dashboard to inspect, modify and resubmit failed transactions idempotently, without developer involvement. New interfaces join EMS automatically through a unique interface ID. The author says this moved CRG from developer-led (L4) recovery to operator-led (L1) first-line resolution.
 
@@ -130,14 +137,14 @@ The section lists four design choices.
 Lambda handles short-duration event processing. Apache Camel on ECS Fargate handles long-running, stateful and large-file flows. The trade-off is that teams run two runtimes and must know which flows belong on each.
 
 ### Reproducible infrastructure
-Every AWS resource is defined in Terraform, so any environment can be rebuilt exactly from code. This fixes configuration drift, a bad change or an accidentally deleted resource, and the same templates can stand up a new environment or Region. Terraform state sits in a versioned, access-controlled S3 bucket. Infrastructure as code rebuilds the platform but not its data, so data is protected separately. DynamoDB point-in-time recovery restores tables, S3 versioning restores objects, and DLQs hold failed messages for redrive. Lambda, SQS, DynamoDB and Step Functions run across multiple Availability Zones by default, so a zone outage needs no redeploy.
+Every AWS resource is defined in Terraform, so any environment can be rebuilt exactly from code. This fixes configuration drift, a bad change or an accidentally deleted resource, and the same templates can stand up a new environment or Region. Terraform state sits in a versioned, access-controlled S3 bucket. [Infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md) rebuilds the platform but not its data, so data is protected separately. DynamoDB point-in-time recovery restores tables, S3 versioning restores objects, and DLQs hold failed messages for redrive. Lambda, SQS, DynamoDB and Step Functions run across multiple Availability Zones by default, so a zone outage needs no redeploy.
 
 ### Amazon EventBridge as canonical event bus
 All inter-pattern communication flows through EventBridge. The bus provides content-based routing, event replay and native integration with over 200 AWS services. Putting every pattern on one bus centralizes routing, but it also makes the bus a shared dependency for the whole platform.
 
 ### Five-layer security
 The five layers are:
-- AWS Identity and Access Management (IAM) least-privilege role-based access control (RBAC).
+- AWS [Identity and Access Management](/concepts/security/identity-access-management.md) (IAM) least-privilege role-based access control (RBAC).
 - AWS WAF with virtual private cloud (VPC) isolation.
 - Data classification from Public through Restricted.
 - TLS 1.2 or later in transit, with AWS Key Management Service (AWS KMS) encryption at rest.
@@ -177,7 +184,7 @@ npx cdk deploy
 - The stub `app.ts` produces no stacks until a construct is declared, which is why a fresh clone synthesizes nothing.
 
 ### Path 2: Let the agents do the selection and configuration
-Open the repository in Kiro or Claude Code and select an agent from the chat input. Kiro, the agentic coding IDE and CLI from AWS, uses spec-driven development to turn natural-language requirements into pattern compositions. Describe the integration requirement in your own terms. The agent selects the construct, writes the declaration into `app.ts` with correct properties, and validates it with `npm run build`, `npm test` and `cdk synth`. Deployment stays with you: the shipped `eip-architect` agent is denied `cdk deploy` and `cdk destroy` by design. When the agent reports the declaration ready, you run the same two commands as Path 1.
+Open the repository in Kiro or Claude Code and select an agent from the chat input. Kiro, the agentic coding IDE and CLI from AWS, uses [spec-driven development](/concepts/software-engineering/spec-driven-development.md) to turn natural-language requirements into pattern compositions. Describe the integration requirement in your own terms. The agent selects the construct, writes the declaration into `app.ts` with correct properties, and validates it with `npm run build`, `npm test` and `cdk synth`. Deployment stays with you: the shipped `eip-architect` agent is denied `cdk deploy` and `cdk destroy` by design. When the agent reports the declaration ready, you run the same two commands as Path 1.
 
 The repository ships two agent skills and two custom agents:
 - `integration-advisor` runs discovery. It asks questions, maps each existing interface to a construct and writes an assessment file, without touching code.
@@ -253,3 +260,12 @@ This is a useful case for an architect deciding whether to keep, replace or re-p
 - Terraform state management and remote backends — how to secure and share the state file that the article keeps in a versioned S3 bucket.
 - Dead-letter queue design and redrive — how to keep failed messages safe and recover them without duplicating side effects.
 - Idempotent consumer design — the property that lets operators resubmit failed transactions safely.
+
+## 🔗 Concepts
+- [Serverless](/concepts/cloud-infra/serverless.md)
+- [Infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md)
+- [Spec-driven development](/concepts/software-engineering/spec-driven-development.md)
+- [Continuous integration and continuous delivery (CI/CD)](/concepts/software-engineering/ci-cd.md)
+- [Dead-letter queue](/concepts/backend-systems/dead-letter-queue.md)
+- [Identity and access management (IAM)](/concepts/security/identity-access-management.md)
+- [Encryption](/concepts/security/encryption.md)

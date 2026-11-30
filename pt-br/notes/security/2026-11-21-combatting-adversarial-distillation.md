@@ -21,6 +21,11 @@ published: '2026-11-20'
 domain: security
 concepts:
 - distillation
+- reinforcement-learning
+- ai-gateway
+- fine-tuning
+- software-engineering
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -181,3 +186,8 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto que trabalha c
 
 ## Conceitos
 - [distillation](/pt-br/concepts/ai-ml/distillation.md)
+- [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
+- [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
+- [Engenharia de software](/pt-br/concepts/software-engineering/software-engineering.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)

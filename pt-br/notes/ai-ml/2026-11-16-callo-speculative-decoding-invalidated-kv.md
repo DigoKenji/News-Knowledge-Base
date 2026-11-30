@@ -29,6 +29,7 @@ concepts:
 - speculative-decoding
 - prefill-decode-disaggregation
 - inference-tradeoffs
+- logit
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d8191acbce9e684f19975
@@ -164,3 +165,6 @@ Nenhuma adicionada; este resumo usa apenas o texto e a bibliografia do artigo.
 
 ---
 *Resumo gerado: 2026-11-16*
+
+## 🔗 Conceitos
+- [Logit](/pt-br/concepts/ai-ml/logit.md)

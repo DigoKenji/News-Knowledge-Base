@@ -21,6 +21,7 @@ published: '2026-11-18'
 domain: ai-ml
 concepts:
 - multi-agent-orchestration
+- machine-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -189,3 +190,4 @@ This is your interpretation, not the author's. For an architect designing enterp
 
 ## 🔗 Concepts
 - [multi-agent-orchestration](/concepts/ai-ml/multi-agent-orchestration.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)

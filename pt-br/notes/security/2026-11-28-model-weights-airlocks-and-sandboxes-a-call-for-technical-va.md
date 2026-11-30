@@ -44,6 +44,7 @@ concepts:
 - data-governance-quality
 - differential-privacy
 - membership-inference
+- machine-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -140,3 +141,4 @@ Isto é interpretação, não afirmação dos autores. Em uma equipe que treina 
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Privacidade diferencial](/pt-br/concepts/security/differential-privacy.md)
 - [Inferência de pertencimento](/pt-br/concepts/security/membership-inference.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)

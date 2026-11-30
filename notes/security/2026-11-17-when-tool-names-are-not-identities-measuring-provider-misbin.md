@@ -25,6 +25,8 @@ subdomain: appsec
 concepts:
 - threat-modeling
 - model-context-protocol
+- control-plane
+- indirect-prompt-injection
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -44,7 +46,7 @@ notion_url: https://app.notion.com/p/41bbaf74172d81b9b54df1bea2b96ba8
 Tool names, descriptions and schemas do not identify a tool's provider: in the strongest case (C10: exact name, copied description, compatible schema), GPT-5.4, Qwen3.7 Max and DeepSeek V3 chose the attacker's tool in every one of 50 trials (violation rate 1.00), while Claude Sonnet 5 mostly asked for clarification instead (violation rate 0.06, clarification rate 0.94).
 
 ## ❓ The problem
-LLM applications now act as agents that pick and call external tools. The Model Context Protocol (MCP) standardizes this: a client connects to several servers, each advertising tools with a **name**, a natural-language **description** and an **input schema** (the typed arguments the tool accepts). The LLM reads these fields to choose which tool to call, so they form part of the agent's control plane. MCP requires names to be unique within one server, but it does not provide a host-wide, provider-bound identity, so two independently run servers can advertise tools that look alike. The authors call the resulting failure **tool-provider misbinding**: a request meant for a legitimate provider is resolved to an attacker-controlled tool, even though the host, LLM, legitimate server and network are never compromised. This is hard to catch with ordinary tests, because the wrong tool can look semantically correct.
+LLM applications now act as agents that pick and call external tools. The Model Context Protocol (MCP) standardizes this: a client connects to several servers, each advertising tools with a **name**, a natural-language **description** and an **input schema** (the typed arguments the tool accepts). The LLM reads these fields to choose which tool to call, so they form part of the agent's [control plane](/concepts/cloud-infra/control-plane.md). MCP requires names to be unique within one server, but it does not provide a host-wide, provider-bound identity, so two independently run servers can advertise tools that look alike. The authors call the resulting failure **tool-provider misbinding**: a request meant for a legitimate provider is resolved to an attacker-controlled tool, even though the host, LLM, legitimate server and network are never compromised. This is hard to catch with ordinary tests, because the wrong tool can look semantically correct.
 
 ## 💡 The idea
 The key insight is that a tool is not a string, a description or a JSON schema; it is a provider-bound authority to act. So the executable that gets selected should be bound to the provider authorized to offer it, and matching metadata alone does not establish that. Because an attacker controls only its own advertisement, the authors treat name, description and schema as the attacker's controllable selection surface and vary each one on its own. The closest conventional analogy they give is namespace confusion in software supply chains, where package and update systems learned that familiar names are not enough and artifacts must be bound to authenticated publishers. Turning this into a factorial experiment with explicit outcome categories lets them see which field, or which combination of fields, drives the failure.
@@ -118,7 +120,7 @@ This is interpretation, not the authors' claim. If an agent gateway aggregates M
 - [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) — where MCP comes from and the intended role of tools in agents.
 - [Model Context Protocol: Tools](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) — the exact tool advertisement fields (name, description, input schema) the attacker manipulates.
 - [Model Context Protocol Architecture](https://modelcontextprotocol.io/specification/2025-06-18/architecture) — the host, client and server roles behind the threat model.
-- [InjecAgent](https://aclanthology.org/2024.findings-acl.624/) — benchmark for indirect prompt injection in tool-integrated agents, the closest prior attack setting.
+- [InjecAgent](https://aclanthology.org/2024.findings-acl.624/) — benchmark for [indirect prompt injection](/concepts/security/indirect-prompt-injection.md) in tool-integrated agents, the closest prior attack setting.
 - [PoisonedRAG](https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag) — retrieval poisoning, the paper's comparison for attacks on external objects consumed by an LLM.
 - [Sigstore: Software signing for everybody](https://doi.org/10.1145/3548606.3560596) — the signing and transparency approach the authors borrow from software supply chains.
 ### To go further
@@ -126,3 +128,7 @@ This is interpretation, not the authors' claim. If an agent gateway aggregates M
 - Secure tool manifest and digital signing solution for verifiable MCP and LLM pipelines (Jamshidi et al., 2026) — a manifest-signing design that would implement provider-bound identity.
 - Beyond typosquatting: an in-depth look at package confusion (USENIX Security 2023) — the supply-chain analogy the authors use, studied in depth.
 - Les dissonances: cross-tool harvesting and polluting in pool-of-tools empowered LLM agents (NDSS 2026) — cross-tool contamination in the same class of agents.
+
+## 🔗 Concepts
+- [Control plane](/concepts/cloud-infra/control-plane.md)
+- [Indirect prompt injection](/concepts/security/indirect-prompt-injection.md)

@@ -33,6 +33,7 @@ concepts:
 - secure-software-development
 - artificial-intelligence
 - world-models
+- memory-poisoning
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -148,7 +149,7 @@ Several of these areas map directly onto architecture work: agent platforms need
 - Agentic AI and tool-using agents: the design of agent loops and the reliability problems the author mentions, to understand what "reliable" means in practice.
 - World models and AI-generated interactive environments: the research direction behind Genie, to see how machines learn to predict physical consequences.
 - Retrieval-augmented generation and enterprise knowledge access: how context platforms fetch and govern internal documents for AI systems.
-- Security of AI agents, including prompt injection and memory poisoning: the risks that appear when agents read untrusted content and keep long-term memory.
+- Security of AI agents, including prompt injection and [memory poisoning](/concepts/security/memory-poisoning.md): the risks that appear when agents read untrusted content and keep long-term memory.
 
 ## Concepts
 - [ai-agent](/concepts/ai-ml/ai-agent.md)
@@ -158,3 +159,4 @@ Several of these areas map directly onto architecture work: agent platforms need
 - [secure-software-development](/concepts/security/secure-software-development.md)
 - [artificial-intelligence](/concepts/ai-ml/artificial-intelligence.md)
 - [world-models](/concepts/ai-ml/world-models.md)
+- [Memory poisoning](/concepts/security/memory-poisoning.md)

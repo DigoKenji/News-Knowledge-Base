@@ -23,6 +23,8 @@ domain: data
 concepts:
 - data-drift
 - concept-drift
+- in-context-learning
+- fine-tuning
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -238,3 +240,7 @@ Para um arquiteto, o Kumo muda o custo de uma funcionalidade de ML. Um pipeline 
 - Artigos do TabICL e do TabICLv2 — a família de modelos em que o desenho do Kumo se baseia, incluindo a ideia de escalonamento da atenção.
 - Texto da licença OpenMDW-1.1 — leia antes de usar os pesos em um produto comercial.
 - Documentação das árvores de gradiente (XGBoost) — a referência de comparação quando a tabela é grande ou o orçamento de velocidade é apertado.
+
+## 🔗 Conceitos
+- [Aprendizado em contexto](/pt-br/concepts/ai-ml/in-context-learning.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)

@@ -22,6 +22,7 @@ published: '2026-11-21'
 domain: cloud-infra
 concepts:
 - control-plane
+- chaos-engineering
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -77,7 +78,7 @@ Google fixed the problem in three steps over several weeks. First it rolled back
 ## Reactions from the field
 Rohan Karne, managing director at Google Cloud, calls this "the unglamorous reality of mission-critical platform engineering": ruling out the obvious suspects and digging into packet captures until the kernel root cause appears.
 
-Guangba Yu, a postdoctoral researcher at the Chinese University of Hong Kong, names the transferable method for AIOps and chaos engineering: organize simultaneous path observations, protocol state and rollout events, and separate symptom recovery from state-machine correction. He also notes the case supplies no population failure rate and does not explain all API timeouts.
+Guangba Yu, a postdoctoral researcher at the Chinese University of Hong Kong, names the transferable method for AIOps and [chaos engineering](/concepts/backend-systems/chaos-engineering.md): organize simultaneous path observations, protocol state and rollout events, and separate symptom recovery from state-machine correction. He also notes the case supplies no population failure rate and does not explain all API timeouts.
 
 Justin Garrison, field CTO at Sidero, points out that GKE ran a kernel from three years earlier (6.1), where the bug was already fixed upstream, so Google had to backport the fix.
 
@@ -118,4 +119,4 @@ This is your interpretation, not the author's. In a platform architecture, corre
 
 ## Concepts
 - [control-plane](/concepts/cloud-infra/control-plane.md)
-
+- [Chaos engineering](/concepts/backend-systems/chaos-engineering.md)

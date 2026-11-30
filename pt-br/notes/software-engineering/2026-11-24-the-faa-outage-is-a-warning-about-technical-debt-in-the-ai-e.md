@@ -20,6 +20,8 @@ published: '2026-11-23'
 domain: software-engineering
 concepts:
 - cascading-failure
+- technical-debt
+- chaos-engineering
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -128,3 +130,5 @@ Esta é a sua interpretação, não a do autor. No trabalho de arquitetura, o al
 
 ## 🔗 Conceitos
 - [cascading-failure](/pt-br/concepts/backend-systems/cascading-failure.md)
+- [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)
+- [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md)

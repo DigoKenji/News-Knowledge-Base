@@ -18,7 +18,8 @@ source: Medium (Generative AI)
 source_type: medium
 published: '2026-09-27'
 domain: ai-ml
-concepts: []
+concepts:
+- ai-agent
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -144,3 +145,6 @@ Interpretação sua, não do autor: para um arquiteto, a parte útil é a separa
 - Documentação de anúncio e de modelo da Anthropic para o Opus 5.5: para confirmar as capacidades e os preços que o autor descreve.
 - Documentação do Three.js e do TSL: necessária se você fixar versões, como o autor recomenda na seção 3.
 - Notas de versão da API Python do Blender: para verificar o desvio de versão que o autor espera na seção 5.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

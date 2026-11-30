@@ -29,6 +29,7 @@ concepts:
 - oidc
 - oauth2
 - ai-gateway
+- infrastructure-as-code
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -175,7 +176,7 @@ A central gateway puts access to multiple models, governance, cost visibility an
 ## 🔑 Key takeaways
 - AUMOVIO consolidated model access into one gateway to pursue four goals: shared visibility, cost transparency, simplified operations and consistent governance.
 - The company bought the gateway because operating one as an enterprise service is a permanent commitment. It built only cost attribution, the model catalog and the AI App.
-- Five arguments decided the choice: an existing data platform, corporate identity integration, governance and usage tracking, provider freedom, and infrastructure as code.
+- Five arguments decided the choice: an existing data platform, corporate identity integration, governance and usage tracking, provider freedom, and [infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md).
 - Stable 1adp-* aliases let the company re-point a name to another provider or newer model without changing consumer code.
 - Token exchange with the corporate identity removes the need to distribute API keys, and access to every model ends when the corporate identity does.
 - Payload logging is off by default and enabled only with an explicit, approved justification, which the article ties to its data protection agreements.
@@ -223,3 +224,4 @@ A central gateway puts access to multiple models, governance, cost visibility an
 - [oidc](/concepts/security/oidc.md)
 - [oauth2](/concepts/security/oauth2.md)
 - [ai-gateway](/concepts/ai-ml/ai-gateway.md)
+- [Infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md)

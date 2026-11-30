@@ -26,6 +26,7 @@ concepts:
 - agent-harness
 - multi-agent-orchestration
 - model-context-protocol
+- control-plane
 selected_by: saved-backlog
 content: member-session
 complete: 'no'
@@ -33,7 +34,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d81778564d4ba83229bde
 ---
 
 ## 🎯 Core thesis
-The leverage in agent-assisted coding is moving from supervising individual AI sessions to managing the work itself, with the issue tracker as the control plane, and the quality of your repo and tickets decides whether that pays off.
+The leverage in agent-assisted coding is moving from supervising individual AI sessions to managing the work itself, with the issue tracker as the [control plane](/concepts/cloud-infra/control-plane.md), and the quality of your repo and tickets decides whether that pays off.
 
 ## 🧭 Why the author wrote it
 The author first dismissed OpenAI's Symphony as a spec-plus-reference-implementation to read later, then reframed it: the interesting part is the bottleneck it targets, a human babysitting many agent sessions. If that framing is right, a startup should spend its effort on ticket clarity and repo readiness, not on another agent dashboard.
@@ -136,3 +137,6 @@ This is your interpretation, not the author's. In architecture work, the ticket 
 - OpenAI Symphony specification and Elixir reference implementation — the primary source the article is about; the article does not give its URL.
 - Harness engineering practices for agent-friendly repositories — the precondition the article says decides whether an orchestrator succeeds.
 - "6 Open-Source AI Coding Tools: Which One Fits Your Workflow?" — the article's own "Also Read" pointer, for alternatives.
+
+## 🔗 Concepts
+- [Control plane](/concepts/cloud-infra/control-plane.md)

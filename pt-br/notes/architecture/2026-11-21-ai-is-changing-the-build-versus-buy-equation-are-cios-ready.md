@@ -21,7 +21,10 @@ source_type: blog
 published: '2026-11-20'
 domain: architecture
 subdomain: enterprise-architecture
-concepts: []
+concepts:
+- technical-debt
+- encryption
+- vulnerability-management
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -174,3 +177,8 @@ Na atividade de um arquiteto, isso se aplica quando uma ferramenta SaaS departam
 - Custo total de propriedade para portfólios de software — para embasar a comparação de custos em um modelo padrão.
 - Governança de shadow IT para aplicações construídas pelo negócio — para definir limites para construtores não-TI.
 - Integração e migração de dados ao substituir SaaS — para dimensionar os custos ocultos que o artigo descreve.
+
+## 🔗 Conceitos
+- [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Gestão de vulnerabilidades](/pt-br/concepts/security/vulnerability-management.md)

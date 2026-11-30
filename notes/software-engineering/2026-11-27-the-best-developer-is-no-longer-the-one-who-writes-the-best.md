@@ -35,6 +35,8 @@ concepts:
 - technical-debt
 - version-control-code-review
 - software-engineering
+- hallucination
+- devops
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -149,7 +151,7 @@ The market is polarizing and the bar is rising, not falling. The number of simpl
 
 The author names the psychological cost directly. Moving from a creator who "shapes code like clay" to a reviewer of someone else's work strikes at an identity built on craftsmanship. Anxiety about one's role is a normal response to real change, not a sign of weakness, and silence on the subject deepens it.
 
-History gives a reality check. Each layer of abstraction arrived with the prophecy that it would eliminate the developer role, and each time the prophecy was wrong. Compilers were supposed to let business analysts write programs without specialists. Fourth-generation languages and CASE tools promised application generation from specifications. DevOps was supposed to eliminate the database administrator, who became a platform engineer instead. The pattern: a lower barrier to entry increases the volume of software, which increases demand for more advanced engineers. SDD, in the author's view, is the next layer, not the first "end."
+History gives a reality check. Each layer of abstraction arrived with the prophecy that it would eliminate the developer role, and each time the prophecy was wrong. Compilers were supposed to let business analysts write programs without specialists. Fourth-generation languages and CASE tools promised application generation from specifications. [DevOps](/concepts/software-engineering/devops.md) was supposed to eliminate the database administrator, who became a platform engineer instead. The pattern: a lower barrier to entry increases the volume of software, which increases demand for more advanced engineers. SDD, in the author's view, is the next layer, not the first "end."
 
 The winners are not those who mastered the old craft best, but those who treat the new role as learning from scratch. Clinging to "I am the one who writes the fastest code" is a poor identity for what is coming. Adopting the identity of an intent author and verifier means inheriting the future.
 
@@ -206,7 +208,7 @@ The author asks readers to share one change they have noticed in their own daily
 - Peng et al., controlled HTTP server experiment (arXiv:2302.06590) — the greenfield productivity evidence the article leans on.
 - METR study of experienced open-source developers on large repositories — the brownfield counter-evidence, read with the author's note about the later sample-selection revision.
 - Shen and Tamkin, Anthropic Research pilot on learning a new library with AI — the "investigate why" vs "accept" comprehension result.
-- Qodo, State of AI Code Quality 2025 — the 76% hallucination and low-trust figure.
+- Qodo, State of AI Code Quality 2025 — the 76% [hallucination](/concepts/ai-ml/hallucination.md) and low-trust figure.
 - Faros AI productivity data (more than 10,000 developers) — the 91% review-time growth.
 - Cat Hicks, research on AI Skill Threat — the identity and learning-culture argument for leaders.
 - Guy Podjarny, Tessl podcast episode 101 — the shift from "spec" to "context."
@@ -222,3 +224,5 @@ The author asks readers to share one change they have noticed in their own daily
 - [technical-debt](/concepts/software-engineering/technical-debt.md)
 - [version-control-code-review](/concepts/software-engineering/version-control-code-review.md)
 - [software-engineering](/concepts/software-engineering/software-engineering.md)
+- [Hallucination](/concepts/ai-ml/hallucination.md)
+- [DevOps](/concepts/software-engineering/devops.md)

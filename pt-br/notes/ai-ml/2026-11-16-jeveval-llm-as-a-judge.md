@@ -23,6 +23,7 @@ domain: ai-ml
 subdomain: mlops
 concepts:
 - llm-as-a-judge
+- ai-agent
 selected_by: forwarded
 content: handoff
 notion_url: https://app.notion.com/p/41abaf74172d8100b77ec67af665737b
@@ -69,3 +70,6 @@ As perguntas são combinadas em métricas personalizadas, e cada pergunta tem o 
 
 ---
 *Resumo gerado: 2026-11-16*
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

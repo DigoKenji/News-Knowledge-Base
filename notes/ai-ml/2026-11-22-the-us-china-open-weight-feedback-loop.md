@@ -28,6 +28,7 @@ concepts:
 - kv-cache
 - mixture-of-experts
 - multi-head-latent-attention
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -122,3 +123,4 @@ Interpretation, not the author's: the table works as a practical map of which at
 - [KV cache](/concepts/ai-ml/kv-cache.md)
 - [Mixture of experts](/concepts/ai-ml/mixture-of-experts.md)
 - [Multi-head latent attention](/concepts/ai-ml/multi-head-latent-attention.md)
+- [Caching](/concepts/backend-systems/caching.md)

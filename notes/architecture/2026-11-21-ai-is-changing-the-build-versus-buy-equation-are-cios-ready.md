@@ -21,7 +21,10 @@ source_type: blog
 published: '2026-11-20'
 domain: architecture
 subdomain: enterprise-architecture
-concepts: []
+concepts:
+- technical-debt
+- encryption
+- vulnerability-management
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -64,7 +67,7 @@ A 2025 randomized controlled study by METR examined how AI tools affected experi
 
 ## The hidden costs and risks of replacing SaaS
 ### Security of AI-generated code
-A 2025 report from Veracode examining AI-generated code found that 45% of the code samples evaluated introduced security vulnerabilities. The author concludes that organizations cannot assume AI-generated code follows established security practices, even when the application appears functional. Enterprise applications need authentication, authorization, encryption, vulnerability management and data protection. Depending on their purpose, they may also need to meet regulatory, privacy and audit requirements. These responsibilities stay with the enterprise however quickly the application was built.
+A 2025 report from Veracode examining AI-generated code found that 45% of the code samples evaluated introduced security vulnerabilities. The author concludes that organizations cannot assume AI-generated code follows established security practices, even when the application appears functional. Enterprise applications need authentication, authorization, [encryption](/concepts/security/encryption.md), [vulnerability management](/concepts/security/vulnerability-management.md) and data protection. Depending on their purpose, they may also need to meet regulatory, privacy and audit requirements. These responsibilities stay with the enterprise however quickly the application was built.
 
 > ❌ **Anti-pattern — judging an application by whether it works:** Accepting a replacement because it functions in a demonstration. **Why people do it:** a functional demo is the most visible evidence available, and the article notes that enterprise requirements extend well beyond whether software works during a demo. **Consequence:** missing authentication, encryption or data-protection controls surface only after deployment. **Fix:** assess security and compliance requirements alongside functionality before deciding.
 
@@ -97,7 +100,7 @@ Simple workflows, reporting tools and departmental applications may suit AI-assi
 The analysis should include subscription fees, development, infrastructure, integration, security, maintenance and ongoing support. The internal resources needed to operate the application must also be counted.
 
 ### Do we have the capabilities to support what we build?
-AI may reduce manual programming, but organizations still need architecture standards, secure development practices, testing and operational support. Without these, technical debt can accumulate quickly.
+AI may reduce manual programming, but organizations still need architecture standards, secure development practices, testing and operational support. Without these, [technical debt](/concepts/software-engineering/technical-debt.md) can accumulate quickly.
 
 ### Can we achieve the same outcome by extending what we already own?
 Before replacing a SaaS application, organizations should check whether existing enterprise platforms can provide the required functionality. Many companies already pay for capabilities they have not fully adopted. The author's summary: the best alternative to buying another SaaS application may be making better use of technology already available, not building a new one.
@@ -171,3 +174,8 @@ In an architect's work, this applies when a departmental SaaS tool comes up for 
 - Total cost of ownership for software portfolios — to ground the cost comparison in a standard model.
 - Shadow IT governance for business-built applications — to set boundaries for non-IT builders.
 - Integration and data migration when replacing SaaS — to size the hidden costs the article describes.
+
+## 🔗 Concepts
+- [Technical debt](/concepts/software-engineering/technical-debt.md)
+- [Encryption](/concepts/security/encryption.md)
+- [Vulnerability management](/concepts/security/vulnerability-management.md)

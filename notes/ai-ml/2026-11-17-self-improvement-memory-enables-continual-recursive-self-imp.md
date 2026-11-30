@@ -27,6 +27,7 @@ concepts:
 - llm-as-a-judge
 - model-context-protocol
 - agent-harness
+- context-engineering
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -107,4 +108,7 @@ This is interpretation, not the authors' claim. If you run automated optimizatio
 ### To go further
 - "From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents" (Yu et al., 2026) — a map of the harness optimization workflows the paper builds on.
 - "Causal Improvement Graph for Agentic Harness Optimization" (Zhang et al., 2026) — another way to store evidence, hypotheses, interventions and outcomes; compare its record with SIM's.
-- "Agentic Context Engineering" (Zhang et al., 2026) — playbook memory for task-solving agents, the contrast case the paper discusses in Appendix A.3.
+- "Agentic [Context Engineering](/concepts/ai-ml/context-engineering.md)" (Zhang et al., 2026) — playbook memory for task-solving agents, the contrast case the paper discusses in Appendix A.3.
+
+## 🔗 Concepts
+- [Context engineering](/concepts/ai-ml/context-engineering.md)

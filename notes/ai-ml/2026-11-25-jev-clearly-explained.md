@@ -29,6 +29,8 @@ concepts:
 - inference-tradeoffs
 - model-evaluation
 - logit
+- reinforcement-learning
+- ai-gateway
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -414,7 +416,7 @@ The routing rule has two thresholds, and they live in code where they can be rev
 > ❌ **Anti-pattern — automating on the winning label alone:** Routing a ticket because its label won, whatever the margin. **Why people do it:** The label is the only output most code reads. **Consequence:** A 0.52 win is automated the same way as a 0.91 win. **Fix:** Branch on probability and margin together.
 
 ### Calibration
-TypeSafe trains Jev with what it calls Reinforcement Learning for Calibrated Decisions, RLCD. The goal is calibration rather than accuracy alone: predictions made at 90 percent confidence should be right roughly 90 percent of the time. To check this, bin every prediction by its stated confidence and compare each bin's average confidence with how often that bin was right. A model can be accurate on average and still be confidently wrong in the band you would trust most. Checking calibration requires a labeled evaluation set of your own.
+TypeSafe trains Jev with what it calls [Reinforcement Learning](/concepts/ai-ml/reinforcement-learning.md) for Calibrated Decisions, RLCD. The goal is calibration rather than accuracy alone: predictions made at 90 percent confidence should be right roughly 90 percent of the time. To check this, bin every prediction by its stated confidence and compare each bin's average confidence with how often that bin was right. A model can be accurate on average and still be confidently wrong in the band you would trust most. Checking calibration requires a labeled evaluation set of your own.
 
 ## The Hallucination Claim, Said More Carefully
 TypeSafe says Jev cannot hallucinate. That holds under a narrow definition. If the declared answers are billing, technical and account, a legal response cannot appear, because that option does not exist in the schema. Malformed prose is also ruled out. The schema says nothing, however, about whether a valid answer is correct. A login bug scored as billing is schema-valid and still wrong, and a refund may be issued over a problem that was never about a charge.
@@ -564,3 +566,5 @@ The author's advice: do not start by rebuilding an agent around a typed decision
 - [inference-tradeoffs](/concepts/ai-ml/inference-tradeoffs.md)
 - [model-evaluation](/concepts/ai-ml/model-evaluation.md)
 - [logit](/concepts/ai-ml/logit.md)
+- [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
+- [AI gateway](/concepts/ai-ml/ai-gateway.md)

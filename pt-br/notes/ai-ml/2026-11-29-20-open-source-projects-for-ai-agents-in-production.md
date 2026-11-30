@@ -60,6 +60,7 @@ concepts:
 - context-engineering
 - mlops-llmops
 - turn-detection
+- calibration
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -295,3 +296,4 @@ Esta é a sua interpretação, não a do autor. Para um Staff Architect, a lente
 - [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
 - [MLOps e LLMOps](/pt-br/concepts/ai-ml/mlops-llmops.md)
 - [Detecção de turnos](/pt-br/concepts/ai-ml/turn-detection.md)
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)

@@ -25,6 +25,14 @@ subdomain: llm-engineering
 concepts:
 - rag
 - inference-tradeoffs
+- machine-learning
+- quantization
+- context-engineering
+- lora
+- embedding
+- fine-tuning
+- distillation
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -228,3 +236,13 @@ Esta é a sua interpretação, não a do autor. A arquitetura se encaixa em um d
 - LoRA: Low-Rank Adaptation of Large Language Models — o método por trás do ajuste fino e da fusão de adaptadores descritos no artigo.
 - Distilling the Knowledge in a Neural Network — a origem da ideia de professor e aluno que o artigo aplica à geração de tags.
 - Geração aumentada por recuperação — pano de fundo sobre como trazer contexto de negócio para os prompts, o método principal do artigo para ancorar o domínio.
+
+## 🔗 Conceitos
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)
+- [Quantização](/pt-br/concepts/ai-ml/quantization.md)
+- [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
+- [Adaptação de baixo posto (LoRA)](/pt-br/concepts/ai-ml/lora.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
+- [Destilação](/pt-br/concepts/ai-ml/distillation.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

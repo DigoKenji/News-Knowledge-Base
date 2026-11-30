@@ -23,6 +23,11 @@ domain: cloud-infra
 subdomain: observability
 concepts:
 - model-context-protocol
+- serverless
+- observability
+- devops
+- data-model
+- microservices
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -33,10 +38,10 @@ notion_url: https://app.notion.com/p/41cbaf74172d811386fef0fb4afbfe3f
 Rakbank runs a cross-account, Multi-AZ Amazon OpenSearch Service logging platform that ingests about 150 GB of logs a day and keeps seven years of retention by tiering indices from hot EBS-backed nodes to UltraWarm to S3-backed cold storage, which the authors say cuts cost about 55 percent against an all-hot cluster.
 
 ## 🧭 Why the author wrote it
-The platform's log volume grew from about 5 GB/day to about 150 GB/day with 25 dashboards and about 25 concurrent users, and compliance requires seven years of retention. The article argues that a single hot cluster would be expensive at that scale, while a hot/warm/cold design with an append-only data model gives predictable capacity-based cost, fast recent search and cheap long-term retention. If the thesis holds, observability cost stops growing linearly with how long you keep data.
+The platform's log volume grew from about 5 GB/day to about 150 GB/day with 25 dashboards and about 25 concurrent users, and compliance requires seven years of retention. The article argues that a single hot cluster would be expensive at that scale, while a hot/warm/cold design with an append-only [data model](/concepts/data/data-model.md) gives predictable capacity-based cost, fast recent search and cheap long-term retention. If the thesis holds, [observability](/concepts/cloud-infra/observability.md) cost stops growing linearly with how long you keep data.
 
 ## Context and workload profile
-The workload runs as containerized microservices on Amazon Elastic Kubernetes Service (Amazon EKS), and the observability requirements come from a few hard numbers. Logs now average roughly 150 GB per day, up from about 5 GB/day before the migration. That produces about 9 TB retained in OpenSearch Service over a 60-day window (150 GB/day × 60 days), with the most recent 30 days directly searchable. Retention is seven years, aligned with Central Bank of the UAE (CBUAE) requirements and Rakbank's internal data-retention policy. At 150 GB per day the authors estimate about 54 TB of log data archived per year, or about 383 TB over seven years. On the consumption side, 25 dashboards serve about 25 concurrent users.
+The workload runs as containerized [microservices](/concepts/architecture/microservices.md) on Amazon Elastic Kubernetes Service (Amazon EKS), and the observability requirements come from a few hard numbers. Logs now average roughly 150 GB per day, up from about 5 GB/day before the migration. That produces about 9 TB retained in OpenSearch Service over a 60-day window (150 GB/day × 60 days), with the most recent 30 days directly searchable. Retention is seven years, aligned with Central Bank of the UAE (CBUAE) requirements and Rakbank's internal data-retention policy. At 150 GB per day the authors estimate about 54 TB of log data archived per year, or about 383 TB over seven years. On the consumption side, 25 dashboards serve about 25 concurrent users.
 
 ### Append-only logs
 The article's key data property is that logs are append-only. Once a log document is written, it is never updated or deleted, so the platform has no update or delete-by-query churn. The article notes that where regulatory write-once-read-many (WORM) immutability is required, the S3 archive bucket can enforce it with Amazon S3 Object Lock.
@@ -165,7 +170,7 @@ With Standby enabled, only two of the three data nodes serve search requests, an
 The article says Rakbank is evaluating newer machine-learning and agent-driven features that can layer on top of the tiered store.
 
 - **AI Assistant:** natural-language to query generation, for example "Show error spikes in the last 24h", backed by Amazon Bedrock.
-- **MCP Server and Agent investigator:** DevOps agents autonomously run PPL queries for root-cause analysis. A Memory Store keeps context across agent conversations.
+- **MCP Server and Agent investigator:** [DevOps](/concepts/software-engineering/devops.md) agents autonomously run PPL queries for root-cause analysis. A Memory Store keeps context across agent conversations.
 - **Direct Query:** queries Amazon S3 data without ingesting it into OpenSearch Service. It is an alternative to Amazon Athena for the S3 archive.
 - **Trace Correlation:** available as trace collection is added to the pipeline. It unifies logs, traces and metrics in one view, with automatic trace-log correlation and service maps.
 - **Query surface:** PPL, DSL, SQL and PromQL, with integration into Amazon Managed Service for Prometheus and Amazon OpenSearch Ingestion for high-performance ingest.
@@ -216,3 +221,10 @@ The article text cites no links, so there is nothing to follow from the article 
 - Amazon OpenSearch Service UltraWarm and cold storage documentation — to check the current instance list and the attach-on-demand behavior for cold indices.
 - Amazon OpenSearch Service Multi-AZ with Standby documentation — to verify the supported instance families and replica requirements before planning a Standby deployment.
 - Amazon S3 Object Lock documentation — to see how write-once-read-many retention is enforced for the compliance archive.
+
+## 🔗 Concepts
+- [Serverless](/concepts/cloud-infra/serverless.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [DevOps](/concepts/software-engineering/devops.md)
+- [Data model (relational, document, graph)](/concepts/data/data-model.md)
+- [Microservices](/concepts/architecture/microservices.md)

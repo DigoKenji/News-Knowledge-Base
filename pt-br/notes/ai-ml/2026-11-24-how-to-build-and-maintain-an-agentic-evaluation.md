@@ -21,6 +21,8 @@ domain: ai-ml
 concepts:
 - agent-harness
 - ai-agent
+- quantization
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -353,3 +355,5 @@ Esta é a sua interpretação, não a do autor: para trabalho de arquitetura, um
 ## 🔗 Conceitos
 - [agent-harness](/pt-br/concepts/ai-ml/agent-harness.md)
 - [ai-agent](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Quantização](/pt-br/concepts/ai-ml/quantization.md)
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)

@@ -30,6 +30,7 @@ concepts:
 - structured-decision-model
 - calibration
 - knowledge-graph
+- ontology
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -43,7 +44,7 @@ Connecting incident tools through one shared, validated knowledge graph lets an 
 When Mike Tyson fought Jake Paul in November 2024, Netflix delivered the fight to roughly 65 million concurrent streams while logging over 38 million events a second. When the home screen rendered 1.5 seconds slower, the alert fired, but in Netflix's own example the fix took about four hours, mostly spent rebuilding facts the tools already knew, because one tool said "application" where another said "service". If the thesis is right, a single shared agreement on names, facts and time turns that rebuilding into a query.
 
 ## Rebuilding Netflix-inspired observability with AI
-The author rebuilds Netflix's design on public data, with no affiliation to Netflix. The rebuild has seven parts: a telemetry lake of 1,922,290,480 real rows in 15.24 GB of Parquet; identity and an ontology in which shapes refuse bad facts; a provenance store with one named graph per run; enrichers and an extraction ladder that records coverage; correlation that follows the call graph; root-cause agents with typed tools, an evidence verifier and a reconciler; and an exam plus a stream replay. The final result is that call-graph chains put the broken component in the top three 26.8% of the time, and one laptop sustains 26.1 million events a second.
+The author rebuilds Netflix's design on public data, with no affiliation to Netflix. The rebuild has seven parts: a telemetry lake of 1,922,290,480 real rows in 15.24 GB of Parquet; identity and an [ontology](/concepts/data/ontology.md) in which shapes refuse bad facts; a provenance store with one named graph per run; enrichers and an extraction ladder that records coverage; correlation that follows the call graph; root-cause agents with typed tools, an evidence verifier and a reconciler; and an exam plus a stream replay. The final result is that call-graph chains put the broken component in the top three 26.8% of the time, and one laptop sustains 26.1 million events a second.
 
 The project layout is:
 
@@ -1535,4 +1536,5 @@ Your watsonx.governance background maps well onto the provenance layer: per-run 
 - W3C PROV-O and SHACL — the provenance vocabulary and the shape language behind the store and the validator.
 
 ## Concepts
+- [Ontology](/concepts/data/ontology.md)
 [Agent harness](/concepts/ai-ml/agent-harness.md) · [Structured decision model](/concepts/ai-ml/structured-decision-model.md) · [Calibration](/concepts/ai-ml/calibration.md) · [Knowledge graph](/concepts/data/knowledge-graph.md)

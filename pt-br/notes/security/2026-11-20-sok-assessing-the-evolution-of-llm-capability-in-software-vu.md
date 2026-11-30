@@ -27,6 +27,7 @@ concepts:
 - multi-agent-orchestration
 - zero-trust-architecture
 - agent-harness
+- attack-surface
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -111,3 +112,6 @@ Esta é uma interpretação, não uma afirmação dos autores. Agentes de descob
 - CyberGym: avaliando as capacidades de segurança cibernética reais de agentes de IA em escala — o benchmark que o artigo usa como evidência complementar.
 - Divulgação coordenada de vulnerabilidades e a janela de correção de 90 dias — a política contra a qual os resultados de tempo até a correção são medidos.
 - Milk or wine: does software security improve with age? — o estudo clássico sobre quanto tempo vulnerabilidades vivem no código, relevante para a descoberta de bugs antigos.
+
+## 🔗 Conceitos
+- [Superfície de ataque](/pt-br/concepts/security/attack-surface.md)

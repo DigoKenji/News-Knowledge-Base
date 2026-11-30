@@ -22,6 +22,7 @@ published: '2026-10-18'
 domain: ai-ml
 concepts:
 - multi-agent-orchestration
+- human-in-the-loop
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -168,4 +169,7 @@ This is the bubble-versus-technology split applied to architecture work: an ente
 ### To go further
 - The 2000 dot com crash and the internet's later growth — the article's main historical analogy for bubble versus technology.
 - Multi-agent orchestration — the article's "many small agents" forecast depends on how such systems coordinate.
-- Agent governance (logging, access controls, human-in-the-loop checkpoints) — the article calls this the reason companies are allowed to deploy agents.
+- Agent governance (logging, access controls, [human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md) checkpoints) — the article calls this the reason companies are allowed to deploy agents.
+
+## 🔗 Concepts
+- [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)

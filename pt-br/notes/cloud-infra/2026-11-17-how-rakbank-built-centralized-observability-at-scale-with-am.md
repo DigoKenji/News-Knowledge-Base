@@ -23,6 +23,11 @@ domain: cloud-infra
 subdomain: observability
 concepts:
 - model-context-protocol
+- serverless
+- observability
+- devops
+- data-model
+- microservices
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -218,3 +223,10 @@ O texto do artigo não cita links, então não há nada a seguir a partir do pr�
 - Documentação de UltraWarm e armazenamento frio do Amazon OpenSearch Service — para conferir a lista atual de instâncias e o comportamento de anexar índices frios sob demanda.
 - Documentação de Multi-AZ com Standby do Amazon OpenSearch Service — para verificar as famílias de instâncias suportadas e os requisitos de réplicas antes de planejar uma implantação com Standby.
 - Documentação do Amazon S3 Object Lock — para ver como a retenção WORM é imposta no arquivo de conformidade.
+
+## 🔗 Conceitos
+- [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [DevOps](/pt-br/concepts/software-engineering/devops.md)
+- [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)
+- [Microservices](/pt-br/concepts/architecture/microservices.md)

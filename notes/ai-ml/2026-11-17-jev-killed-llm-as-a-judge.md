@@ -29,6 +29,8 @@ concepts:
 - rag
 - calibration
 - position-bias
+- reinforcement-learning
+- shadow-testing
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -183,7 +185,7 @@ In Jev, you define the options up front, and the model chooses among them. The o
 Jev exposes three question primitives. Choice selects among named options that you supply. Score returns a value on a developer-defined rubric of 2 to 10 rungs. Noul is a probabilistic yes-or-no. Several questions over the same input state are evaluated in parallel in a single API call.
 
 ### RLCD
-TypeSafe calls its training objective Reinforcement Learning for Calibrated Decisions (RLCD). It targets decision quality and useful probability estimates, not preferred conversational responses. The article says this is a genuinely different objective from standard RLHF.
+TypeSafe calls its training objective [Reinforcement Learning](/concepts/ai-ml/reinforcement-learning.md) for Calibrated Decisions (RLCD). It targets decision quality and useful probability estimates, not preferred conversational responses. The article says this is a genuinely different objective from standard RLHF.
 
 ### OpenRouter access and cost
 As of launch, Jev is available on OpenRouter as `typesafe/jev-latest`, through OpenRouter's `/api/alpha/decisions` endpoint. It costs $0.042 per million input tokens and $0.00 per million output tokens, because it produces no output tokens. TypeSafe claims up to 200x faster and 400x cheaper than frontier LLMs on comparable classification tasks. An independent test found that a general-purpose model spent about 910 output tokens reasoning to each yes-or-no answer, while Jev spent 85 and does not bill for them.
@@ -338,7 +340,7 @@ The article's closing argument is that Jev does not end LLM-as-a-Judge. It ends 
 
 ### Classifiers for binary checks, judges for open-ended quality
 **The model:** Binary checks such as faithfulness, safety and routing are classifier-shaped. Nuanced quality judgments are judge-shaped.
-**How to apply it:** Sort your eval lanes by shape, and move the classifier-shaped ones to a calibrated decision model after shadow testing.
+**How to apply it:** Sort your eval lanes by shape, and move the classifier-shaped ones to a calibrated decision model after [shadow testing](/concepts/software-engineering/shadow-testing.md).
 
 ## 🔑 Key takeaways
 - In a 500-question RAG benchmark run twice, 24 hours apart with the same model and prompt, 43 verdicts flipped because the judge changed, which the author calls a structural problem.
@@ -363,3 +365,7 @@ The article's text cites no URLs. MT-Bench (Zheng et al., 2023) is named without
 - IBM Research CALM framework — the catalogue of 12 bias types across popular models.
 - Position-bias study across 15 judges and approximately 150,000 instances — the evidence for repetition instability versus stability.
 - TypeSafe AI's Jev launch material and its OpenRouter listing — check the vendor's current docs and independent replications before relying on the claims.
+
+## 🔗 Concepts
+- [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
+- [Shadow testing](/concepts/software-engineering/shadow-testing.md)

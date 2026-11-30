@@ -33,6 +33,7 @@ concepts:
 - training-vs-inference
 - reinforcement-learning
 - shadow-testing
+- machine-learning
 selected_by: theme
 content: open
 complete: 'yes'
@@ -182,7 +183,7 @@ The three results measure different properties. Processing scale is how much wor
 Extra capacity also lets the system evaluate a larger set of possibilities instead of narrowing its search during busy periods. The author connects this broader search to improved Dasher acceptance rates, fulfillment efficiency and Dasher earnings, and reports millions of dollars in annualized fulfillment savings. The article does not give figures for the acceptance-rate or earnings gains. The practical benefit, in the author's framing, is that decisions arrived faster and the platform had enough computational room to consider better assignments.
 
 ## Conclusion
-The author says the redesign also made machine learning practical inside dispatch. The new platform made it feasible to run more computationally demanding ML models in the dispatch process.
+The author says the redesign also made [machine learning](/concepts/ai-ml/machine-learning.md) practical inside dispatch. The new platform made it feasible to run more computationally demanding ML models in the dispatch process.
 
 ### Inference inside dispatch
 A trained model performs inference when it processes an input and produces an output, such as a score for a proposed route. If dispatch needs enormous numbers of these evaluations, even a small cost per evaluation becomes significant. This is why the placement of models matters.
@@ -268,3 +269,4 @@ The same pattern applies to any latency-sensitive decision service an architect 
 - [training-vs-inference](/concepts/ai-ml/training-vs-inference.md)
 - [reinforcement-learning](/concepts/ai-ml/reinforcement-learning.md)
 - [shadow-testing](/concepts/software-engineering/shadow-testing.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)

@@ -25,6 +25,8 @@ subdomain: llm-engineering
 concepts:
 - rope
 - kv-cache
+- embedding
+- caching
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d814881fcc33b2038e53a
@@ -101,3 +103,7 @@ Na galeria do autor, o RoPE completo em toda camada softmax continua sendo a esc
 
 ---
 *Resumo gerado: 2026-11-16*
+
+## 🔗 Conceitos
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

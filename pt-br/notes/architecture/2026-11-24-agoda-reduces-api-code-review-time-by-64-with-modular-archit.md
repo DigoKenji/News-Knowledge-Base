@@ -23,6 +23,7 @@ subdomain: software-architecture
 concepts:
 - bounded-context
 - modular-monolith
+- software-architecture
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -184,3 +185,4 @@ Este é um caso útil para um arquiteto que herdou um serviço emaranhado e não
 ## 🔗 Conceitos
 - [bounded-context](/pt-br/concepts/architecture/bounded-context.md)
 - [Modular monolith](/pt-br/concepts/architecture/modular-monolith.md)
+- [Arquitetura de software](/pt-br/concepts/architecture/software-architecture.md)

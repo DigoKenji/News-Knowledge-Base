@@ -46,6 +46,7 @@ concepts:
 - data-governance-quality
 - differential-privacy
 - membership-inference
+- machine-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -125,7 +126,7 @@ This is interpretation, not the authors' claim. In a team that trains models on 
 - Steinke, Nasr and Jagielski, "Privacy auditing with one (1) training run" (NeurIPS 2023) — how to audit a differentially private model with inserted canaries.
 - Wood et al., "Differential privacy: a primer for a non-technical audience" (2018) — an entry point for the privacy parameter epsilon, which Question 6 depends on.
 - NIST SP 800-226, "Guidelines for evaluating differential privacy guarantees" (2025) — how to read epsilon, delta and the unit of privacy.
-- Yeom et al., "Privacy risk in machine learning: analyzing the connection to overfitting" (CSF 2018) — why the train-test gap is a leakage indicator.
+- Yeom et al., "Privacy risk in [machine learning](/concepts/ai-ml/machine-learning.md): analyzing the connection to overfitting" (CSF 2018) — why the train-test gap is a leakage indicator.
 - Giomi et al., "A unified framework for quantifying privacy risk in synthetic data" (the Anonymeter tool) — validating a risk measure with inserted known leakage.
 
 ## Concepts
@@ -140,3 +141,4 @@ This is interpretation, not the authors' claim. In a team that trains models on 
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Differential privacy](/concepts/security/differential-privacy.md)
 - [Membership inference](/concepts/security/membership-inference.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)

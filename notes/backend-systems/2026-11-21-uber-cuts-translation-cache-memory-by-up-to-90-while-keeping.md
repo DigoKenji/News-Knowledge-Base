@@ -24,6 +24,7 @@ domain: backend-systems
 concepts:
 - hybrid-memory-disk-cache
 - gc-pressure
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -60,7 +61,7 @@ The pattern builds a full replacement structure, then switches readers to it in 
 
 > ❌ **Anti-pattern — full shadow copy on refresh:** the whole replacement cache is built before the swap. **Why people do it:** the article describes the swap as atomic but gives no reason. **Consequence:** peak memory is roughly double during refresh, and some services ran out of memory. **Fix:** keep only keys in memory and page values from disk, as Uber did.
 
-Uber also considered external caching and generating service-specific translation subsets. Both added operational or maintenance costs, so the team rejected them.
+Uber also considered external [caching](/concepts/backend-systems/caching.md) and generating service-specific translation subsets. Both added operational or maintenance costs, so the team rejected them.
 
 ## Hybrid design: keys in memory, values on disk
 The team adopted a hybrid storage design that keeps the existing Get() and Put() API. All keys stay in memory for fast lookups, and translation values live in disk-backed files. The article includes a diagram of the cache, which is not in the extracted text.
@@ -123,3 +124,4 @@ This is your interpretation, not the author's. For an architect, memory layout a
 ## Concepts
 - [hybrid-memory-disk-cache](/concepts/backend-systems/hybrid-memory-disk-cache.md)
 - [gc-pressure](/concepts/backend-systems/gc-pressure.md)
+- [Caching](/concepts/backend-systems/caching.md)

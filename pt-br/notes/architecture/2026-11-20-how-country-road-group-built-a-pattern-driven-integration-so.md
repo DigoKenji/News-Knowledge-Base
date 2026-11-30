@@ -25,6 +25,13 @@ subdomain: software-architecture
 concepts:
 - idempotency
 - saga-pattern
+- serverless
+- infrastructure-as-code
+- spec-driven-development
+- ci-cd
+- dead-letter-queue
+- identity-access-management
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -254,3 +261,12 @@ Este é um caso útil para um arquiteto que decide se mantém, substitui ou re-p
 - Gerenciamento de estado do Terraform e backends remotos — como proteger e compartilhar o arquivo de estado que o artigo mantém em um bucket S3 versionado.
 - Design de dead-letter queues e redrive — como manter mensagens com falha em segurança e recuperá-las sem duplicar efeitos colaterais.
 - Design de consumidor idempotente — a propriedade que permite que operadores reenviem transações com falha com segurança.
+
+## 🔗 Conceitos
+- [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
+- [Infraestrutura como código](/pt-br/concepts/cloud-infra/infrastructure-as-code.md)
+- [Desenvolvimento orientado a especificação](/pt-br/concepts/software-engineering/spec-driven-development.md)
+- [Integração contínua e entrega contínua (CI/CD)](/pt-br/concepts/software-engineering/ci-cd.md)
+- [Dead-letter queue](/pt-br/concepts/backend-systems/dead-letter-queue.md)
+- [Gestão de identidades e acessos (IAM)](/pt-br/concepts/security/identity-access-management.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)

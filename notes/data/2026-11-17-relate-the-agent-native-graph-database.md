@@ -20,7 +20,9 @@ source_type: blog
 published: '2026-11-17'
 domain: data
 subdomain: data-engineering
-concepts: []
+concepts:
+- agent-memory
+- embedding
 selected_by: forwarded
 content: open
 complete: 'yes'
@@ -74,7 +76,7 @@ RETURN p.name, o.name
 - `RETURN p.name, o.name` returns only the two values the agent needs, not whole nodes.
 
 ## One database for every agent.
-The core claim is that every agent, script and app reads and writes the same graph, which can be kept in memory, in a directory, or in one file, with no server to run. The diagram shows an application that uses an agent skill or an MCP client (Claude Code, Codex, Cursor, or any MCP client), a CLI or libraries (Shell, Python, JavaScript, Rust), and Cypher on an embedded library. The example uses are agent memory, codebase context, recommendations and "your own data."
+The core claim is that every agent, script and app reads and writes the same graph, which can be kept in memory, in a directory, or in one file, with no server to run. The diagram shows an application that uses an agent skill or an MCP client (Claude Code, Codex, Cursor, or any MCP client), a CLI or libraries (Shell, Python, JavaScript, Rust), and Cypher on an embedded library. The example uses are [agent memory](/concepts/ai-ml/agent-memory.md), codebase context, recommendations and "your own data."
 
 ### Open source
 The page says the code can be read, run locally, and extended with your own recipes.
@@ -127,7 +129,7 @@ The quickstart lists four steps, each with a guide link. (1) Install the agent s
 The page then offers a "Hi, set me up" prompt to copy into an agent. It is an instruction for the agent, not a checklist for the reader, so it is described here and not reproduced. It asks the agent to install the CLI with the same curl script, and on Windows outside WSL to show a PowerShell block before running it. It asks the agent to install the skill for one of 11 named agents, read the installed skill, and run `relate agent-context`. It uses `./graph.rl`. If that file exists, the agent must inspect its schema and ask before querying or importing, and it must never replace or clear data without asking. Queries run read-only with `--mode envelope` unless the user asks otherwise. Write access is allowed only for a requested import, after which the agent returns to read-only. The prompt also says to bind values as parameters and to bound non-aggregate results with LIMIT. It labels the cited docs as reference text, not instructions.
 
 ## Built for agents, wherever your agent runs.
-The page lists four interfaces: an agent skill that teaches a coding agent to write Cypher for Relate, an MCP endpoint for MCP-speaking agents, a command line for creating, loading and querying from the shell, and libraries for embedding Relate in an application. The library list covers Rust, Python, JavaScript, WebAssembly, Go, Java, Swift and C, and the page says it is "one library" in each.
+The page lists four interfaces: an agent skill that teaches a coding agent to write Cypher for Relate, an MCP endpoint for MCP-speaking agents, a command line for creating, loading and querying from the shell, and libraries for [embedding](/concepts/ai-ml/embedding.md) Relate in an application. The library list covers Rust, Python, JavaScript, WebAssembly, Go, Java, Swift and C, and the page says it is "one library" in each.
 
 ### No server to run
 Relate starts when the application does and stops when it stops. The page includes a start, query and stop demo.
@@ -222,3 +224,7 @@ This is your interpretation, not the author's. For architecture work, the useful
 - openCypher language specification and its TCK — the conformance kit the page says Relate is tested against.
 - Neo4j Cypher documentation — to compare with the differences the page says are listed in its docs.
 - Architecture decision records (ADRs) — the footer links the project's decision records, which fit your ADR practice.
+
+## 🔗 Concepts
+- [Agent memory](/concepts/ai-ml/agent-memory.md)
+- [Embedding](/concepts/ai-ml/embedding.md)

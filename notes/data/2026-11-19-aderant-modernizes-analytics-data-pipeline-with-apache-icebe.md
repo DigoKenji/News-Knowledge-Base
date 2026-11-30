@@ -18,7 +18,15 @@ source: AWS Architecture
 source_type: blog
 published: '2026-11-19'
 domain: data
-concepts: []
+concepts:
+- serverless
+- observability
+- ci-cd
+- change-data-capture
+- dead-letter-queue
+- caching
+- identity-access-management
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -46,7 +54,7 @@ Clients experienced delays between operational changes and analytics visibility,
 Reports using window functions, joins across multiple fact tables and common table expressions (CTEs) were slow when they queried external tables. These query shapes later drive the design of the 34 complex gold tables.
 
 ### Scale of CDC volume
-The architecture struggled with custom data, schema changes and a growing volume of change data capture (CDC) events, which already reached 380 million per month across all tenants.
+The architecture struggled with custom data, schema changes and a growing volume of [change data capture](/concepts/data/change-data-capture.md) (CDC) events, which already reached 380 million per month across all tenants.
 
 ## The solution: Event-driven medallion architecture with Apache Iceberg
 The new pipeline has three layers, bronze, silver and gold, all built on Apache Iceberg tables stored in Amazon S3. AWS Lambda handles event-driven CDC processing, AWS Glue handles transformations, and Amazon Redshift serves final analytics.
@@ -73,7 +81,7 @@ The article follows one change from source database to dashboard in five stages.
 AWS Database Migration Service (AWS DMS) captures changes from the Microsoft SQL Server databases and writes Parquet files to an S3 landing zone, organized by table and tenant. The organization by table and tenant is what later lets processing stay per-tenant without separate pipelines.
 
 ### Event-driven ingestion (raw to bronze)
-An S3 event notification sends an Amazon Simple Queue Service (Amazon SQS) message when a file lands, and that message invokes a Lambda function. The function processes the CDC payload and writes it to bronze Iceberg tables in single-digit seconds per event. SQS buffers burst traffic and provides dead-letter queue capabilities for failed events.
+An S3 event notification sends an Amazon Simple Queue Service (Amazon SQS) message when a file lands, and that message invokes a Lambda function. The function processes the CDC payload and writes it to bronze Iceberg tables in single-digit seconds per event. SQS buffers burst traffic and provides [dead-letter queue](/concepts/backend-systems/dead-letter-queue.md) capabilities for failed events.
 
 ### Bronze-to-silver transformation
 AWS Glue jobs read only incremental data from bronze tables, using watermarks kept in Amazon DynamoDB. A watermark records how far processing has got, so the next run starts from that point. The jobs apply normalization and deduplication through Iceberg MERGE operations, producing current-state silver tables with ACID adherence.
@@ -129,10 +137,10 @@ Amazon EventBridge triggers a decision Lambda on a 5-minute schedule, which chec
 EventBridge detects completion of the bronze-to-silver jobs and triggers a second decision Lambda for the 77 standard gold tables. That Lambda launches incremental Glue jobs that write to Redshift native tables through the Amazon Redshift Data API. For the 34 complex tables, Iceberg materialized views run the transformation in SQL, and a separate Glue job compares snapshots to write delta changesets to Redshift.
 
 ### Redshift Serverless serving layer
-Amazon Redshift Serverless holds native tables with columnar storage, zone maps and sort keys, giving sub-100-millisecond query latency. A GraphQL Data API layer sits between Redshift and the dashboards, serving 42 pre-built reports, including financial statements, billing analytics and firm overview dashboards.
+Amazon Redshift [Serverless](/concepts/cloud-infra/serverless.md) holds native tables with columnar storage, zone maps and sort keys, giving sub-100-millisecond query latency. A GraphQL Data API layer sits between Redshift and the dashboards, serving 42 pre-built reports, including financial statements, billing analytics and firm overview dashboards.
 
 ### Observability, security and delivery
-Amazon CloudWatch provides end-to-end observability, with custom metrics for processing latency, error rates and throughput per tenant. AWS Identity and Access Management (IAM) enforces least-privilege access, and S3 data is encrypted with server-side encryption through AWS Key Management Service (AWS KMS). The infrastructure is defined in Terraform and deployed through GitHub Actions continuous integration and continuous delivery (CI/CD) pipelines.
+Amazon CloudWatch provides end-to-end [observability](/concepts/cloud-infra/observability.md), with custom metrics for processing latency, error rates and throughput per tenant. AWS [Identity and Access Management](/concepts/security/identity-access-management.md) (IAM) enforces least-privilege access, and S3 data is encrypted with server-side [encryption](/concepts/security/encryption.md) through AWS Key Management Service (AWS KMS). The infrastructure is defined in Terraform and deployed through GitHub Actions [continuous integration and continuous delivery](/concepts/software-engineering/ci-cd.md) (CI/CD) pipelines.
 
 ## Iceberg materialized views: Solving the complex query problem
 The 34 complex gold tables involve LAG and window functions, joins across multiple fact tables, UNIONs with aggregations, and CTEs. Traditional incremental processing would require redesigning each query's logic, so the team uses Iceberg materialized views as an intermediate step instead.
@@ -159,7 +167,7 @@ The article reports gains across three dimensions: query performance, pipeline l
 ### Query performance
 The team benchmarked 16 analytical queries, from simple aggregations to complex pivots over 9 million rows, comparing Redshift native tables with external tables queried through Redshift Spectrum. Native tables were 10–26x faster across all query types, consistently returning results in under 100 milliseconds regardless of dataset size. The largest gain was 25.8x on smaller, frequently accessed datasets, and complex pivot queries with window functions still gained 13.7x.
 
-The benchmarks ran on Redshift Serverless at 16 RPU. The author expects provisioned clusters with dedicated compute and persistent caching to perform better, but this was not measured.
+The benchmarks ran on Redshift Serverless at 16 RPU. The author expects provisioned clusters with dedicated compute and persistent [caching](/concepts/backend-systems/caching.md) to perform better, but this was not measured.
 
 #### Redshift native tables
 Native tables store data in columnar form with zone maps and sort keys, which is why they beat external tables in this benchmark. The article attributes the gain to these table features and to the serving layer's design.
@@ -248,3 +256,13 @@ This is your interpretation, not the author's: the two-path gold split is a reus
 - Using Apache Iceberg tables in AWS Glue — the author's recommended starting point for Iceberg on AWS.
 - AWS Lambda and AWS Glue service documentation — the two services the architecture depends on most.
 - AWS Samples repository on GitHub — the author's reference architecture with sample code.
+
+## 🔗 Concepts
+- [Serverless](/concepts/cloud-infra/serverless.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Continuous integration and continuous delivery (CI/CD)](/concepts/software-engineering/ci-cd.md)
+- [Change data capture](/concepts/data/change-data-capture.md)
+- [Dead-letter queue](/concepts/backend-systems/dead-letter-queue.md)
+- [Caching](/concepts/backend-systems/caching.md)
+- [Identity and access management (IAM)](/concepts/security/identity-access-management.md)
+- [Encryption](/concepts/security/encryption.md)

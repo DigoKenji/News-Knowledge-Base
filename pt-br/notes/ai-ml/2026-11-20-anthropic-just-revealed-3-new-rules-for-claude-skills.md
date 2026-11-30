@@ -18,7 +18,10 @@ source: Medium (UX Planet)
 source_type: medium
 published: '2026-11-01'
 domain: ai-ml
-concepts: []
+concepts:
+- ai-agent
+- embedding
+- design-pattern
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -214,3 +217,8 @@ O SKILL.md funciona como o ponto de entrada de uma interface que um agente de IA
 ### Para aprofundar
 - Documentação da Anthropic sobre Claude Skills e suas melhores práticas — a fonte em que o artigo baseia as regras; o artigo não dá URL, então procure a página oficial.
 - Divulgação progressiva como padrão de design em documentação e design de interfaces — um padrão geral que o artigo aplica aos arquivos de skill.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Padrão de projeto (design pattern)](/pt-br/concepts/software-engineering/design-pattern.md)

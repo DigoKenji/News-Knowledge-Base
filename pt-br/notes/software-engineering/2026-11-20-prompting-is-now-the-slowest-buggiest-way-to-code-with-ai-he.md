@@ -18,7 +18,8 @@ source: Medium (AI Advances)
 source_type: medium
 published: '2026-10-30'
 domain: software-engineering
-concepts: []
+concepts:
+- generative-models
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -201,3 +202,6 @@ Para um arquiteto, o artigo transforma regras de negócio em um artefato de prim
 - Frederick P. Brooks Jr., *The Mythical Man-Month* — a fonte do argumento de coordenação e do modelo de equipe cirúrgica que o autor revisita.
 - Relatórios de pesquisa DORA do Google — a base do autor para dizer que a IA amplifica os pontos fortes e fracos de engenharia já existentes.
 - Pesquisa da Microsoft sobre estrutura organizacional e qualidade de software — o artigo a cita para efeitos de coordenação, mas não dá título.
+
+## 🔗 Conceitos
+- [Modelos generativos (VAE, GAN, difusão, autorregressivos)](/pt-br/concepts/ai-ml/generative-models.md)

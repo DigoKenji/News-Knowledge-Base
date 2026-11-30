@@ -25,6 +25,7 @@ subdomain: data-science
 concepts:
 - feature-store
 - inference-tradeoffs
+- serverless
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -225,3 +226,6 @@ Qualquer arquitetura em que treinamento batch e inferência online compartilham 
 - Lei de Little — a relação entre concorrência, latência e throughput por trás da fórmula de dimensionamento do artigo (acrescentado por mim; o artigo não a cita pelo nome).
 - Scale-to-zero e cold starts em model serving — relevantes para o atraso de dezenas de segundos na primeira requisição que o artigo relata.
 - Controles de consentimento, adequação e supressão para ofertas financeiras — as regras de negócio que, segundo o artigo, precisam ser adicionadas antes da produção.
+
+## 🔗 Conceitos
+- [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)

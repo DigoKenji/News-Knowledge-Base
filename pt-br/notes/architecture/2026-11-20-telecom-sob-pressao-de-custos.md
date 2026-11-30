@@ -20,7 +20,9 @@ source_type: blog
 published: '2026-11-16'
 domain: architecture
 subdomain: business-architecture
-concepts: []
+concepts:
+- observability
+- ai-agent
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -151,3 +153,7 @@ O artigo não cita links. As fontes que ele menciona estão listadas abaixo.
 - IBM, IA generativa em operações de rede — fonte das faixas de MTTR, de tempo de técnicos e de escalonamento.
 - Redes baseadas em intenção (intent-based networking) — o modelo-alvo por trás da visão da IDC sobre a IA como infraestrutura de telecom.
 - Correlação de alertas e AIOps — a técnica por trás do ponto do artigo de que o volume de alertas é ruído sem contexto.
+
+## 🔗 Conceitos
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

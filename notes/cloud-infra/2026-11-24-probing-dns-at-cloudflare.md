@@ -23,6 +23,8 @@ concepts:
 - control-plane
 - canary-deploy
 - slo-error-budget
+- ai-gateway
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -266,7 +268,7 @@ DNS is only the start. Flamingo already has modules for TCP, UDP, WebSockets and
 - A propagation latency spike in a canary data center can halt a rollout before it reaches the rest of the Internet.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. In architecture governance, the article shows a concrete way to turn reliability from a dashboard into a release gate: define an outside-in measure of what users see, and let the deployment pipeline act on it. The same pattern could apply to an AI gateway or agent platform, where a healthy-looking service may still give stale or wrong answers. The question it raises for you: which of your systems can fail in ways that unit tests and a healthy status page would never reveal, and what outside-in probe would expose that failure?
+This is your interpretation, not the author's. In architecture governance, the article shows a concrete way to turn reliability from a dashboard into a release gate: define an outside-in measure of what users see, and let the deployment pipeline act on it. The same pattern could apply to an [AI gateway](/concepts/ai-ml/ai-gateway.md) or agent platform, where a healthy-looking service may still give stale or wrong answers. The question it raises for you: which of your systems can fail in ways that unit tests and a healthy status page would never reveal, and what outside-in probe would expose that failure?
 
 ## 📚 Reading plan
 ### From the article
@@ -274,10 +276,12 @@ This is your interpretation, not the author's. In architecture governance, the a
 
 ### To go further
 - Service level objectives, error budgets and burn-rate alerting (SRE practice; the Google SRE book covers these in depth) — the article's SLO model, explained at length.
-- DNS caching and TTL behavior (the core DNS specifications, RFC 1034 and RFC 1035) — to understand how authoritative answers and TTLs interact.
+- DNS [caching](/concepts/backend-systems/caching.md) and TTL behavior (the core DNS specifications, RFC 1034 and RFC 1035) — to understand how authoritative answers and TTLs interact.
 - Canary and progressive delivery with automated rollback — the release-gating pattern the article depends on.
 
 ## 🔗 Concepts
 - [control-plane](/concepts/cloud-infra/control-plane.md)
 - [canary-deploy](/concepts/software-engineering/canary-deploy.md)
 - [SLO error budget](/concepts/cloud-infra/slo-error-budget.md)
+- [AI gateway](/concepts/ai-ml/ai-gateway.md)
+- [Caching](/concepts/backend-systems/caching.md)

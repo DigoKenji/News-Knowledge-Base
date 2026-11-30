@@ -32,6 +32,7 @@ concepts:
 - training-vs-inference
 - reinforcement-learning
 - shadow-testing
+- machine-learning
 selected_by: theme
 content: open
 complete: 'yes'
@@ -269,3 +270,4 @@ O mesmo padrão se aplica a qualquer serviço de decisão sensível à latência
 - [training-vs-inference](/pt-br/concepts/ai-ml/training-vs-inference.md)
 - [reinforcement-learning](/pt-br/concepts/ai-ml/reinforcement-learning.md)
 - [shadow-testing](/pt-br/concepts/software-engineering/shadow-testing.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)

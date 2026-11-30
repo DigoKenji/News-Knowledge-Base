@@ -27,6 +27,7 @@ concepts:
 - rag
 - ai-agent
 - multi-agent-orchestration
+- ontology
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -101,7 +102,7 @@ Accuracy and hallucinations are a big problem for AI models in general, and in a
 According to a paper released at the end of 2025 by researchers at UC Santa Barbara and JP Morgan AI research, knowledge graphs improve accuracy by 26% or more over standard chain-of-thought baselines. The article gives no further detail on the benchmark, the tasks or the baselines, so treat the figure as the article reports it.
 
 ### Codifying company context
-Hussain says that every organization is trying to use AI for growth, efficiency and productivity, and that "to be able to unlock these three layers — growth, efficiency, and productivity — you have to codify the context of the company." He calls the ontology, semantic layer and knowledge graph conversation "pretty important right now."
+Hussain says that every organization is trying to use AI for growth, efficiency and productivity, and that "to be able to unlock these three layers — growth, efficiency, and productivity — you have to codify the context of the company." He calls the [ontology](/concepts/data/ontology.md), semantic layer and knowledge graph conversation "pretty important right now."
 
 ## 🧠 Mental models
 ### Data is not information
@@ -143,3 +144,4 @@ For a Staff Architect deciding how agents get enterprise context, the semantic l
 - [Retrieval-augmented generation](/concepts/ai-ml/rag.md)
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Multi-agent orchestration](/concepts/ai-ml/multi-agent-orchestration.md)
+- [Ontology](/concepts/data/ontology.md)

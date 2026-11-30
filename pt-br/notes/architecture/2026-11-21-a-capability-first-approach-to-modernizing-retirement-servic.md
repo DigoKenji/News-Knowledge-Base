@@ -28,6 +28,8 @@ concepts:
 - bounded-context
 - ai-agent
 - strangler-fig
+- technical-debt
+- domain-driven-design
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -245,3 +247,5 @@ Isso se aplica diretamente ao trabalho de arquitetura no nível Staff, porque o 
 - [bounded-context](/pt-br/concepts/architecture/bounded-context.md)
 - [ai-agent](/pt-br/concepts/ai-ml/ai-agent.md)
 - [strangler-fig](/pt-br/concepts/architecture/strangler-fig.md)
+- [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)
+- [Domain-driven design (DDD)](/pt-br/concepts/architecture/domain-driven-design.md)

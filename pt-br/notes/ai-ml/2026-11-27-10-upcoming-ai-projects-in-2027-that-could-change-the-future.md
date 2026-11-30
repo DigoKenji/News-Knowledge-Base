@@ -32,6 +32,7 @@ concepts:
 - secure-software-development
 - artificial-intelligence
 - world-models
+- memory-poisoning
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -159,3 +160,4 @@ Várias dessas áreas se mapeiam diretamente sobre o trabalho de arquitetura: pl
 - [secure-software-development](/pt-br/concepts/security/secure-software-development.md)
 - [artificial-intelligence](/pt-br/concepts/ai-ml/artificial-intelligence.md)
 - [world-models](/pt-br/concepts/ai-ml/world-models.md)
+- [Envenenamento de memória](/pt-br/concepts/security/memory-poisoning.md)

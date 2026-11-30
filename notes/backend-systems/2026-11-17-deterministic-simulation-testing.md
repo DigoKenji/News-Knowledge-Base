@@ -25,6 +25,7 @@ subdomain: system-design
 concepts:
 - deterministic-simulation-testing
 - linearizability
+- chaos-engineering
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -50,7 +51,7 @@ A gray failure is a partial, degraded fault that the rest of the system does not
 
 ## From Chaos Engineering to Correctness Checking
 ### Chaos engineering
-Chaos engineering asks whether a system stays available under fault. In the three-node store, a node killed during a quorum write should still let the write succeed and the cluster recover (Figures 1 and 2 in the original).
+[Chaos engineering](/concepts/backend-systems/chaos-engineering.md) asks whether a system stays available under fault. In the three-node store, a node killed during a quorum write should still let the write succeed and the cluster recover (Figures 1 and 2 in the original).
 
 ### Availability versus correctness
 Availability is not correctness. If a partition isolates Cyrene, Alice's write of "After Dawn" succeeds on Athens and Byzantium. A read that Bob sends to Cyrene's local state returns "Before Dawn". Every request got a response, yet the consistency guarantee broke (Figure 3).
@@ -790,3 +791,6 @@ Few architects build a simulator, but the question applies to any replicated ser
 
 ### To go further
 - USENIX ATC 2020 paper on fsync error scenarios, cited in the article, for storage crash testing.
+
+## 🔗 Concepts
+- [Chaos engineering](/concepts/backend-systems/chaos-engineering.md)

@@ -27,6 +27,7 @@ concepts:
 - multi-agent-orchestration
 - rag
 - indirect-prompt-injection
+- calibration
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -126,3 +127,6 @@ O texto e a lista de referências do artigo não trazem URLs, então estas entra
 - Controle de fluxo de informação para chamadas de ferramentas de agentes — como rótulos de proveniência e de leitores permitidos controlam ações com consequências.
 - Contaminação de critério e viés de incorporação em avaliação — os conceitos de validade por trás da análise com rótulo proxy.
 - Calibração de limiares sob mudança de distribuição — por que um limiar sem falsos alertas em um conjunto de templates pode falhar em outro.
+
+## 🔗 Conceitos
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)

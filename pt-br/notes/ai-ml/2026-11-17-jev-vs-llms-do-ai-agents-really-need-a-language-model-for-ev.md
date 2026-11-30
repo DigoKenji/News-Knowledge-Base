@@ -29,6 +29,15 @@ concepts:
 - inference-tradeoffs
 - llm-as-a-judge
 - structured-decision-model
+- ai-agent
+- calibration
+- reinforcement-learning
+- generative-models
+- embedding
+- hallucination
+- prompt-engineering
+- software-architecture
+- microservices
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -498,3 +507,14 @@ Seu trabalho de nível staff com sistemas de agentes e governança de IA é onde
 - Avaliação com LLM-as-a-judge — para as etapas de qualidade e verificação que, segundo o autor, muitas vezes são feitas por outra chamada de LLM.
 - Padrões de orquestração multiagente — para roteamento e verificações de conclusão entre agentes especialistas.
 - Paradoxo de Jevons — para o argumento econômico de que inteligência mais barata aumenta o seu uso.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)
+- [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
+- [Modelos generativos (VAE, GAN, difusão, autorregressivos)](/pt-br/concepts/ai-ml/generative-models.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)
+- [Engenharia de prompt](/pt-br/concepts/ai-ml/prompt-engineering.md)
+- [Arquitetura de software](/pt-br/concepts/architecture/software-architecture.md)
+- [Microservices](/pt-br/concepts/architecture/microservices.md)

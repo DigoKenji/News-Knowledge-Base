@@ -31,6 +31,7 @@ concepts:
 - multi-agent-orchestration
 - rag
 - calibration
+- logit
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -96,7 +97,7 @@ npx skills add typesafe-ai/skills --skill typesafe-ai
 ## A Small Open-Source Experiment: jevlike
 Vinny LaRouge's jevlike repository makes the idea concrete. The author is precise that jevlike is not an implementation of Jev, because TypeSafe has not published Jev's architecture or training method. jevlike is an independent starter model with a similar input/output shape: text context plus a variable list of text options in, and one probability per option out.
 
-Internally, each option is turned into a query vector. Each option attends over the context, producing an option-specific context representation. A shared scoring head emits one logit per option, followed by a softmax across the available choices. So instead of autoregressively writing:
+Internally, each option is turned into a query vector. Each option attends over the context, producing an option-specific context representation. A shared scoring head emits one [logit](/concepts/ai-ml/logit.md) per option, followed by a softmax across the available choices. So instead of autoregressively writing:
 
 ```javascript
 {"route": "billing"}
@@ -325,3 +326,6 @@ Many of the decisions in your own AI governance and agent designs (routing, guar
 - RouteLLM (learned LLM routing) — the article's reference for cost reduction from learned routers.
 - Selective classification (risk-versus-coverage trade-off) — the research background for abstaining when unsure.
 - Calibration and expected calibration error — how to check whether confidence scores mean what they say.
+
+## 🔗 Concepts
+- [Logit](/concepts/ai-ml/logit.md)

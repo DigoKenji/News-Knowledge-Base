@@ -25,6 +25,7 @@ subdomain: rag
 concepts:
 - rag
 - parent-child-chunking
+- embedding
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -53,7 +54,7 @@ The introduction describes RAG as the standard for grounding a model in private 
 Chunking is the process of splitting large bodies of text into smaller, manageable pieces, called chunks, before they are converted into embeddings.
 
 ### Chunking in the ingestion pipeline
-The article's Figure A shows the data ingestion flow. Raw, unstructured data arrives in forms such as text (PDFs, docs), images, audio and video. It is retrieved first, then chunked, then passed through an embedding model, and finally written to a vector store. Retrieval gets the data in; chunking is the second box, and it runs after retrieval. At query time, the system can return only the chunk that answers the question instead of the whole file.
+The article's Figure A shows the data ingestion flow. Raw, unstructured data arrives in forms such as text (PDFs, docs), images, audio and video. It is retrieved first, then chunked, then passed through an [embedding](/concepts/ai-ml/embedding.md) model, and finally written to a vector store. Retrieval gets the data in; chunking is the second box, and it runs after retrieval. At query time, the system can return only the chunk that answers the question instead of the whole file.
 
 ### Embeddings and the vector store
 An embedding model turns each chunk into a vector embedding, which is a long list of numbers (coordinates) representing the chunk's semantic meaning. The vector store holds these embeddings. Figure A uses three dimensions for demonstration, but real spaces are usually high-dimensional. Related chunks are stored close together. The author's example is a chunk about "Golden Retrievers" and one about "Labradors," which sit near each other, so the LLM can find relevant material almost instantly.
@@ -455,3 +456,6 @@ The article cites no links.
 - sentence-transformers documentation (`SentenceTransformer`, `all-MiniLM-L6-v2`) — the embedding model and encoding API behind the semantic and parent-child examples.
 - Hit Rate and Mean Reciprocal Rank as retrieval evaluation metrics — the basis for the chunk-size benchmark the article recommends.
 - "Lost in the middle" research on how language models use long contexts — the background for the parent-child motivation.
+
+## 🔗 Concepts
+- [Embedding](/concepts/ai-ml/embedding.md)

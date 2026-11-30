@@ -31,6 +31,7 @@ concepts:
 - multi-agent-orchestration
 - rag
 - calibration
+- logit
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -327,3 +328,6 @@ Muitas das decisões dos seus próprios projetos de governança de IA e de agent
 - RouteLLM (roteamento de LLM aprendido) — a referência do artigo para a redução de custo com roteadores aprendidos.
 - Classificação seletiva (trade-off entre risco e cobertura) — a base de pesquisa para se abster quando há dúvida.
 - Calibração e erro de calibração esperado — como verificar se os scores de confiança significam o que dizem.
+
+## 🔗 Conceitos
+- [Logit](/pt-br/concepts/ai-ml/logit.md)

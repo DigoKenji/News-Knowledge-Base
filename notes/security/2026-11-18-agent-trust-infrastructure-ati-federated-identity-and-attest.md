@@ -36,6 +36,7 @@ concepts:
 - threat-modeling
 - indirect-prompt-injection
 - zero-trust-architecture
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -91,7 +92,7 @@ The authors ran the attacks in a single-process simulation, with 75 trials per a
 - Attestation relies on measurements reported by the calling agent's host, so it cannot detect falsified reports from a compromised host, and the monitor runs in the same process as the agent.
 - Certificate validity metadata sits outside the signed payload, and the log does not detect deletion of entries from the end of the chain.
 - Four of the five judge models are also among the models being tested, and the authors say they are not fully independent.
-- Certificate transparency, distributed revocation and hardware roots of trust are not built, and encryption of traffic and availability under load are out of scope.
+- Certificate transparency, distributed revocation and hardware roots of trust are not built, and [encryption](/concepts/security/encryption.md) of traffic and availability under load are out of scope.
 - Some Table I values for A12 to A14 are filled in from how the checks work rather than measured.
 - 🔎 Added context: The 84% headline is an average over five models and five wordings, and the authors show that attack success varies strongly by model, so a deployment on one specific model could sit well away from that average.
 - 🔎 Added context: The 174 µs figure covers only the ATI checks, timed on one laptop; a real deployment would also carry signatures and certificates across the network at every hop, which the simulation skips.
@@ -123,4 +124,5 @@ _Interpretation, not the authors' claim:_ ATI would sit as a security proxy in f
 - Confidential computing attestation with TPM and TEE hardware — what the authors say would strengthen the host-trust gap.
 
 ## Concepts
+- [Encryption](/concepts/security/encryption.md)
 [Multi-agent orchestration](/concepts/ai-ml/multi-agent-orchestration.md) · [Model Context Protocol (MCP)](/concepts/ai-ml/model-context-protocol.md) · [OAuth 2.0](/concepts/security/oauth2.md) · [OpenID Connect](/concepts/security/oidc.md) · [Threat modeling](/concepts/security/threat-modeling.md) · [Indirect prompt injection](/concepts/security/indirect-prompt-injection.md) · [Zero-trust architecture](/concepts/security/zero-trust-architecture.md)

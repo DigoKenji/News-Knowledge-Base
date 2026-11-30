@@ -22,6 +22,8 @@ published: '2026-11-20'
 domain: software-engineering
 concepts:
 - verification-tax
+- blast-radius
+- devops
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -170,3 +172,5 @@ Esta é a sua interpretação, não a do autor. Para um Staff Architect, o contr
 
 ## Conceitos
 - [verification-tax](/pt-br/concepts/software-engineering/verification-tax.md)
+- [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md)
+- [DevOps](/pt-br/concepts/software-engineering/devops.md)

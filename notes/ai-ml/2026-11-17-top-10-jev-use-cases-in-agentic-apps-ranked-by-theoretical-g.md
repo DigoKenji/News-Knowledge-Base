@@ -27,6 +27,7 @@ concepts:
 - rag
 - inference-tradeoffs
 - structured-decision-model
+- llm-as-a-judge
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -462,5 +463,8 @@ This is your interpretation, not the author's. Your AI governance background fit
 - [browser-use jev-ultrafast repository](https://github.com/browser-use/jev-ultrafast.git) — the reference implementation of indexed-action browser control, useful for seeing the operation-plus-target pattern in code.
 
 ### To go further
-- LLM-as-a-judge — the older way of using a model to grade outputs, useful for comparing against typed decisions for the same judgments.
+- [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md) — the older way of using a model to grade outputs, useful for comparing against typed decisions for the same judgments.
 - Setting confidence thresholds from an evaluation set — how to calibrate the execute, confirm and block cutoffs the article says must not be copied from a blog.
+
+## 🔗 Concepts
+- [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)

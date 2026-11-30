@@ -25,6 +25,9 @@ concepts:
 - agent-harness
 - inference-tradeoffs
 - multi-agent-orchestration
+- ai-agent
+- fine-tuning
+- distillation
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -385,3 +388,8 @@ Seu trabalho de arquitetura enfrenta a mesma lacuna entre regras declaradas e re
 - Harness-Bench — o relatório sobre a menor variância entre harnesses em backends de modelos mais fortes.
 - Write-up da Baseten sobre o fine-tuning do Gemma 3 27B para notas clínicas — a fonte da ressalva sobre avaliação como sinal de recompensa.
 - Avaliação de aprendizado contínuo do GEPA no Terminal-Bench 2.0 — a fonte da queda de 70,8% para 54,5% em tarefas novas.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
+- [Destilação](/pt-br/concepts/ai-ml/distillation.md)

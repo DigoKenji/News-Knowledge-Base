@@ -25,6 +25,7 @@ concepts:
 - agent-harness
 - multi-agent-orchestration
 - model-context-protocol
+- control-plane
 selected_by: saved-backlog
 content: member-session
 complete: 'no'
@@ -137,3 +138,6 @@ Esta é a sua interpretação, não a do autor. Na arquitetura, o quadro de tick
 - Especificação do OpenAI Symphony e implementação de referência em Elixir — a fonte primária sobre a qual o artigo trata; o artigo não informa a URL.
 - Práticas de harness engineering para repositórios amigáveis a agentes — a pré-condição que, segundo o artigo, decide se um orquestrador tem sucesso.
 - "6 Open-Source AI Coding Tools: Which One Fits Your Workflow?" — a indicação "Also Read" do próprio artigo, para alternativas.
+
+## 🔗 Conceitos
+- [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)

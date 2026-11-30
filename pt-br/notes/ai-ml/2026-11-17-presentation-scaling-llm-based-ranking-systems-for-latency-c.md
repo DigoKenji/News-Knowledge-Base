@@ -27,6 +27,13 @@ concepts:
 - kv-cache
 - inference-tradeoffs
 - llm-as-a-judge
+- observability
+- tokenization
+- embedding
+- fine-tuning
+- distillation
+- prompt-engineering
+- grpc
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -207,3 +214,12 @@ Quando o caminho da requisição inclui um modelo, o custo é aproximadamente o 
 - O `gc.freeze` do Python e o comportamento do coletor de lixo — a correção para os picos de latência na cauda.
 - Processos de chegada de Poisson para testes de carga — a alternativa ao tráfego sintético igualmente espaçado.
 - Destilação de conhecimento multi-professor e poda estruturada — os dois métodos usados para reduzir o modelo.
+
+## 🔗 Conceitos
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Tokenização](/pt-br/concepts/ai-ml/tokenization.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
+- [Destilação](/pt-br/concepts/ai-ml/distillation.md)
+- [Engenharia de prompt](/pt-br/concepts/ai-ml/prompt-engineering.md)
+- [gRPC](/pt-br/concepts/backend-systems/grpc.md)

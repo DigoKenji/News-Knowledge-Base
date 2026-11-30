@@ -25,6 +25,8 @@ subdomain: appsec
 concepts:
 - threat-modeling
 - model-context-protocol
+- control-plane
+- indirect-prompt-injection
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -128,3 +130,7 @@ Esta é uma interpretação, não uma afirmação dos autores. Se um gateway de 
 - Secure tool manifest and digital signing solution for verifiable MCP and LLM pipelines (Jamshidi et al., 2026) — um desenho de assinatura de manifesto que implementaria a identidade vinculada ao provedor.
 - Beyond typosquatting: an in-depth look at package confusion (USENIX Security 2023) — a analogia de cadeia de suprimento usada pelos autores, estudada em profundidade.
 - Les dissonances: cross-tool harvesting and polluting in pool-of-tools empowered LLM agents (NDSS 2026) — contaminação entre ferramentas na mesma classe de agentes.
+
+## 🔗 Conceitos
+- [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)
+- [Prompt injection indireta](/pt-br/concepts/security/indirect-prompt-injection.md)

@@ -25,6 +25,10 @@ subdomain: ai-agents
 concepts:
 - rag
 - inference-tradeoffs
+- agent-memory
+- calibration
+- semantic-search
+- embedding
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -44,7 +48,7 @@ notion_url: https://app.notion.com/p/41bbaf74172d810d9be8fab230cc53cb
 Jetriever scores each stored memory with the Jev decision model for its usefulness to the current question and ranks by that score, placing the gold exchange first in 84.8% of 125 InMind tasks, where matched BM25 and MiniLM controls reach 1.6% and 0.0%.
 
 ## ❓ The problem
-Most agent memory systems retrieve whatever text resembles the question, using keyword scoring such as BM25 (a classical formula that rewards query words appearing in a document) or embedding similarity (cosine distance between vectors from a text encoder such as MiniLM). That works when the useful memory shares words or entities with the query, but it fails when the link is world knowledge: a stored nut allergy matters for a macaron-recipe request that never mentions nuts, because macarons commonly contain almond flour. The InMind benchmark shows the cost: a backbone given the decisive memory directly answers 84.0% of indirect queries, while the six tested memory systems reach at most 14.4% end-to-end. Asking an LLM to guess search terms first does not fix this, because the space of hidden associations is too large to enumerate and the answering model never sees a memory the retriever did not return. The hard part is scoring every stored memory for usefulness at a cost low enough to cover the whole pool.
+Most [agent memory](/concepts/ai-ml/agent-memory.md) systems retrieve whatever text resembles the question, using keyword scoring such as BM25 (a classical formula that rewards query words appearing in a document) or [embedding](/concepts/ai-ml/embedding.md) similarity (cosine distance between vectors from a text encoder such as MiniLM). That works when the useful memory shares words or entities with the query, but it fails when the link is world knowledge: a stored nut allergy matters for a macaron-recipe request that never mentions nuts, because macarons commonly contain almond flour. The InMind benchmark shows the cost: a backbone given the decisive memory directly answers 84.0% of indirect queries, while the six tested memory systems reach at most 14.4% end-to-end. Asking an LLM to guess search terms first does not fix this, because the space of hidden associations is too large to enumerate and the answering model never sees a memory the retriever did not return. The hard part is scoring every stored memory for usefulness at a cost low enough to cover the whole pool.
 
 ## 💡 The idea
 Instead of asking which memory sounds like the question, Jetriever asks, for each real memory, whether it would help answer the question. The authors say this needs three things at once: broad world knowledge to connect a memory to a query through an unstated fact, scores that separate decisive evidence from merely plausible evidence (a retriever cannot rank hundreds of memories if it calls nearly all of them useful), and scoring cheap enough to run over the whole pool. Jev, a decision model built on pretrained LLMs and trained for calibrated decisions with RLCD (a method the paper cites to TypeSafe), is meant to meet all three, and its utility score is used directly as the retrieval score. The authors' one-line summary is "Find the memory that matters to the answer, not just one that sounds similar."
@@ -84,7 +88,7 @@ The InMind results are the core evidence: on identical 241-exchange pools, Jetri
 ## ⚠️ Limitations
 - The authors state that the MAB sample is 60 of 3,671 questions with no SH-QA questions, so its averages are not the official full-benchmark scores.
 - The authors state that the ReFind comparison is system-level: ReFind's answers come from an earlier run and were not rerun with Jetriever's answer pipeline.
-- The authors state that full-pool scoring is practical at the tested sizes but not free at any scale, and that a cheaper first-stage cascade, per-question latency distributions and direct calibration tests remain untested.
+- The authors state that full-pool scoring is practical at the tested sizes but not free at any scale, and that a cheaper first-stage cascade, per-question latency distributions and direct [calibration](/concepts/ai-ml/calibration.md) tests remain untested.
 - The authors describe the paper as "a modest paper" that does not clear the bar for a mainstream AI conference, and mark it as a research draft.
 - 🔎 Added context: the InMind setup plants one decisive memory among 240 background exchanges. Real stores may hold several near-duplicate or contradictory memories, and the paper does not test ranking under those conditions.
 - 🔎 Added context: InMind is the same group's earlier benchmark (reference 1 shares three authors with this paper), so the main evidence uses a benchmark the authors designed for the phenomenon they study.
@@ -107,7 +111,7 @@ This is interpretation, not the authors' claim. Jetriever would sit as a rerank 
 - [When Your Agent Opens the Chat App (reference 3)](https://arxiv.org/abs/2608.12888) — ReFind, the source of the MAB comparison.
 - [BM25 Wins at Scale (reference 4)](https://arxiv.org/abs/2607.26497) — evidence that BM25 is a strong RAG baseline.
 - [Is Complex Agentic Memory Always Needed? (reference 5)](https://arxiv.org/abs/2610.30755) — naive RAG versus memory systems.
-- [A-RAG (reference 7)](https://arxiv.org/abs/2602.03442) — agent-chosen keyword and semantic search, a baseline.
+- [A-RAG (reference 7)](https://arxiv.org/abs/2602.03442) — agent-chosen keyword and [semantic search](/concepts/ai-ml/semantic-search.md), a baseline.
 - [TypeSafe, AI primer: RLCD and calibrated decisions (reference 8)](https://docs.typesafe.ai/introduction/machine-learning-primer) — how Jev is trained for calibrated decisions.
 - [Introducing System One Models & Jev (reference 9)](https://typesafe.ai/blog/introducing-system-one-models-and-jev) — the decision model Jetriever uses.
 - [Laya Typed-Decisions model card (reference 10)](https://huggingface.co/convaiinnovations/laya-typed-decisions) — the BERT-based scorer in the 20-question comparison.
@@ -121,3 +125,9 @@ This is interpretation, not the authors' claim. Jetriever would sit as a rerank 
 - Calibration of LLM decision probabilities — the paper says direct calibration tests are still needed.
 - Cascade retrieval: a cheap first stage before expensive per-item scoring — the paper's proposed next experiment.
 - Approximate nearest-neighbour indexes — the alternative the paper's complete-reranking design avoids.
+
+## 🔗 Concepts
+- [Agent memory](/concepts/ai-ml/agent-memory.md)
+- [Calibration](/concepts/ai-ml/calibration.md)
+- [Semantic search](/concepts/ai-ml/semantic-search.md)
+- [Embedding](/concepts/ai-ml/embedding.md)

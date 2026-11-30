@@ -20,6 +20,9 @@ published: '2026-11-23'
 domain: security
 concepts:
 - oidc
+- serverless
+- embedding
+- attack-surface
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -221,3 +224,6 @@ No trabalho de um arquiteto, isso se aplica à governança de dependências: qua
 
 ## 🔗 Conceitos
 - [oidc](/pt-br/concepts/security/oidc.md)
+- [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Superfície de ataque](/pt-br/concepts/security/attack-surface.md)

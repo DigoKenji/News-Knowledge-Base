@@ -21,7 +21,9 @@ source_type: blog
 published: '2026-11-16'
 domain: architecture
 subdomain: business-architecture
-concepts: []
+concepts:
+- observability
+- ai-agent
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -29,7 +31,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d81fe948dd7f8c07737f9
 ---
 
 ## 🎯 Core thesis
-Telecom operators now deliver more data for less revenue per unit, so the real payoff of AI lies in network operations, and it has to rest on governance and observability before agents can deliver it.
+Telecom operators now deliver more data for less revenue per unit, so the real payoff of AI lies in network operations, and it has to rest on governance and [observability](/concepts/cloud-infra/observability.md) before agents can deliver it.
 
 ## 🧭 Why the author wrote it
 The article starts from a squeeze: in Q2 2026 the average price per gigabyte fell 13.4% year on year while data use per user rose 16.8%, and capex is contracting worldwide. If the thesis holds, AI investment should be justified by operational results such as repair time, escalations and alert volume, not mainly by customer-service chatbots. The byline marks the piece as sponsored or cobranded content with e-Core, and its main voice is an e-Core executive, so the vendor-sourced figures should be read with that in mind.
@@ -101,7 +103,7 @@ Pereira concludes that the starting point is governance and visibility. AI works
 
 ### Governance before agents
 **The model:** AI agents add value only on top of governance, observability, defined processes and mapped data assets.
-**How to apply it:** Before approving an AI agent, check that its inputs, decisions and results are observable and that the process it acts on is defined.
+**How to apply it:** Before approving an [AI agent](/concepts/ai-ml/ai-agent.md), check that its inputs, decisions and results are observable and that the process it acts on is defined.
 
 ### Correlate, do not count
 **The model:** An alert is evidence only in context. Cross-referencing weather, equipment status and regional data turns alert volume into a diagnosis.
@@ -150,3 +152,7 @@ The article cites no links. The sources it names are listed below.
 - IBM, generative AI in network operations — source of the MTTR, technician and escalation ranges.
 - Intent-based networking — the target model behind IDC's view of AI as telecom infrastructure.
 - Alert correlation and AIOps — the technique behind the article's point that alert volume is noise without context.
+
+## 🔗 Concepts
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)

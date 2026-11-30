@@ -29,6 +29,7 @@ concepts:
 - structured-decision-model
 - calibration
 - knowledge-graph
+- ontology
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -1536,4 +1537,5 @@ Sua experiência com watsonx.governance se encaixa bem na camada de proveniênci
 - W3C PROV-O e SHACL — o vocabulário de proveniência e a linguagem de formas por trás do armazenamento e do validador.
 
 ## Conceitos
+- [Ontologia](/pt-br/concepts/data/ontology.md)
 [Harness de agente](/pt-br/concepts/ai-ml/agent-harness.md) · [Modelo de decisão estruturado](/pt-br/concepts/ai-ml/structured-decision-model.md) · [Calibração](/pt-br/concepts/ai-ml/calibration.md) · [Grafo de conhecimento](/pt-br/concepts/data/knowledge-graph.md)

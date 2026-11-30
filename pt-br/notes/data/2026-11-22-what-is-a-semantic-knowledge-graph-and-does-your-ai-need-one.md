@@ -27,6 +27,7 @@ concepts:
 - rag
 - ai-agent
 - multi-agent-orchestration
+- ontology
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -145,3 +146,4 @@ Para um Staff Architect que decide como os agentes obtêm contexto corporativo, 
 - [Geração aumentada por recuperação](/pt-br/concepts/ai-ml/rag.md)
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Orquestração multiagente](/pt-br/concepts/ai-ml/multi-agent-orchestration.md)
+- [Ontologia](/pt-br/concepts/data/ontology.md)

@@ -25,6 +25,10 @@ subdomain: llm-engineering
 concepts:
 - inference-tradeoffs
 - kv-cache
+- quantization
+- speculative-decoding
+- fine-tuning
+- caching
 selected_by: discovery
 content: open
 complete: 'no'
@@ -43,7 +47,7 @@ The article's introduction names two routes. The first is "bare metal": with tim
 
 The second route is an inference provider. Most companies contract with a provider that operates large GPU fleets and makes it easy to onboard and start using open models quickly. The article then lists the challenges of this route: tail latencies, cache hit rates, rate limits and more. It frames these as the core of "inference engineering", a set of practices the author believes software engineers should learn.
 
-The author spoke with three providers, Modal, Fireworks AI and Baseten. The article's roadmap covers: what inference providers are and how they differ from labs; when to switch; how to choose a model, provider and deployment; Stage 1 (multi-tenant API replacement); the signs you have outgrown it; Stage 2 (dedicated GPU nodes); and speculative decoding.
+The author spoke with three providers, Modal, Fireworks AI and Baseten. The article's roadmap covers: what inference providers are and how they differ from labs; when to switch; how to choose a model, provider and deployment; Stage 1 (multi-tenant API replacement); the signs you have outgrown it; Stage 2 (dedicated GPU nodes); and [speculative decoding](/concepts/ai-ml/speculative-decoding.md).
 
 > 🔎 Added context: "Multi-tenant" means many customers share the same endpoint and hardware. "Dedicated" means capacity reserved for one customer.
 
@@ -51,7 +55,7 @@ The author spoke with three providers, Modal, Fireworks AI and Baseten. The arti
 Owning or leasing the GPUs yourself. High fixed effort, lowest marginal cost per token once running.
 
 ### Inference engineering
-The practices of running LLM workloads reliably and cheaply: latency, caching, capacity, rate limits and deployment choices. The article presents it as increasingly useful for software engineers, not only for ML specialists.
+The practices of running LLM workloads reliably and cheaply: latency, [caching](/concepts/backend-systems/caching.md), capacity, rate limits and deployment choices. The article presents it as increasingly useful for software engineers, not only for ML specialists.
 
 ## 1. What are inference providers & how do they differ from AI labs?
 ### Inference provider
@@ -59,7 +63,7 @@ An inference provider sells access to LLMs that it runs on users' behalf. From t
 
 ### Three vendor strategies
 - **Modal** sees itself as a cloud infrastructure provider whose offering is programmable through its SDKs. It supports inference natively through those SDKs and leans on the open-source ecosystem for efficient inference. Performance tweaks are merged upstream. Richard Gong, Inference Lead at Modal, says: "when you run code on Modal, you should be able to see all the code that's running."
-- **Fireworks** positions itself as a provider for specialized AI workloads. Most of its business is dedicated deployments, often including fine-tuning and latency guarantees. Fireworks also offers forward-deployed researchers to help post-train custom models. Its CTO, Dmytro Dzhulgakov, says: "our tagline is specialized intelligence, which means we will tune everything from model to infrastructure for your particular use case."
+- **Fireworks** positions itself as a provider for specialized AI workloads. Most of its business is dedicated deployments, often including [fine-tuning](/concepts/ai-ml/fine-tuning.md) and latency guarantees. Fireworks also offers forward-deployed researchers to help post-train custom models. Its CTO, Dmytro Dzhulgakov, says: "our tagline is specialized intelligence, which means we will tune everything from model to infrastructure for your particular use case."
 - **Baseten** describes itself as an all-in-one place to build agents. It starts with an infrastructure layer offering uptime guarantees, flexible commercial terms and no vendor lock-in. It then adds layers for agentic workloads on top of inference: sandboxes, governance services and self-serve post-training.
 
 ### Why providers are not interchangeable
@@ -104,7 +108,7 @@ Dedicated hardware with open-source models makes it possible to work with a prov
 - **Niche use cases.** You improve quality where general-purpose models are not good enough, often because the data is not publicly available. The Fireworks team says legal and medical projects tend to benefit.
 
 ## 3. Choosing a model, provider, and deployment strategy
-Most providers offer the same models, so the differences lie in performance and quality. Quality can differ by default context length, since some providers cap it below what the model supports. Quantization (compressing weights to lower numerical precision) and default temperature (how random outputs are) also matter. The article's practical approach has three decisions, in order: the model, the provider (based on quality, performance and cost), and the deployment model (multi-tenant service or dedicated GPU nodes).
+Most providers offer the same models, so the differences lie in performance and quality. Quality can differ by default context length, since some providers cap it below what the model supports. [Quantization](/concepts/ai-ml/quantization.md) (compressing weights to lower numerical precision) and default temperature (how random outputs are) also matter. The article's practical approach has three decisions, in order: the model, the provider (based on quality, performance and cost), and the deployment model (multi-tenant service or dedicated GPU nodes).
 
 ### Choosing a model
 The most obvious approach is to run an eval set against the candidate models. Satya Nadella, Microsoft's CEO, is quoted in the article as arguing that private evals will become a major part of tech companies' intellectual property:
@@ -208,3 +212,9 @@ Your interpretation, not the author's: the article's three-stage path maps well 
 - Private evals as IP — the Satya Nadella interview discussed in the article, on why your own evals will matter more than public benchmarks.
 - Speculative decoding — the article's final topic (not in the available text), where a cheap draft model proposes tokens for the main model to verify.
 - Prompt caching and stateless LLM APIs — the caching discussion the article continues, worth reading alongside your own cache metrics.
+
+## 🔗 Concepts
+- [Quantization](/concepts/ai-ml/quantization.md)
+- [Speculative decoding](/concepts/ai-ml/speculative-decoding.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Caching](/concepts/backend-systems/caching.md)

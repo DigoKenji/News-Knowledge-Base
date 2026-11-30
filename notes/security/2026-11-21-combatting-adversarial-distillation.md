@@ -22,6 +22,11 @@ published: '2026-11-20'
 domain: security
 concepts:
 - distillation
+- reinforcement-learning
+- ai-gateway
+- fine-tuning
+- software-engineering
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -64,7 +69,7 @@ The concern is especially clear in dual-use domains such as cybersecurity and bi
 OpenAI's models help users with coding and defensive cybersecurity tasks. A second model trained on many of those benign outputs may learn skills that also apply to offensive cybersecurity tasks. The model that produces the training data is called the teacher, and the model that learns from it is called the student. The article's internal study asks how distillation, especially distillation that involves reasoning traces, may transfer risky cyber capabilities.
 
 ### Exact reasoning traces versus reasoning summaries
-The study used the content normally visible to users (final responses, reasoning summaries and tool interactions) as its baseline for distillation. It then tested how much additional cyber capability transfers when the student has access to the teacher's exact reasoning traces. Each training run started from the same pretrained student model. The supervised fine-tuning dataset consisted primarily of trajectories from Astra-level teacher models working on coding and defensive cybersecurity tasks, and each trajectory included every step the model took, including tool interactions and the final response. Each student was evaluated after fine-tuning and again after a lightweight round of reinforcement learning in cybersecurity and coding environments.
+The study used the content normally visible to users (final responses, reasoning summaries and tool interactions) as its baseline for distillation. It then tested how much additional cyber capability transfers when the student has access to the teacher's exact reasoning traces. Each training run started from the same pretrained student model. The supervised [fine-tuning](/concepts/ai-ml/fine-tuning.md) dataset consisted primarily of trajectories from Astra-level teacher models working on coding and defensive cybersecurity tasks, and each trajectory included every step the model took, including tool interactions and the final response. Each student was evaluated after fine-tuning and again after a lightweight round of [reinforcement learning](/concepts/ai-ml/reinforcement-learning.md) in cybersecurity and coding environments.
 
 > 🔎 Added context: Supervised fine-tuning trains a model further on example inputs and desired outputs. Reinforcement learning trains a model by rewarding outcomes it should produce, and "lightweight" here means a small round of it.
 
@@ -72,7 +77,7 @@ After supervised fine-tuning, the student trained on exact reasoning traces gene
 
 The article concludes that protecting reasoning traces can limit cyber capability transfer, even when the underlying task is one allowed under its usage policies. Across many such interactions, exact reasoning traces can teach a student skills that generalize beyond the tasks the teacher originally performed. OpenAI says it will keep studying how much additional capability transfers across different student models and distillation training recipes.
 
-Footnote 1 notes that Anthropic reported a similar advantage when training on full reasoning transcripts rather than summaries, on SWE-bench Verified, a software engineering benchmark. OpenAI says its result shows this advantage extends to frontier cybersecurity.
+Footnote 1 notes that Anthropic reported a similar advantage when training on full reasoning transcripts rather than summaries, on SWE-bench Verified, a [software engineering](/concepts/software-engineering/software-engineering.md) benchmark. OpenAI says its result shows this advantage extends to frontier cybersecurity.
 
 ## Defenses that reinforce one another
 ### Request-level and campaign-level defense
@@ -163,7 +168,7 @@ OpenAI has also shared findings through the Frontier Model Forum and through app
 - Shared indicators of compromise and consistent safeguard standards let other providers investigate related abuse on their own services.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. For an architect working on AI governance, the article suggests that the most important controls sit at the boundaries of model use: inspecting requests, screening outputs on every channel, and setting reuse rules across users, workspaces and model families. Those boundaries map onto where you would place an AI gateway or a policy enforcement point in an enterprise landscape. The question it raises for your architecture work: if your organization fine-tunes or distills from vendor models, which provenance and reuse rules govern the reasoning traces and outputs you keep, and who verifies them?
+This is your interpretation, not the author's. For an architect working on AI governance, the article suggests that the most important controls sit at the boundaries of model use: inspecting requests, screening outputs on every channel, and setting reuse rules across users, workspaces and model families. Those boundaries map onto where you would place an [AI gateway](/concepts/ai-ml/ai-gateway.md) or a policy enforcement point in an enterprise landscape. The question it raises for your architecture work: if your organization fine-tunes or distills from vendor models, which provenance and reuse rules govern the reasoning traces and outputs you keep, and who verifies them?
 
 ## 📚 Reading plan
 ### From the article
@@ -180,4 +185,8 @@ This is your interpretation, not the author's. For an architect working on AI go
 
 ## Concepts
 - [distillation](/concepts/ai-ml/distillation.md)
-
+- [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
+- [AI gateway](/concepts/ai-ml/ai-gateway.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Software engineering](/concepts/software-engineering/software-engineering.md)
+- [Encryption](/concepts/security/encryption.md)

@@ -26,6 +26,8 @@ concepts:
 - correlated-failure
 - silent-failure
 - cascading-failure
+- chaos-engineering
+- scalability
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -134,3 +136,5 @@ Esta é a sua interpretação, não a do autor. No trabalho de um arquiteto, as 
 - [Falha correlacionada](/pt-br/concepts/backend-systems/correlated-failure.md)
 - [Falha silenciosa](/pt-br/concepts/backend-systems/silent-failure.md)
 - [Falha em cascata](/pt-br/concepts/backend-systems/cascading-failure.md)
+- [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md)
+- [Escalabilidade (vertical e horizontal)](/pt-br/concepts/backend-systems/scalability.md)

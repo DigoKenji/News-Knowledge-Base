@@ -23,6 +23,8 @@ domain: ai-ml
 subdomain: llm-engineering
 concepts:
 - structured-decision-model
+- calibration
+- generative-models
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -59,7 +61,7 @@ The author stresses that you are not asking Jev to invent an answer from scratch
 > 🔎 Added context: A "probability distribution" here means a set of likelihoods across the allowed options, such as 0.7 for one category and 0.3 for another. The confidence value is derived from that distribution, as the article explains later.
 
 ## Why not just use a regular AI model?
-You can. The author concedes that general language models already handle classification and structured answers. The pitch is not that these tasks were impossible before. It is that a model built specifically for them can handle certain decisions with less time and cost than a general-purpose language model. The article notes that LangChain describes Jev as a complement to generative models, not a replacement.
+You can. The author concedes that general language models already handle classification and structured answers. The pitch is not that these tasks were impossible before. It is that a model built specifically for them can handle certain decisions with less time and cost than a general-purpose language model. The article notes that LangChain describes Jev as a complement to [generative models](/concepts/ai-ml/generative-models.md), not a replacement.
 
 The contrast offered is between deciding whether a customer needs a refund and writing a thoughtful reply that explains the refund policy. Both require understanding the message, but one output is a decision the application acts on, and the other is language. The distinction matters most when software has thousands of small decisions to make.
 
@@ -147,5 +149,9 @@ The article cites no links, so there are no URLs to follow from it. It names Typ
 ### To go further
 - TypeSafe's Playground and quickstart, as named in the article, to test one decision on your own text before any integration: useful for the 100-example experiment the author proposes.
 - LangChain's model-routing integration, as the article describes it, for the cheaper-versus-capable routing pattern.
-- Confidence calibration for classifiers (how probability and confidence scores map to real accuracy), needed to set review thresholds for Choice and Score outputs.
+- Confidence [calibration](/concepts/ai-ml/calibration.md) for classifiers (how probability and confidence scores map to real accuracy), needed to set review thresholds for Choice and Score outputs.
 - Cost accounting for multi-step LLM workflows (per-step latency and per-request token billing), needed to measure the complete workflow the article recommends.
+
+## 🔗 Concepts
+- [Calibration](/concepts/ai-ml/calibration.md)
+- [Generative models (VAE, GAN, diffusion, autoregressive)](/concepts/ai-ml/generative-models.md)

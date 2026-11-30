@@ -29,6 +29,7 @@ concepts:
 - machine-learning
 - concept-drift
 - human-in-the-loop
+- calibration
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -178,3 +179,4 @@ Como arquiteto, você já desenha etapas de revisão, caminhos de escalada e tri
 - [Aprendizado de máquina](/pt-br/concepts/ai-ml/machine-learning.md)
 - [Deriva de conceito (concept drift)](/pt-br/concepts/ai-ml/concept-drift.md)
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)

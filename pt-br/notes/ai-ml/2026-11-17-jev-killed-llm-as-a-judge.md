@@ -29,6 +29,8 @@ concepts:
 - rag
 - calibration
 - position-bias
+- reinforcement-learning
+- shadow-testing
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -365,3 +367,7 @@ O texto do artigo não cita URLs. O MT-Bench (Zheng et al., 2023) é citado sem 
 - Framework CALM da IBM Research — o catálogo de 12 tipos de viés em modelos populares.
 - Estudo de viés de posição com 15 juízes e cerca de 150.000 instâncias — a evidência de instabilidade de repetição versus estabilidade.
 - Material de lançamento do Jev da TypeSafe AI e sua listagem no OpenRouter — verifique a documentação atual do fornecedor e as replicações independentes antes de se apoiar nas afirmações.
+
+## 🔗 Conceitos
+- [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
+- [Teste sombra](/pt-br/concepts/software-engineering/shadow-testing.md)

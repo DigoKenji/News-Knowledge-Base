@@ -26,6 +26,7 @@ concepts:
 - adr
 - agent-harness
 - llm-as-a-judge
+- spec-driven-development
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -33,7 +34,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d81878993f04066a929ee
 ---
 
 ## 🎯 Core thesis
-No spec-driven development framework has won a year after the field had fifteen contenders; the right pattern depends on the type of change, and the cost of keeping a spec true after a second requirement change is the part nobody has measured.
+No [spec-driven development](/concepts/software-engineering/spec-driven-development.md) framework has won a year after the field had fifteen contenders; the right pattern depends on the type of change, and the cost of keeping a spec true after a second requirement change is the part nobody has measured.
 
 ## 🧭 Why the author wrote it
 The author starts from a team choosing a spec framework now, with one public per-change-type measurement in hand, in which four frameworks landed within the noise band on merged tickets at first delivery. If the thesis is right, the decision should be made per type of change (bug fix, feature in an existing codebase, change across components), and each option should be tested at the second requirement change, not chosen as a product.
@@ -284,3 +285,6 @@ This is your interpretation, not the author's. The article's decision order (typ
 - Agarwal and coauthors (CMU and Google), 2026 study — the implementation drift and spec decay distinction and the 81.5% and 77.6% figures.
 - Garg's reviewer pilot (InfoQ, September 2026) — recall versus attribution when reviewing against an approved spec.
 - OpenSpec issues #1246 and #1387, as cited in the article — the overlapping-deltas and stale-base problem and its remaining gap.
+
+## 🔗 Concepts
+- [Spec-driven development](/concepts/software-engineering/spec-driven-development.md)

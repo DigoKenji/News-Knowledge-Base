@@ -18,7 +18,9 @@ source: InfoQ
 source_type: blog
 published: '2026-11-18'
 domain: backend-systems
-concepts: []
+concepts:
+- control-plane
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -117,3 +119,7 @@ Uma computação unificada usa um único caminho de código tanto para dados nea
 - Shuffle push-based do Apache Spark (Magnet, Spark 3.2) — o design que o Celeborn substitui na LinkedIn.
 - Consenso Raft e Apache Ratis — o modelo de replicação e eleição de líder por trás do control plane.
 - Batch e streaming unificados no Apache Flink — o modelo de processamento por trás da plataforma convergida de backfill da LinkedIn.
+
+## 🔗 Conceitos
+- [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

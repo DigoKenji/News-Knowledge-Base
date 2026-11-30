@@ -23,6 +23,8 @@ domain: ai-ml
 subdomain: ml-governance
 concepts:
 - llm-as-a-judge
+- fine-tuning
+- position-bias
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d810a8885c55d50d4cd8a
@@ -79,7 +81,7 @@ Avoid contamination (use data newer than the training cutoff), close shortcuts s
 Most modern evals use another model as an [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md), since no human team can read every transcript. Graders can fail silently, so the post recommends:
 
 - Use atomic yes/no criteria rather than one holistic score, and state what does not meet each one.
-- Keep the grader blind to design metadata, prefer a different model than the one tested, and check for length and position bias.
+- Keep the grader blind to design metadata, prefer a different model than the one tested, and check for length and [position bias](/concepts/ai-ml/position-bias.md).
 - Fail loudly: flag and exclude items the grader breaks on.
 - Validate against human labels with chance-corrected agreement.
 
@@ -95,7 +97,7 @@ Break results out by category and always report uncertainty. Multi-turn interval
 Report the full configuration. For Claude Fable 5.1, the appropriate response rate differed by up to 34 points between the raw API and claude.ai, where the system prompt applies. Record versions, settings, prompts and grader version, and never compare scores from different graders.
 
 ## Disclose flaws responsibly
-Reviewing self-harm transcripts, Anthropic saw Claude sometimes implicitly validate self-harm as a coping strategy. A system prompt instruction against it raised the cited appropriate response rate on claude.ai to 94%, from 60% on the API. The lesson is to run evals continuously during fine-tuning, and to tell developers about severe flaws and allow time for a fix before publishing.
+Reviewing self-harm transcripts, Anthropic saw Claude sometimes implicitly validate self-harm as a coping strategy. A system prompt instruction against it raised the cited appropriate response rate on claude.ai to 94%, from 60% on the API. The lesson is to run evals continuously during [fine-tuning](/concepts/ai-ml/fine-tuning.md), and to tell developers about severe flaws and allow time for a fix before publishing.
 
 ## Patterns & Techniques Spotted
 - **Fixed-opener multi-turn simulation:** a shared first turn and a separate model playing the user, so scenarios diverge realistically yet stay comparable.
@@ -115,3 +117,7 @@ Reviewing self-harm transcripts, Anthropic saw Claude sometimes implicitly valid
 
 ---
 *Summary generated: 2026-11-16*
+
+## 🔗 Concepts
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Position bias](/concepts/ai-ml/position-bias.md)

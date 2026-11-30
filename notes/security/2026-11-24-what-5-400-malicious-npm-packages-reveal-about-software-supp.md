@@ -21,6 +21,9 @@ published: '2026-11-23'
 domain: security
 concepts:
 - oidc
+- serverless
+- embedding
+- attack-surface
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -93,7 +96,7 @@ A lifecycle script is a command in package.json that npm runs automatically at c
 > 🔎 Added context: The package.json file is the manifest that npm reads to describe and install a package.
 
 ### Typosquatting
-Typosquatting publishes a package whose name imitates a popular one, relying on a typo to catch installs. The article finds it is a minority tactic here, with 13% of packages embedding a popular name and under 5% within two character edits. Most of the set therefore does not depend on misspelling a well-known name.
+Typosquatting publishes a package whose name imitates a popular one, relying on a typo to catch installs. The article finds it is a minority tactic here, with 13% of packages [embedding](/concepts/ai-ml/embedding.md) a popular name and under 5% within two character edits. Most of the set therefore does not depend on misspelling a well-known name.
 
 ## Compromise indicators
 Compromised legitimate packages differ from attacker-created ones on version-level change signals. 78% of compromised versions add or modify a lifecycle script, against 4% of attacker-created packages. 23% show a change of maintainer or publisher. Most compromises go through the legitimate account and leave ownership records unchanged.
@@ -138,14 +141,14 @@ Compromised legitimate packages are 7% of the set and over 99% of its download e
 Worm-compromised versions are distinguishable from attacker-created packages. All execute through a lifecycle script, one third read cloud credentials or the Kubernetes service-account token, and 44% trigger obfuscation rules. They receive public advisories within hours of publication. The August wave's highest-exposure victims were republished through OIDC trusted publishing from compromised CI environments rather than stolen tokens. Across the period, 85% of packages in the malicious set published via trusted publishing are compromises. The December 2025 token revocation directed maintainers toward trusted publishing, and later compromise activity targeted the publishing pipeline directly.
 
 ### Trusted publishing
-Trusted publishing lets a CI workflow publish to npm using an OIDC identity instead of a stored long-lived token. The article's data shows that moving to it did not remove the attack surface; it moved the target to the CI environment that publishes. The December 2025 revocation pointed maintainers toward this path, which makes the pipeline the thing to protect.
+Trusted publishing lets a CI workflow publish to npm using an OIDC identity instead of a stored long-lived token. The article's data shows that moving to it did not remove the [attack surface](/concepts/security/attack-surface.md); it moved the target to the CI environment that publishes. The December 2025 revocation pointed maintainers toward this path, which makes the pipeline the thing to protect.
 
 > ❌ **Anti-pattern — Treating trusted publishing as the fix:** Moving to trusted publishing and assuming the pipeline is safe, without protecting the CI environment that holds publish rights. **Why people do it:** the revocation pushed maintainers toward it, so it looks like the end state. **Consequence:** compromised CI environments republished the highest-exposure packages in the August wave, and 85% of trusted-publishing packages in the set are compromises. **Fix:** see the added context below.
 
 > 🔎 Added context: The article gives no fix. A common mitigation is to harden the CI environment and limit which workflows and branches can publish.
 
 ## Shared legitimate services
-38% of packages, and 42% of those with a network indicator, communicate with a legitimate third-party service. Serverless hosting is the most common, and Cloudflare Workers alone serves several hundred packages from a comparable number of accounts. Code-hosting and paste sites follow, then Telegram, Discord and Slack webhooks. A small population retrieves its payload address from a smart contract through a public blockchain RPC endpoint; two thirds of these are heavily obfuscated and 42% ship a compiled binary. 8% of droppers carry no resolvable host, because the second-stage URL is built at runtime.
+38% of packages, and 42% of those with a network indicator, communicate with a legitimate third-party service. [Serverless](/concepts/cloud-infra/serverless.md) hosting is the most common, and Cloudflare Workers alone serves several hundred packages from a comparable number of accounts. Code-hosting and paste sites follow, then Telegram, Discord and Slack webhooks. A small population retrieves its payload address from a smart contract through a public blockchain RPC endpoint; two thirds of these are heavily obfuscated and 42% ship a compiled binary. 8% of droppers carry no resolvable host, because the second-stage URL is built at runtime.
 
 ### Serverless hosting
 Serverless hosting runs code on a cloud provider's platform without the attacker managing a server. The article reports it as the most common legitimate service used, and Cloudflare Workers alone serves several hundred packages. Traffic to a well-known provider is harder to block by reputation alone than traffic to an unknown host.
@@ -220,3 +223,6 @@ In an architect's work this applies to dependency governance: which registries a
 
 ## 🔗 Concepts
 - [oidc](/concepts/security/oidc.md)
+- [Serverless](/concepts/cloud-infra/serverless.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Attack surface](/concepts/security/attack-surface.md)

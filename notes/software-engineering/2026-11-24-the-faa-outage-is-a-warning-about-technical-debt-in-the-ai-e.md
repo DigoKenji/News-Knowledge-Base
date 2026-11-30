@@ -21,6 +21,8 @@ published: '2026-11-23'
 domain: software-engineering
 concepts:
 - cascading-failure
+- technical-debt
+- chaos-engineering
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -28,7 +30,7 @@ notion_url: https://app.notion.com/p/422baf74172d8187911ffccf3c865aba
 ---
 
 ## 🎯 Core thesis
-Generating code faster with AI does not make a system stronger, so businesses keep AI's gains only by investing in retiring the technical debt that new code adds to legacy systems.
+Generating code faster with AI does not make a system stronger, so businesses keep AI's gains only by investing in retiring the [technical debt](/concepts/software-engineering/technical-debt.md) that new code adds to legacy systems.
 
 ## 🧭 Why the author wrote it
 The author starts from the November 13 nationwide FAA ground stop and the November 16 Chase banking disruptions, and argues that naming one culpable company misses why the wider system was so vulnerable. If the thesis is right, leaders should judge AI-assisted development by the cost of operating, changing and integrating software, not only by how fast it is written.
@@ -121,9 +123,11 @@ This is your interpretation, not the author's. In architecture work, the warning
 
 ### To go further
 - Cascading failures in distributed systems — how one overloaded component can shift load onto its neighbours until the system as a whole fails.
-- Chaos engineering — deliberately injecting faults to see how a running system behaves, matching the article's call to test failure conditions.
+- [Chaos engineering](/concepts/backend-systems/chaos-engineering.md) — deliberately injecting faults to see how a running system behaves, matching the article's call to test failure conditions.
 - Architecture decision records — a way to capture why older systems were built as they were, before institutional knowledge is lost.
 - The author's research with Geoffrey Parker and Burcu Tan on AI-assisted coding and technical debt — interviews and a simulation model; the article gives no title, so search by the authors' names.
 
 ## 🔗 Concepts
 - [cascading-failure](/concepts/backend-systems/cascading-failure.md)
+- [Technical debt](/concepts/software-engineering/technical-debt.md)
+- [Chaos engineering](/concepts/backend-systems/chaos-engineering.md)

@@ -22,6 +22,8 @@ published: '2026-11-20'
 domain: software-engineering
 concepts:
 - verification-tax
+- blast-radius
+- devops
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -75,7 +77,7 @@ Three things make one change harder to prove than another: whether the code is n
 The easy side is a minor new feature where the engineer still controls the tools and the quality checks are already in place. The hard side is a major change to an older system built with very little supervision. There the context must be rebuilt, so the same change costs more to prove. Proof may then require contract tests, integration checks, security or performance evidence, and explicit human sign-off.
 
 ### Blast radius
-How much proof a change needs depends on its business impact and blast radius, meaning how much else the change can take down. The small edit illustrates this, because it broke the step that gives a paying customer working access.
+How much proof a change needs depends on its business impact and [blast radius](/concepts/software-engineering/blast-radius.md), meaning how much else the change can take down. The small edit illustrates this, because it broke the step that gives a paying customer working access.
 
 ### Evidence checkpoints
 Teams collect proof at different checkpoints, such as finished tests, completed reviews and checked requirements. The closer a change gets to release, the higher the bar. The handoff carries what the next stage would otherwise have to rebuild.
@@ -168,3 +170,5 @@ This is your interpretation, not the author's. For a Staff Architect, the handof
 
 ## Concepts
 - [verification-tax](/concepts/software-engineering/verification-tax.md)
+- [Blast radius](/concepts/software-engineering/blast-radius.md)
+- [DevOps](/concepts/software-engineering/devops.md)

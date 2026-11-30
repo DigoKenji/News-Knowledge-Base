@@ -23,6 +23,9 @@ domain: security
 subdomain: appsec
 concepts:
 - model-context-protocol
+- ai-agent
+- distillation
+- incident-response
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -36,7 +39,7 @@ Adversaries have moved past manual prompting. Autonomous, multi-agent LLM framew
 GTIG and Mandiant report on the last quarter of adversary use of generative AI, following earlier reports on the shift from prompting toward autonomy. The starting problem is that attacks which once needed a skilled operator at every step are compressing into automated pipelines. If the thesis holds, defenders must plan for shorter patch windows, higher attack volume, and attackers who need little human involvement.
 
 ## Executive Summary
-The article says threat actors are moving beyond basic prompting to autonomous multi-agent frameworks, automated exploitation pipelines, and alternative monetization such as LLMJacking, which it calls a "critical inflection point." The scope covers cyber crime, espionage, and information operations. The findings rest on Mandiant incident response, GTIG actor tracking, and platform telemetry. The section also states Google's defensive position: model-level safeguards, threat intelligence, containment, the Google AI Threat Defense (AITD) architecture, and BeyondZero.
+The article says threat actors are moving beyond basic prompting to autonomous multi-agent frameworks, automated exploitation pipelines, and alternative monetization such as LLMJacking, which it calls a "critical inflection point." The scope covers cyber crime, espionage, and information operations. The findings rest on Mandiant [incident response](/concepts/security/incident-response.md), GTIG actor tracking, and platform telemetry. The section also states Google's defensive position: model-level safeguards, threat intelligence, containment, the Google AI Threat Defense (AITD) architecture, and BeyondZero.
 
 It lists five trends from the last quarter.
 
@@ -137,7 +140,7 @@ In late August 2026, threat actors exploited two PaperCut print management flaws
 ### PHP vulnerabilities and the flood of false POCs
 CVE-2026-109618 and CVE-2026-109619 in PHP were found with LLM-enabled analysis. Before official patches on October 21, 2026, a POC video and early patched code were published. Researchers and attackers could compare versions and try to build exploits before a patch existed. In the days after the patch, hundreds of claimed but non-functional POCs, likely LLM-generated, appeared. Defenders had to verify or debunk them while watching for real exploitation.
 
-**Mitigations (from the article):** Google introduced Big Sleep, an AI agent from Google DeepMind and Project Zero that searches for unknown vulnerabilities. Google Cloud combines code review, secure-by-default libraries, and automated scanning with agents such as CodeMender. It also runs a Vulnerability Reward Program and maintains Project Zero.
+**Mitigations (from the article):** Google introduced Big Sleep, an [AI agent](/concepts/ai-ml/ai-agent.md) from Google DeepMind and Project Zero that searches for unknown vulnerabilities. Google Cloud combines code review, secure-by-default libraries, and automated scanning with agents such as CodeMender. It also runs a Vulnerability Reward Program and maintains Project Zero.
 
 ## Full Integration of LLMs into Information Operations
 GTIG assesses with high confidence that IO actors have moved from LLM experiments to full operational integration. This covers state-sponsored groups (the article names Russia, the PRC, and Iran), commercial IaaS vendors, and IPM networks. Actors embed LLMs in routine tradecraft, including SEO manipulation, editing seeded articles, and generating and publishing influence content. Some long-running campaigns have improved in quality, and IPM networks can now produce clickbait that resembles state-backed campaigns in theme and volume. The author cautions that better content does not mean more impact.
@@ -222,7 +225,7 @@ Phishing-as-a-Service (PhaaS) operators use LLMs to build tools for low-skilled 
 Google's defense combines model-level safeguards, threat intelligence, containment protocols, and red teaming. It introduced the Secure AI Framework (SAIF) and argues that the industry needs security standards for responsible AI deployment.
 
 ### Proactive model and platform defenses
-Google feeds active threat monitoring into safety classifiers and guardrails. Against model extraction, also called "distillation," attacks it deployed real-time defenses that degrade unauthorized "student" models and detect attempts to clone proprietary logic. It disables the projects and accounts of bad actors.
+Google feeds active threat monitoring into safety classifiers and guardrails. Against model extraction, also called "[distillation](/concepts/ai-ml/distillation.md)," attacks it deployed real-time defenses that degrade unauthorized "student" models and detect attempts to clone proprietary logic. It disables the projects and accounts of bad actors.
 
 For enterprises, Google built Google AI Threat Defense (AITD), which combines Gemini and other frontier models, Wiz risk prioritization, automated remediation from Gemini and CodeMender, and Mandiant intelligence. It uses light models for continuous scanning and specialized frontier models for high-risk vulnerabilities.
 
@@ -269,3 +272,8 @@ This is a threat model for systems that run LLM agents or hold LLM credentials. 
 ### To go further
 - OWASP Top 10 for LLM Applications — a checklist for application-level risks in LLM-backed systems, including the agent and credential issues above.
 - MITRE ATT&CK — map the article's LLMJacking TTP table to techniques and detections your team already tracks.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Distillation](/concepts/ai-ml/distillation.md)
+- [Incident response](/concepts/security/incident-response.md)

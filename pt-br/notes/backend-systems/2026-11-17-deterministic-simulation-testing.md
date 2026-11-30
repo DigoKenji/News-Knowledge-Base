@@ -25,6 +25,7 @@ subdomain: system-design
 concepts:
 - deterministic-simulation-testing
 - linearizability
+- chaos-engineering
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -792,3 +793,6 @@ Poucos arquitetos constroem um simulador, mas a pergunta vale para qualquer serv
 
 ### Para ir além
 - Artigo do USENIX ATC 2020 sobre cenários de erro de fsync, citado no artigo, para testes de falha de armazenamento.
+
+## 🔗 Conceitos
+- [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md)

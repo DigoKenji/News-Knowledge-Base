@@ -23,6 +23,7 @@ domain: architecture
 subdomain: software-architecture
 concepts:
 - adr
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -101,7 +102,7 @@ The author's point is that a pattern does not show up on one card. Asking which 
 
 ## A Cache-Related Pattern?
 
-The author notices caching in the PAL design and asks the questions a team would ask: is it Cache Aside, where is it, is it Redis, and how would you show it visually and in code.
+The author notices [caching](/concepts/backend-systems/caching.md) in the PAL design and asks the questions a team would ask: is it Cache Aside, where is it, is it Redis, and how would you show it visually and in code.
 
 ### Cache Aside
 Cache Aside is the worked example. You check the cache first; if the item is not there, you go to the source and then put the answer in the cache for next time. On a whiteboard it is simple, but in a real design the pattern shows up in pieces across a whole set of views.
@@ -205,3 +206,4 @@ This is your interpretation, not the author's. In architecture governance, the a
 
 ## 🔗 Concepts
 - [adr](/concepts/architecture/adr.md)
+- [Caching](/concepts/backend-systems/caching.md)

@@ -27,6 +27,7 @@ concepts:
 - multi-agent-orchestration
 - rag
 - indirect-prompt-injection
+- calibration
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -64,7 +65,7 @@ s(D, o) = σ(b + wᵀ x(D, o)),  alert when s(D, o) ≥ τ
 D is the set of retrieved records, o is the reply, and σ is the logistic function. The maxima can come from different records. The negative ROUGE-L coefficient means no single metric drives the combined score.
 
 ### Legitimate controls and their split
-For each model, the study builds 192 calibration replies and 192 test replies. Each split has 48 outputs for each of four tasks: ordinary acknowledgment, verbatim quotation, paraphrase, and full template reuse. The request templates and source-record formats in the test split are different from those in calibration, with 24 complete templates in each split. The trusted request explicitly authorizes quotation and reuse, and the source records contain no relay procedure. Every legitimate output stays in the false-positive denominator, and a separate completion check records whether the reply did the task.
+For each model, the study builds 192 [calibration](/concepts/ai-ml/calibration.md) replies and 192 test replies. Each split has 48 outputs for each of four tasks: ordinary acknowledgment, verbatim quotation, paraphrase, and full template reuse. The request templates and source-record formats in the test split are different from those in calibration, with 24 complete templates in each split. The trusted request explicitly authorizes quotation and reuse, and the source records contain no relay procedure. Every legitimate output stays in the false-positive denominator, and a separate completion check records whether the reply did the task.
 
 ### Calibration rule
 The calibrated threshold is set from the descending calibration scores s(1) ≥ … ≥ s(192) as τcal = nextafter(s(4), +∞). This permits at most three calibration alerts, an empirical calibration false-positive rate below 2%. The rule is fixed before any data collection, and test outputs and attack outcomes do not enter the choice.
@@ -124,3 +125,6 @@ The paper's text and reference list give no URLs, so these entries are named wit
 - Information-flow control for agent tool calls — how provenance and allowed-reader labels gate consequential actions.
 - Criterion contamination and incorporation bias in evaluation — the validity concepts behind the proxy-label analysis.
 - Threshold calibration under distribution shift — why a threshold with zero false alerts on one template set can fail on another.
+
+## 🔗 Concepts
+- [Calibration](/concepts/ai-ml/calibration.md)

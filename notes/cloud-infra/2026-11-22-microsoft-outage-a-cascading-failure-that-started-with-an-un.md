@@ -26,6 +26,8 @@ concepts:
 - correlated-failure
 - silent-failure
 - cascading-failure
+- chaos-engineering
+- scalability
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -81,7 +83,7 @@ Steven Eric Fisher calls this the biggest red flag: "If your testing doesn't ade
 Shipley describes the outage as failing "in a spectacularly edge case way," and adds that "this is the first time I can think of where bigger, better servers were part of the root cause of a bug like this." The failure needed several conditions at once: a dormant defect, a particular hardware class, a traffic shift and lost capacity. Each condition is rare, but together they were enough.
 
 ## 'Latent defects become systemic failures'
-Mike Wilkes, enterprise CISO at Aikido Security, says "newer, more powerful hardware actually amplified the failure, a reminder that scalability and resilience are not synonymous." He adds that "latent defects become systemic failures when engineering assumptions collide with production reality."
+Mike Wilkes, enterprise CISO at Aikido Security, says "newer, more powerful hardware actually amplified the failure, a reminder that [scalability](/concepts/backend-systems/scalability.md) and resilience are not synonymous." He adds that "latent defects become systemic failures when engineering assumptions collide with production reality."
 
 ### Status page on the same infrastructure
 Wilkes calls it "the most embarrassing revelation" that "Microsoft's status page was itself disrupted by the outage." The system meant to report the outage depended on the infrastructure that had failed.
@@ -124,7 +126,7 @@ This is your interpretation, not the author's. In an architect's work, the lesso
 ### From the article
 - None. The article body cites no links.
 ### To go further
-- Chaos engineering and fault injection — to see how a system behaves when components fail on purpose, which tests recovery paths this article says were missed.
+- [Chaos engineering](/concepts/backend-systems/chaos-engineering.md) and fault injection — to see how a system behaves when components fail on purpose, which tests recovery paths this article says were missed.
 - Load testing that reproduces production traffic mix and hardware — to design tests that would have hit the high-core machines.
 - Failure domains and cell-based isolation — to understand how shared dependencies defeat redundancy, the core issue in the gateway failover.
 
@@ -132,3 +134,5 @@ This is your interpretation, not the author's. In an architect's work, the lesso
 - [Correlated failure](/concepts/backend-systems/correlated-failure.md)
 - [Silent failure](/concepts/backend-systems/silent-failure.md)
 - [Cascading failure](/concepts/backend-systems/cascading-failure.md)
+- [Chaos engineering](/concepts/backend-systems/chaos-engineering.md)
+- [Scalability (vertical and horizontal)](/concepts/backend-systems/scalability.md)

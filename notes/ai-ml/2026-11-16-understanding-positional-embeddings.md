@@ -25,6 +25,8 @@ subdomain: llm-engineering
 concepts:
 - rope
 - kv-cache
+- embedding
+- caching
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d814881fcc33b2038e53a
@@ -43,7 +45,7 @@ notion_url: https://app.notion.com/p/41abaf74172d814881fcc33b2038e53a
 Raschka explains how LLMs encode token position, from the learned absolute embeddings in GPT-2 to [RoPE](/concepts/ai-ml/rope.md) and the choices recent open-weight models make. It is a deliberately technical foundation for a later architecture-trends article, with visual examples, some math and a small PyTorch implementation.
 
 ## 1. Where position information enters an LLM
-Position information is added at different points. GPT-2 adds a position vector right after the token embedding. MiniMax-M3 injects it inside attention in each block, using RoPE. Plain self-attention can't tell "The red fox jumps over the gray fox" from its swapped version, since the tokens and embeddings are identical. A causal mask supplies some implicit order, but it can't distinguish a gap of one position from ten, so explicit signals still help.
+Position information is added at different points. GPT-2 adds a position vector right after the token [embedding](/concepts/ai-ml/embedding.md). MiniMax-M3 injects it inside attention in each block, using RoPE. Plain self-attention can't tell "The red fox jumps over the gray fox" from its swapped version, since the tokens and embeddings are identical. A causal mask supplies some implicit order, but it can't distinguish a gap of one position from ten, so explicit signals still help.
 
 ## 2. Adding a position vector to each token embedding
 
@@ -95,7 +97,11 @@ In the author's gallery, full RoPE in every softmax layer is still the most comm
 - 📄 Attention Is All You Need (2017), no URL in source text → the source of the sinusoidal encodings and the relative-offset hypothesis.
 - 📚 The Impact of Positional Encoding on Length Generalization in Transformers, no URL in source text → the NoPE paper and its length-generalization experiments.
 - 🔗 Fractional Rotation, Full Potential?, no URL in source text → the study of partial RoPE at 1B to 8B scale.
-- 📚 Understanding and Coding the KV Cache in LLMs from Scratch (Raschka), no URL in source text → useful context on how caching affects long-context memory.
+- 📚 Understanding and Coding the KV Cache in LLMs from Scratch (Raschka), no URL in source text → useful context on how [caching](/concepts/backend-systems/caching.md) affects long-context memory.
 
 ---
 *Summary generated: 2026-11-16*
+
+## 🔗 Concepts
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Caching](/concepts/backend-systems/caching.md)

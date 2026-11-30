@@ -23,6 +23,10 @@ domain: ai-ml
 subdomain: ai-agents
 concepts:
 - rag
+- llm-as-a-judge
+- embedding
+- ontology
+- knowledge-graph
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -162,3 +166,9 @@ Esta é a sua interpretação, não a do autor. O padrão se aplica a qualquer f
 - Geração aumentada por recuperação — como a qualidade da recuperação limita as respostas fundamentadas.
 - Ponderação por decaimento exponencial — como a recuperação ponderada por recência é ajustada na prática.
 - Ontologias jurídicas e grafos de conhecimento — a camada de representação que a Uber planeja explorar.
+
+## 🔗 Conceitos
+- [LLM como juiz](/pt-br/concepts/ai-ml/llm-as-a-judge.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Ontologia](/pt-br/concepts/data/ontology.md)
+- [Grafo de conhecimento](/pt-br/concepts/data/knowledge-graph.md)

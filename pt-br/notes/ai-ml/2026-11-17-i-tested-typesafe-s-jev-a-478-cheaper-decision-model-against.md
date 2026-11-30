@@ -27,6 +27,7 @@ concepts:
 - inference-tradeoffs
 - calibration
 - structured-decision-model
+- open-weight-model
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -180,3 +181,6 @@ Esta é a sua interpretação, não a do autor. Em um papel de arquitetura de n�
 - ChaosNLI (distribuições de rótulos humanos para inferência em pares de sentenças) — a origem da medição de discordância e o melhor modelo para testar suas próprias decisões ambíguas.
 - Calibração de modelos e regras de pontuação adequadas — necessárias para julgar se as probabilidades de um modelo são confiáveis antes de construir uma cascata sobre elas.
 - Padrões de cascata e roteamento de modelos para controle de custo de LLMs — o padrão geral por trás do resultado "Jev primeiro, depois escalar".
+
+## 🔗 Conceitos
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)

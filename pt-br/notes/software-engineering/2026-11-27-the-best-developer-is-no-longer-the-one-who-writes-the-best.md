@@ -34,6 +34,8 @@ concepts:
 - technical-debt
 - version-control-code-review
 - software-engineering
+- hallucination
+- devops
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -223,3 +225,5 @@ O autor pede que os leitores compartilhem uma mudança que notaram no próprio d
 - [technical-debt](/pt-br/concepts/software-engineering/technical-debt.md)
 - [version-control-code-review](/pt-br/concepts/software-engineering/version-control-code-review.md)
 - [software-engineering](/pt-br/concepts/software-engineering/software-engineering.md)
+- [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)
+- [DevOps](/pt-br/concepts/software-engineering/devops.md)

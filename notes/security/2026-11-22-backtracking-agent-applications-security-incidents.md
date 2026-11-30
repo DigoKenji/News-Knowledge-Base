@@ -1,8 +1,8 @@
 ---
 type: Paper Summary
 title: Backtracking Agent Applications Security Incidents
-description: Origin, a cross-layer graph tool, correctly identifies the compromise entry point in all eight agent-app attack
-  incidents tested.
+description: Origin backtracks agent-application incidents to their entry point using inferred function regions, correct in
+  all eight tested incidents.
 resource: https://arxiv.org/abs/2611.26525
 tags:
 - security
@@ -14,8 +14,8 @@ tags:
 - memory-poisoning
 - information-flow-control
 generated:
-  by: claude-haiku (Project_News daily run)
-  at: '2026-11-22T07:00:00-03:00'
+  by: claude-haiku (Project_News Monday review, re-expanded from the full text)
+  at: '2026-11-30T06:47:00-03:00'
 sources:
 - resource: https://arxiv.org/abs/2611.26525
   title: Backtracking Agent Applications Security Incidents
@@ -27,98 +27,113 @@ source_type: arxiv
 published: '2026-11-19'
 domain: security
 concepts:
-- ai-agent
-- agent-memory
+- ai-security
 - indirect-prompt-injection
-- rag
-- multi-agent-orchestration
 - memory-poisoning
+- ai-agent
+- rag
+- incident-response
 - information-flow-control
+- observability
 selected_by: discovery
 content: open
-complete: 'no'
+complete: 'yes'
 notion_url: https://app.notion.com/p/420baf74172d8139a64adaef06d9f6e4
 ---
 
 ## 🎯 In one sentence
-Origin, a backtracking tool built on a cross-layer graph, identifies the correct compromise entry point (CEP) in all eight attack incidents tested, across five open-source agent applications, with a single candidate per incident.
+Across eight attack incidents in five popular agent applications, an analyst using Origin identified the compromise entry point in all eight, while Joern and CodeQL, even when handed the correct answer, failed to verify it in every case.
 
 ## ❓ The problem
-When an LLM agent application is attacked, responders must find the compromise entry point (CEP): the function call that first let malicious content into the app. The two dominant attacks are indirect prompt injection (IPI), where instructions hidden in retrieved content such as web pages hijack the agent, and memory and context poisoning (MC-Poison), where malicious data is written into a store the agent later reads. The usable evidence is a trajectory log, which records agent functionality such as planning or recalling memory, and the source code; but the log rarely names the responsible function call, so the analyst must bridge the two layers by hand. In the paper's GPT-Researcher example, static taint analysis (tracing data from a source call through program variables to a sink) flagged 1,895 API calls as candidates, and log-guided pruning left 1,518 that still needed manual inspection, which the authors say would take hours. Existing static analyzers reason only about program variables and have no notion of which agent functionality a variable serves.
+Agent applications wrap a language model in code that calls tools, reads web pages and files, and keeps memory. The authors cite a Gartner forecast that enterprise apps with task-specific agents will rise from under 5% in 2025 to about 40% by the end of 2026. Two attack classes lead the OWASP list for agents: [indirect prompt injection](/concepts/security/indirect-prompt-injection.md) (IPI), where instructions hidden in content the agent reads, such as a web page, take over its behaviour, and memory and context poisoning (MC-Poison), where malicious data is written into memory or a knowledge base and retrieved later. After an incident, responders must find the compromise entry point (CEP), meaning the one function call whose return value first carried the malicious data into the application. The usable evidence is a trajectory log, which records agent steps such as planning, tool calls and memory recall, plus the source code, but the log names agent functions and not the code call that fetched the bad content. Static taint analysis, which follows untrusted data through variables, can trace the flow, yet in GPT-Researcher it produced 1,895 candidate API calls, log-guided pruning left 1,518, and an analyst would need hours of manual reading to choose one.
 
 ## 💡 The idea
-Instead of matching code to agent functions one by one, the authors group agent functionalities into a few regions according to the kind of information source they touch. An external source is anything outside the app, such as user input, a web page, an email or LLM output; an internal source is something inside the app, such as a knowledge base or memory. Each region is a set of program variables that implement one group of functionality, so an analyst can ask a region-level question such as `CHECK PA DEPENDS_ON RR` and get back a small graph. The hard step is assigning variables to regions, because a name like `loader` or `ret_data` says nothing about its role. The authors handle that by encoding the steps an analyst takes during code inspection as a few rules, which need only a small set of developer-provided labels.
+The key observation is that agent functions fall into a few groups according to the kind of information source they touch: internal sources such as knowledge bases and memory, and external sources such as user input, web pages and LLM output. The authors call each group a region and attach a region to every function in a graph that is also linked to the variables taint analysis tracks. An analyst can then ask a question at the region level, such as whether data from the web reaches the prompt, and the graph returns only the functions on those flows, before any code is read. Regions are not hand-typed for every function: a developer labels only the functions that touch information sources, and rules propagate those labels along tainted paths, imitating the four questions an analyst asks when reading code. The paper gives no separate analogy; its framing is a semantic gap between the agent-functionality layer, where trajectory logs live, and the code-execution layer, where CEPs live.
 
 ## ⚙️ How it works
+### Component 1: Developer labels on information sources
+The developer supplies a table that marks each function as EXT (it interacts with external sources such as users, LLMs or public web content) or INT (it touches internal sources such as the application's stored history or knowledge base). The table is collected once per application and reused across investigations, and only functions that call built-in or library APIs need a label. Labeling by hand means checking every remaining API call, which is slow: 353 of GPT-Researcher's 607 functions need examination. To reduce that work, the authors prompt an LLM with each function's calls and code, and it returns a report with one decision per call: EXT, INT, both, application_call, no_source_access or unresolved. The developer then checks the report rather than labeling from scratch.
 
-### Cross-Layer Dependency Graph (CLDG)
-The CLDG is a directed graph with two planes. The variable plane comes from forward taint propagation from the return value of every API call in the app, context-, flow- and field-sensitive, so any CEP matching the definition lies on a path in it. The function plane holds every function reachable from those API calls, and each function node receives a region label. Cross-plane edges connect each function to every program variable it defines or uses, which lets a region-level answer be traced back to concrete variables.
+### Component 2: Variable-level taint graph
+Origin runs context-, flow- and field-sensitive forward taint propagation from the return value of every API call in the application. The result is the variable plane: every variable that can receive tainted data, with edges showing how taint moves between variables. The same variable in two different statements is two nodes. Because propagation starts from every API call, any CEP that matches the definition must lie on a path in this plane. A function enters the function plane if any of its variables appears in the variable plane, and each function is linked to its variables. The implementation patches three Joern gaps: generator expressions, taint stored in instance attributes (self.x), and incomplete call graphs under dynamic dispatch, the last addressed with type-informed indirect call resolution.
+
+### Component 3: Region inference
+Every function receives one of five regions. Perceiving (Per) passively reads external input. Planning and Acting (PA) stores LLM responses and makes application-initiated calls to outside systems. Recalling and Reflecting (RR) reads internal sources or stores summaries of past activity. Prompt Kitchen (PK) assembles the prompt sent to the model. Unknown (UNK) covers everything else. Three label propagation rules carry labels forward from reads, backward from writes, and keep prompt-assembly labels inside one function. Nine condition-action rules, listed in Table 1, turn the answers to four questions (does it touch a source, does it read or write, which kind dominates, does it assemble a prompt) into one region. For example, a function that reads an external source and does not assemble a prompt is Rule 2, which assigns Per. Rule 9 was added after case studies showed that prompt assembly can begin right after reading any source, which the first rule set did not cover.
+
+### Component 4: The cross-layer graph and query language
+The CLDG joins the function plane and the variable plane. In the paper's notation:
 
 ```text
 G = (R, V_fn, λ, E_cross, V_var, E_var)
+R        regions, each a set of agent functionalities and their functions
+V_fn     function nodes reachable from an API call by taint propagation
+λ        maps each function node to its region, or to UNK
+E_cross  links each function node to the variables it defines or uses
+V_var    variable nodes reachable from an API call by taint propagation
+E_var    taint edges between variable nodes
 ```
 
-R is the set of regions (the paper's five representative regions are Per, Perceiving; PA, Planning and Acting; RR, Recalling and Reflecting; PK, Prompt Kitchen; and UNK, Unknown). V_fn is the set of function nodes reachable from API calls. λ maps each function node to a region or UNK. V_var is the set of program variables reachable by taint, and E_var is the set of taint edges between them. E_cross connects each function to the variables it defines or uses.
-
-### Developer labels and region inference
-Before inference, the developer labels each function that touches an information source as EXT (external) or INT (internal); the labels come from a function-to-source table collected once per application. The authors use an LLM to draft this labeling as a structured report, and a human validates it, which cuts the labeling work to reviewing a report. Region inference then applies three label-propagation rules and nine condition-action rules (Table 1). Propagation carries a label forward from a read of a source and backward from a write, and tags prompt-assembly calls such as `format` or names containing "prompt" within a single function. The condition-action rules combine these labels into a region: a function that receives a user request gets an external label and no prompt-assembly label, so it is classed as Per, which only passively reads external information.
-
-### Query language and evaluation
-An analyst submits `CHECK` queries whose atoms are `DEPENDS_ON` assertions between regions or variables, combined with AND and OR, and chained with an arrow so each step narrows the previous result. A region-level query returns the function nodes on taint paths between the queried regions; the analyst then picks source and sink variables for a variable-level query. Variable-level queries use the call graph and control-flow graphs to keep only control-flow-feasible paths, and the output is a set of function-level paths that shows the CEP. The prototype is about 16 KLoC of Python built on Joern (v4.0.360), with Pyrefly (v0.45.0) for type inference.
+Queries begin with CHECK and combine DEPENDS_ON atoms with AND and OR. DEPENDS_ON asserts that taint flows from one term to another. A term can be a region or a variable identifier, so the analyst moves from region level to variable level. For example:
 
 ```text
 CHECK (PK DEPENDS_ON PA) AND (PA DEPENDS_ON PK)
 ```
 
-This is the query the paper uses for IPI backtracking. The first atom asks whether data from the PA region, such as a crawled web page, can flow into the PK region, where a prompt is assembled. The second asks whether the assembled prompt can flow back into PA, for example when the LLM's output is written to a document.
+asks whether data from PA, such as a crawled web page, can reach PK, and whether PK data can flow back into PA. A region-level query intersects forward reachability from source-region variables with backward reachability from sink-region variables. A variable-level query then uses the call graph and control-flow graph to keep only control-flow-feasible paths, which are returned as function-level paths. A typical investigation uses two queries: a region query to narrow the scope, then a variable query to fix the source and sink. The arrow operator (->) evaluates a second formula only on the result of the first.
 
 ## 🧪 Evidence
 | Setting | Baseline | This paper | Metric |
 |---|---|---|---|
-| 8 incidents, 5 applications: correct CEP | No numeric baseline reported | 8 of 8 correct, 1 candidate each | CEP and path identified (Table 3) |
-| Verifying the CEP path, 8 incidents | Joern 0 of 8, CodeQL 0 of 8, Pysa 1 of 8 (MetaGPT IPI) | 8 of 8 (Origin) | Correct taint path found (Table 4) |
-| Inspection scope | Full variable-level taint graph (100%) | Variable plane reduced to 6.49%–35.76% of original | Share of variable-plane nodes returned (introduction states 64–94% reduction) |
-| Region inference accuracy | Not reported | Precision and recall 0.70 to 0.88 across five apps; aider lowest | Precision and recall |
-| Developer labeling effort | Not reported | 2.4%–8.9% of functions receive labels | Share of functions with EXT or INT labels |
-| Knowledge collection with LLM report | Manual labeling | Speed +15.4–75.0%, accuracy +8.3–50.4% | Speed and accuracy change (Section 10.8) |
-| Quivr MC-Poison (M), analyst effort | Inspecting 2,615 LoC of Quivr source | 8 function names and 2 taint subgraphs | Code artifacts inspected |
-| Runtime and memory | Not reported | CLDG construction over 95% of total time; queries under 90 ms on average; peak memory under 7 GB | Time and peak memory |
+| CEP backtracking, 8 incidents in 5 apps | Joern and CodeQL given the true CEP and sink: fail 8 of 8. Pysa: succeeds on 1 (MetaGPT IPI) | Origin: correct CEP and path in 8 of 8; two queries in five incidents, four in three | Analyst recovers the ground-truth CEP and path |
+| Region inference accuracy | Not reported | Precision 0.6960 (aider) to 0.8750 (SWE-agent); recall 0.7068 (aider) to 0.8798 (MetaGPT) | Per-function precision and recall against ground truth |
+| Inspection scope | Full variable plane (100%) | 6.49% to 35.76% of variable-plane nodes per region query | Nodes in query result divided by variable plane |
+| Developer labeling effort | Not reported | 2.4% to 8.9% of functions labeled (17 to 119 functions per app) | Labeled functions as a share of application functions |
+| Labeling with LLM report (human study) | Manual labeling, same participants | Speed +15.4% to +75.0%; accuracy 88.9% to 100.0% (+8.3 to +50.4 points) | Functions labeled in 10 minutes; accuracy against reference |
+| Runtime cost | Not reported | CLDG build 6.38 s to 109.09 s; region inference 0.03 s to 1.97 s; query 5.63 ms to 89.38 ms; peak memory 2.51 GB to 7.00 GB | Per application, on one 128 GB machine |
 
-The headline result is eight of eight CEPs identified with one candidate each, but the extract does not say how many analysts or repeated runs were used per incident. The static-tool comparison tests verification rather than discovery: Joern, CodeQL and Pysa were given the ground-truth CEP and sink, and still rarely reported the correct path. All numbers come from the authors' own evaluation on five applications, and region accuracy is given as a range rather than per application. This extract ends mid-sentence in Section 10.5, so Tables 5 to 8 and the appendices were not available to check.
+The results show that the tool recovers a known answer in each of the eight incidents, and each incident had a single CEP candidate after the queries. The contributions list also states a 64–94% reduction in inspection scope against the full taint graph. The Joern and CodeQL failures came from unresolved indirect call targets, lost taint through language constructs and API calls, and stored data (Table 11). The results do not show that the tool finds unknown entry points, since every incident had a known answer, and the paper reports no ablation of the nine region rules. The human study covers only labeling, with four participants each labeling a 200-function set for 10 minutes.
 
 ## ⚠️ Limitations
-- The authors scope the work to predefined-workflow agents (C1), where code rather than the LLM decides control flow. OpenClaw-like agents (C2), where the LLM picks the next functionality at runtime, and agent library frameworks are out of scope and left to future research.
-- Region inference needs developer-provided labels, and the LLM-drafted labels still need human validation.
-- The authors call their condition-action rules "practical rather than exhaustive." aider had the lowest accuracy because its interactive commands are not chained automatically, which yields short, disjoint taint paths.
-- Joern had three limitations that caused false negatives; the authors patched them and added type-informed call resolution through Pyrefly.
-- The authors say the Origin source code will be released on GitHub; the extract contains no link.
-- 🔎 Added context: The eight incidents are attacks the authors built using methods from prior work on five open-source applications; nothing here shows results on production incidents or closed-source systems.
-- 🔎 Added context: The human study had four participants, and the extract does not say how many analysts ran the eight backtracking cases, so the 8-of-8 result rests on a thinly described analyst sample.
+- Scope: the approach covers only predefined-workflow agents, where application code decides control flow (C1). Agents where the LLM picks the next function at runtime (C2, such as OpenClaw-like agents) and agent library frameworks are out of scope.
+- Framework dispatch: static analysis cannot resolve framework-induced indirect call targets, such as LangChain tool dispatch, so those taint paths are missing from the graph.
+- Agentic loops: for LLM-driven loops, the authors say static analysis alone cannot determine which tool introduced malicious data, except in one case they discuss in Section 9.3.
+- Rules: the region rules are "practical rather than exhaustive". Region precision ranges from 0.6960 to 0.8750.
+- Labels: developers still need to label functions, and LLM-generated reports still need human validation.
+- Tooling: Joern's gaps needed patches, and the baseline comparison used modified source copies for some tools to test their behaviour.
+- 🔎 Added context: the backtracking results come from one analyst workflow on eight incidents, and the four-person study tests only labeling, so the paper does not measure how different analysts perform backtracking with the tool.
+- 🔎 Added context: analysts skip nodes by region colour (Section 9.2). In aider, about 30% of predicted labels are wrong (100 false positives among 329 predictions in Table 6), so a misassigned function could drop an entry point out of view.
 
 ## 🏗️ What it means for building systems
-This is interpretation, not the authors' claim. Origin would sit in an agent platform's incident-response path: trajectory and application logs point to the suspect functionality, and a CLDG built offline from the repository gives responders a region-level query interface. The cost is mostly offline, since building the graph dominates runtime and peak memory stays under 7 GB, but someone must maintain the EXT/INT labels as the code changes. To trust it in production you would need the labels reviewed on your own codebase, the false-negative rate measured on a larger incident set, and evidence it works on code the authors did not test.
+This is interpretation, not the authors' claim. The natural home is the incident-response runbook: run the tool offline against the repository and the agent's trajectory logs, after triage has ruled out the model itself. The cost is modest for a one-time build, with CLDG construction of 6.38 s to 109.09 s and peak memory of 2.51 GB to 7.00 GB, plus 17 to 119 labeled functions per application, which a team could keep current through code review. Before trusting it, I would plant known poisoned memory or web content in a staging copy, confirm the tool returns the planted entry point, and check the region labels on the functions that matter. The authors' advice to log a function's arguments just before the entry-point call is a cheap rule to adopt for any agent you run.
 
 ## 🔑 Key takeaways
-- Trajectory logs describe agent functionality but seldom name the function call that caused a compromise, so backtracking needs a bridge between the two layers.
-- The paper's bridge is a cross-layer dependency graph that groups variables into regions by the kind of information source they touch.
-- Origin identified the correct CEP, with one candidate, in all eight incidents across five open-source agent applications.
-- Joern and CodeQL verified none of the eight correct taint paths in Table 4, and Pysa verified one, so generic taint tools are not enough on their own.
-- Region-level queries shrink the variable plane to 6.49%–35.76% of its original size, but the approach depends on developers labeling 2.4%–8.9% of functions and on human review of LLM drafts.
-- When a call is not logged, the authors recommend placing log statements around the CEP call so the application becomes diagnosable for future incidents.
+- Trajectory logs name agent functions but not the code call that let malicious data in, so backtracking needs the code layer.
+- The CLDG links region-labeled functions to a variable-level taint graph, and region queries cut the inspected graph to 6.49% to 35.76% of its nodes.
+- Developers label only 2.4% to 8.9% of functions, and an LLM-drafted report raised labeling speed by 15.4% to 75.0% in the authors' test.
+- In eight incidents across five apps, the analyst identified every entry point, while Joern and CodeQL failed to verify them even when given the answer.
+- Region assignment is a hint, not proof: precision runs from 0.6960 to 0.8750 across the five apps.
+- Scope is predefined-workflow agents; LLM-driven loops and framework-dispatched calls remain open.
 
 ## 📚 Reading plan
 ### From the paper
-- [arXiv:2611.26525](https://arxiv.org/abs/2611.26525) — the full paper; this extract stops in Section 10.5, so read Tables 5 to 8 and the appendices there.
+- [GPT Researcher](https://gptr.dev) — the open-source research agent used as the motivating case.
+- [Securing AI Agents with Information-Flow Control](https://arxiv.org/abs/2505.23643) — the preventive approach the paper contrasts with backtracking.
+- [Defeating Prompt Injections by Design](https://arxiv.org/abs/2503.18813) — a design-level defence to compare with post-incident analysis.
+- [Where LLM Agents Fail and How They can Learn From Failures](http://arxiv.org/abs/2509.25370) — the trajectory-log work the authors build on.
+- [Joern](https://joern.io/) — the static analyzer Origin is built on.
+- [Pysa basics](https://pyre-check.org/docs/pysa-basics/) — the other taint analyzer evaluated.
 ### To go further
-- BackTracker (cited as [45]) — the backtracking-by-dependence idea the paper builds on.
-- Joern, CodeQL and Pysa — the static taint analyzers the paper benchmarks against, and where its false negatives came from.
-- OWASP Top 10 threats for agent applications (cited as [54]) — the threat list that places IPI and MC-Poison as the two most prevalent.
+- Backtracking Intrusions (King and Chen, SOSP 2003) — the origin of backtracking as dependence analysis, which the paper adapts.
+- Not What You've Signed Up For (Greshake et al., 2023) — the source of indirect prompt injection as a threat class.
+- AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases (Chen et al., NeurIPS 2024) — the memory-poisoning attack class used in the evaluation.
+- Panorama: Capturing System-Wide Information Flow for Malware Detection and Analysis (Yin et al., CCS 2007) — the taint-tracking reference behind the CEP definition.
 
-## Concepts
-- [AI agent](/concepts/ai-ml/ai-agent.md)
-- [Agent memory](/concepts/ai-ml/agent-memory.md)
+## 🔗 Concepts
+- [AI security and adversarial machine learning](/concepts/security/ai-security.md)
 - [Indirect prompt injection](/concepts/security/indirect-prompt-injection.md)
-- [Retrieval-augmented generation](/concepts/ai-ml/rag.md)
-- [Multi-agent orchestration](/concepts/ai-ml/multi-agent-orchestration.md)
 - [Memory poisoning](/concepts/security/memory-poisoning.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Retrieval-augmented generation](/concepts/ai-ml/rag.md)
+- [Incident response](/concepts/security/incident-response.md)
 - [Information flow control](/concepts/security/information-flow-control.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)

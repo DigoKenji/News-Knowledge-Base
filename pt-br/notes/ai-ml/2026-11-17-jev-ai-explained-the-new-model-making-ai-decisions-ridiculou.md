@@ -23,6 +23,8 @@ domain: ai-ml
 subdomain: llm-engineering
 concepts:
 - structured-decision-model
+- calibration
+- generative-models
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -150,3 +152,7 @@ O artigo não cita links, então não há URLs para seguir a partir dele. Ele me
 - A integração de roteamento de modelos da LangChain, como descrita no artigo, para o padrão de roteamento entre modelos mais baratos e mais capazes.
 - Calibração de confiança para classificadores (como as pontuações de probabilidade e de confiança se mapeiam para acurácia real), necessária para definir limiares de revisão nas saídas de Choice e Score.
 - Contabilidade de custos para fluxos de LLM com várias etapas (latência por etapa e cobrança de tokens por requisição), necessária para medir o fluxo completo que o artigo recomenda.
+
+## 🔗 Conceitos
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)
+- [Modelos generativos (VAE, GAN, difusão, autorregressivos)](/pt-br/concepts/ai-ml/generative-models.md)

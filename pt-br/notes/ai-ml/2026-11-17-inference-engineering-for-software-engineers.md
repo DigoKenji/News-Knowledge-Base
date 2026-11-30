@@ -25,6 +25,10 @@ subdomain: llm-engineering
 concepts:
 - inference-tradeoffs
 - kv-cache
+- quantization
+- speculative-decoding
+- fine-tuning
+- caching
 selected_by: discovery
 content: open
 complete: 'no'
@@ -210,3 +214,9 @@ Sua interpretação, não a do autor: o caminho de três etapas do artigo se enc
 - Avaliações privadas como propriedade intelectual — a entrevista com Satya Nadella discutida no artigo, sobre por que as suas próprias avaliações vão importar mais do que benchmarks públicos.
 - Decoding especulativo — o tema final do artigo (não está no texto disponível), em que um modelo rascunho barato propõe tokens para o modelo principal verificar.
 - Prompt caching e APIs de LLM sem estado — a discussão sobre cache que o artigo continua, vale ler junto com as suas próprias métricas de cache.
+
+## 🔗 Conceitos
+- [Quantização](/pt-br/concepts/ai-ml/quantization.md)
+- [Decodificação especulativa](/pt-br/concepts/ai-ml/speculative-decoding.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

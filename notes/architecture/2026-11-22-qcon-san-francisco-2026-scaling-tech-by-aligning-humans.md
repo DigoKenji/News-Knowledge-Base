@@ -21,7 +21,9 @@ source_type: blog
 published: '2026-11-21'
 domain: architecture
 subdomain: architecture-governance
-concepts: []
+concepts:
+- ai-agent
+- technical-debt
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -54,7 +56,7 @@ Several product strategies, each with its own direction, began to share similar 
 > 🔎 Added context: The causes and consequences in this note's anti-pattern blocks are my reading, since the talk named the failure modes without explaining them.
 
 ## The playbook: finding the right problem
-Behrens presented the playbook as levels in a video game, and the first level is finding the right problem. He suggested looking at company communications, incident trends, technical debt, conversations with other tech leads and gaps between team charters. The problem is then tested on three questions: is it worth solving now, is it foundational or compounding, and is this the right person to lead it?
+Behrens presented the playbook as levels in a video game, and the first level is finding the right problem. He suggested looking at company communications, incident trends, [technical debt](/concepts/software-engineering/technical-debt.md), conversations with other tech leads and gaps between team charters. The problem is then tested on three questions: is it worth solving now, is it foundational or compounding, and is this the right person to lead it?
 
 ### Foundational or compounding problem
 The article asks whether a problem is foundational or compounding but does not define either term. > 🔎 Added context: In my reading, a foundational problem is one that other work depends on, and a compounding problem grows more costly the longer it waits. The distinction is used to decide whether a problem deserves strategy effort now.
@@ -168,4 +170,8 @@ This is your interpretation, not the author's. For a Staff Architect, the talk i
 The article cites no links, so there is nothing to follow from it.
 ### To go further
 - TOGAF 9.2 business architecture — to compare the talk's technical strategy with TOGAF's wider view of strategies and products.
-- Netflix's internal AI agent work — the experience the talk drew on, although the article names no source.
+- Netflix's internal [AI agent](/concepts/ai-ml/ai-agent.md) work — the experience the talk drew on, although the article names no source.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Technical debt](/concepts/software-engineering/technical-debt.md)

@@ -22,6 +22,8 @@ concepts:
 - control-plane
 - canary-deploy
 - slo-error-budget
+- ai-gateway
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -281,3 +283,5 @@ Esta é a sua interpretação, não a do autor. Na governança de arquitetura, o
 - [control-plane](/pt-br/concepts/cloud-infra/control-plane.md)
 - [canary-deploy](/pt-br/concepts/software-engineering/canary-deploy.md)
 - [SLO error budget](/pt-br/concepts/cloud-infra/slo-error-budget.md)
+- [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

@@ -28,6 +28,8 @@ concepts:
 - ai-agent
 - model-context-protocol
 - bounded-context
+- observability
+- microservices
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -118,7 +120,7 @@ Tech excellence is proactive. It covers more than bugs and OS patching, and asks
 The tenets go beyond customers. Colleague experience matters for the operational systems in stores, and supplier experience matters because suppliers rated Tesco poorly. Other tenets are reuse across markets and business units, offline operation, cyber risk and compliance built in, and cost as a feature. The principles are: composable services; domain design; clear data pathways and data quality; layered security from perimeter to core; multi-tenancy by default, with one deployment serving several countries and businesses; building product capabilities rather than point solutions; and abstractions.
 
 ### Offline operations at the edge
-Thousands of edge devices run in stores where the network can be flaky. Replacing the network would cost hundreds of millions, and grocery margins are about 4% (3% to 4.5%). The same microservices run in the cloud and at the edge, with abstractions that keep business logic and data consistent. If the network fails, the store still identifies loyalty customers, takes card and contactless payments, and handles shelf-edge price updates. The design fails in the customer's favour.
+Thousands of edge devices run in stores where the network can be flaky. Replacing the network would cost hundreds of millions, and grocery margins are about 4% (3% to 4.5%). The same [microservices](/concepts/architecture/microservices.md) run in the cloud and at the edge, with abstractions that keep business logic and data consistent. If the network fails, the store still identifies loyalty customers, takes card and contactless payments, and handles shelf-edge price updates. The design fails in the customer's favour.
 
 ### Cost as a feature
 Public cloud spend was GBP 50 million to 60 million a year four or five years earlier and growing exponentially. For a GBP 50 billion business at about 4% margin, roughly GBP 2 billion, a GBP 100 million cloud bill is a large P&L hit. The author says technology must keep cost a feature, not a constraint, and must know what value it buys.
@@ -163,7 +165,7 @@ The platform changes from a system of record to a system of delegation, because 
 
 ## What Could Have Been Better?
 ### One central tech platform, built early
-Tesco moved to public cloud early, and each team built its own CI/CD, observability and other tooling. Every team claimed to have the best pipeline, but the author wanted one CI/CD pipeline, not 50. Portfolio management came late. With about 6,000 technology staff and hundreds of products, Tesco now uses a product maturity model to place each product on a maturity curve.
+Tesco moved to public cloud early, and each team built its own CI/CD, [observability](/concepts/cloud-infra/observability.md) and other tooling. Every team claimed to have the best pipeline, but the author wanted one CI/CD pipeline, not 50. Portfolio management came late. With about 6,000 technology staff and hundreds of products, Tesco now uses a product maturity model to place each product on a maturity curve.
 
 > ❌ **Anti-pattern — A pipeline per team:** Each team builds its own CI/CD and observability. **Why people do it:** each team believes its own pipeline is the best. **Consequence:** duplicated effort across many pipelines. **Fix:** build one central technology platform early.
 
@@ -254,3 +256,5 @@ Your interpretation, not the author's: this matters for any enterprise architect
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Model Context Protocol (MCP)](/concepts/ai-ml/model-context-protocol.md)
 - [Bounded context](/concepts/architecture/bounded-context.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Microservices](/concepts/architecture/microservices.md)

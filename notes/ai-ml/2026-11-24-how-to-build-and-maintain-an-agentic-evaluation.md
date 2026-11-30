@@ -22,6 +22,8 @@ domain: ai-ml
 concepts:
 - agent-harness
 - ai-agent
+- quantization
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -116,7 +118,7 @@ The agent declares the task finished before observing any command output, here b
 > ❌ **Anti-pattern — reading the score alone:** treating a low pass count as a fitting defect. **Why people do it:** the score is the only summary most harnesses show. **Consequence:** most failures here were early stops and missing packages, not wrong fits. **Fix:** group failed rollouts by cause from the traces: parsing, tool execution, stopping early, or grading.
 
 ## Model comparison
-The authors compared six models on the same eight tasks. Several providers serve one open-weight model with different quantization and context limits, so they pinned one provider per model. With DeepInfra pinned, gpt-oss-120b passed 13 of 24 rollouts, against 11 of 24 on the default provider. Only gpt-oss-120b declared completion in its first response, in 22 of 24 rollouts. Qwen3.8-27B, DeepSeek-V4.1-Flash and MiniMax-M3.1-Flash passed all 24 rollouts, so these tasks cannot rank them.
+The authors compared six models on the same eight tasks. Several providers serve one [open-weight model](/concepts/ai-ml/open-weight-model.md) with different [quantization](/concepts/ai-ml/quantization.md) and context limits, so they pinned one provider per model. With DeepInfra pinned, gpt-oss-120b passed 13 of 24 rollouts, against 11 of 24 on the default provider. Only gpt-oss-120b declared completion in its first response, in 22 of 24 rollouts. Qwen3.8-27B, DeepSeek-V4.1-Flash and MiniMax-M3.1-Flash passed all 24 rollouts, so these tasks cannot rank them.
 
 ### Quantization
 Storing model weights at lower numerical precision to run faster and cheaper, which can change outputs slightly. Two providers serving the same model can therefore score differently.
@@ -352,3 +354,5 @@ This is your interpretation, not the author's: for architecture work, an evaluat
 ## 🔗 Concepts
 - [agent-harness](/concepts/ai-ml/agent-harness.md)
 - [ai-agent](/concepts/ai-ml/ai-agent.md)
+- [Quantization](/concepts/ai-ml/quantization.md)
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md)

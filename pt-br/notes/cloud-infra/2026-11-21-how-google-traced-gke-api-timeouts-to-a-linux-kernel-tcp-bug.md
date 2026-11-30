@@ -21,6 +21,7 @@ published: '2026-11-21'
 domain: cloud-infra
 concepts:
 - control-plane
+- chaos-engineering
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -119,3 +120,4 @@ Esta é a sua interpretação, não a do autor. Em uma arquitetura de plataforma
 
 ## Conceitos
 - [control-plane](/pt-br/concepts/cloud-infra/control-plane.md)
+- [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md)

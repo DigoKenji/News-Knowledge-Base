@@ -20,7 +20,10 @@ source_type: blog
 published: '2024-11-01'
 domain: software-engineering
 subdomain: engineering-leadership
-concepts: []
+concepts:
+- well-architected
+- machine-learning
+- atam
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -207,3 +210,8 @@ Esta é a sua interpretação, não a do autor. Sua experiência em governança 
 - Análise de trade-offs com ATAM — um método estruturado para verificar as afirmações de design que as ferramentas de IA geram.
 - Well-Architected Framework — um conjunto de referência de critérios de revisão para comparar com recomendações de design geradas por IA.
 - Qualidade de dados do CMDB — a base prática de qualquer verificação de conformidade por IA.
+
+## 🔗 Conceitos
+- [Well-Architected Framework](/pt-br/concepts/cloud-infra/well-architected.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)
+- [Análise de trade-offs ATAM](/pt-br/concepts/architecture/atam.md)

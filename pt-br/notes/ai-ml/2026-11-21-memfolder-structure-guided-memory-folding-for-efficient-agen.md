@@ -27,6 +27,7 @@ concepts:
 - rag
 - llm-as-a-judge
 - agent-memory
+- embedding
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -119,3 +120,4 @@ Interpretação, não afirmação dos autores: se você executa um assistente de
 - [rag](/pt-br/concepts/ai-ml/rag.md)
 - [llm-as-a-judge](/pt-br/concepts/ai-ml/llm-as-a-judge.md)
 - [agent-memory](/pt-br/concepts/ai-ml/agent-memory.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)

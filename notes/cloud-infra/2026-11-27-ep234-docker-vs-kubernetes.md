@@ -46,6 +46,7 @@ concepts:
 - large-language-model
 - circuit-breaker
 - text-watermarking
+- microservices
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -186,7 +187,7 @@ Quorum read/write ensures enough replicas agree on each read and each write so t
 > 🔎 Added context: If the number of replicas in a write and the number in a read together exceed the total replica count, every read set shares at least one replica with every write set. The actual guarantee depends on how a given database configures these numbers.
 
 ### Saga
-A saga manages a distributed transaction through a sequence of local transactions across multiple microservices. If one step fails, each earlier step is undone by its own compensating action.
+A saga manages a distributed transaction through a sequence of local transactions across multiple [microservices](/concepts/architecture/microservices.md). If one step fails, each earlier step is undone by its own compensating action.
 
 ## 🧠 Mental models
 ### Image versus container
@@ -237,3 +238,4 @@ This is your interpretation, not the author's. The Docker versus Kubernetes line
 - [large-language-model](/concepts/ai-ml/large-language-model.md)
 - [circuit-breaker](/concepts/backend-systems/circuit-breaker.md)
 - [text-watermarking](/concepts/security/text-watermarking.md)
+- [Microservices](/concepts/architecture/microservices.md)

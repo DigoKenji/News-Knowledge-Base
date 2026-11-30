@@ -27,6 +27,8 @@ concepts:
 - ai-agent
 - model-context-protocol
 - bounded-context
+- observability
+- microservices
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -255,3 +257,5 @@ Sua interpretação, não a do autor: isso importa para qualquer arquiteto corpo
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Model Context Protocol (MCP)](/pt-br/concepts/ai-ml/model-context-protocol.md)
 - [Bounded context](/pt-br/concepts/architecture/bounded-context.md)
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Microservices](/pt-br/concepts/architecture/microservices.md)

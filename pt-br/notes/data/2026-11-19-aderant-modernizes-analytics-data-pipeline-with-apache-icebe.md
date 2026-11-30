@@ -18,7 +18,15 @@ source: AWS Architecture
 source_type: blog
 published: '2026-11-19'
 domain: data
-concepts: []
+concepts:
+- serverless
+- observability
+- ci-cd
+- change-data-capture
+- dead-letter-queue
+- caching
+- identity-access-management
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -250,3 +258,13 @@ Esta é a sua interpretação, não a do autor: a divisão em dois caminhos na g
 - Using Apache Iceberg tables in AWS Glue — o ponto de partida recomendado pelo autor para Iceberg na AWS.
 - AWS Lambda and AWS Glue service documentation — a documentação dos dois serviços dos quais a arquitetura mais depende.
 - AWS Samples repository on GitHub — a arquitetura de referência do autor, com código de exemplo.
+
+## 🔗 Conceitos
+- [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Integração contínua e entrega contínua (CI/CD)](/pt-br/concepts/software-engineering/ci-cd.md)
+- [Captura de alterações de dados (CDC)](/pt-br/concepts/data/change-data-capture.md)
+- [Dead-letter queue](/pt-br/concepts/backend-systems/dead-letter-queue.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Gestão de identidades e acessos (IAM)](/pt-br/concepts/security/identity-access-management.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)

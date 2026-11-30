@@ -24,6 +24,7 @@ subdomain: software-architecture
 concepts:
 - bounded-context
 - modular-monolith
+- software-architecture
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -97,7 +98,7 @@ The team uses ArchUnit to encode architectural constraints as automated tests in
 🔎 Added context: ArchUnit is a library for writing architecture rules as unit-test-style checks, for example that one package may not depend on another. The rules run like any other test, so violations appear in CI.
 
 ### Architectural fitness functions
-The team described these constraints as architectural fitness functions, a concept discussed by Neal Ford and Mark Richards in *Software Architecture: The Hard Parts*. One engineer explained:
+The team described these constraints as architectural fitness functions, a concept discussed by Neal Ford and Mark Richards in *[Software Architecture](/concepts/architecture/software-architecture.md): The Hard Parts*. One engineer explained:
 
 > By codifying our layer boundaries into an ArchUnit test suite, our CI pipeline serves as an automated guardrail, catching structural drift on every pull request before a human reviewer ever sees it.
 
@@ -179,3 +180,4 @@ This is a useful case for an architect who has inherited a tangled service and c
 ## 🔗 Concepts
 - [bounded-context](/concepts/architecture/bounded-context.md)
 - [Modular monolith](/concepts/architecture/modular-monolith.md)
+- [Software architecture](/concepts/architecture/software-architecture.md)

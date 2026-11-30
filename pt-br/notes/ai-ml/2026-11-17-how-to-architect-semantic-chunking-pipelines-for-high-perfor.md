@@ -25,6 +25,7 @@ subdomain: rag
 concepts:
 - rag
 - parent-child-chunking
+- embedding
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -457,3 +458,6 @@ O artigo não cita links.
 - Documentação do sentence-transformers (`SentenceTransformer`, `all-MiniLM-L6-v2`) — o modelo de embeddings e a API de encoding por trás dos exemplos semântico e pai-filho.
 - Hit Rate e Mean Reciprocal Rank como métricas de avaliação de recuperação — a base do benchmark de tamanho de chunk que o artigo recomenda.
 - Pesquisas sobre "lost in the middle" sobre como modelos de linguagem usam contextos longos — o pano de fundo da motivação pai-filho.
+
+## 🔗 Conceitos
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)

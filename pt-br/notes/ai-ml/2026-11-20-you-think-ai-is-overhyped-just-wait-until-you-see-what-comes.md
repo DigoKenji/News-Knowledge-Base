@@ -21,6 +21,7 @@ published: '2026-10-18'
 domain: ai-ml
 concepts:
 - multi-agent-orchestration
+- human-in-the-loop
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -170,3 +171,6 @@ Esta é a divisão entre bolha e tecnologia aplicada ao trabalho de arquitetura:
 - A queda da bolha das pontocom em 2000 e o crescimento posterior da internet — a principal analogia histórica do artigo entre bolha e tecnologia.
 - Orquestração multiagente — a previsão de "muitos agentes pequenos" do artigo depende de como esses sistemas se coordenam.
 - Governança de agentes (registros, controles de acesso, checkpoints com humano no circuito) — o artigo chama isso de motivo pelo qual as empresas podem implantar agentes.
+
+## 🔗 Conceitos
+- [Humano no circuito (human-in-the-loop)](/pt-br/concepts/ai-ml/human-in-the-loop.md)

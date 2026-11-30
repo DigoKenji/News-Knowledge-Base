@@ -31,6 +31,7 @@ concepts:
 - llm-as-a-judge
 - threat-modeling
 - information-flow-control
+- attack-surface
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -112,7 +113,7 @@ This is interpretation, not the authors' claim. In a real architecture, the patt
 - Failure taxonomy of multi-agent LLM systems (Cemri et al., "Why do multi-agent LLM systems fail?") — the taxonomy Kaer's failure templates are derived from.
 - Information-flow control for AI agents (Costa et al., "Securing AI agents with information-flow control") — the endorsement and downgrading ideas Kaer builds on.
 - Control-flow hijacking in multi-agent systems — the attack class the paper names and the reason plan integrity matters.
-- Planning-time attacks on workflows (FlowSteer, Li et al.) — why a plan that the planner can rewrite is itself an attack surface.
+- Planning-time attacks on workflows (FlowSteer, Li et al.) — why a plan that the planner can rewrite is itself an [attack surface](/concepts/security/attack-surface.md).
 
 ## 🔗 Concepts
 - [indirect-prompt-injection](/concepts/security/indirect-prompt-injection.md)
@@ -121,3 +122,4 @@ This is interpretation, not the authors' claim. In a real architecture, the patt
 - [llm-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
 - [threat-modeling](/concepts/security/threat-modeling.md)
 - [information-flow-control](/concepts/security/information-flow-control.md)
+- [Attack surface](/concepts/security/attack-surface.md)

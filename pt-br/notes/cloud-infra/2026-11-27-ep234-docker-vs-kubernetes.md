@@ -45,6 +45,7 @@ concepts:
 - large-language-model
 - circuit-breaker
 - text-watermarking
+- microservices
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -238,3 +239,4 @@ Esta é a sua interpretação, não a do autor. A comparação entre Docker e Ku
 - [large-language-model](/pt-br/concepts/ai-ml/large-language-model.md)
 - [circuit-breaker](/pt-br/concepts/backend-systems/circuit-breaker.md)
 - [text-watermarking](/pt-br/concepts/security/text-watermarking.md)
+- [Microservices](/pt-br/concepts/architecture/microservices.md)

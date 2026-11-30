@@ -30,6 +30,7 @@ concepts:
 - context-engineering
 - adr
 - architecture-diagrams
+- ontology
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -144,7 +145,7 @@ This is your interpretation, not the author's. The article's distinction between
 ### To go further
 - TOGAF architecture repository — the course baseline's own account of where architecture artefacts are held, to compare with the article's view of a repository.
 - Context engineering for LLM agents — how to choose what an agent sees at each call, the mechanism behind task-based provisioning.
-- Architecture decision records — the short documents behind the "decision records" the article mentions; the ADR concept in this ontology gives the baseline.
+- Architecture decision records — the short documents behind the "decision records" the article mentions; the ADR concept in this [ontology](/concepts/data/ontology.md) gives the baseline.
 - Knowledge graphs and ontologies — a data-side way to represent entities and typed links, one implementation route for connected context.
 
 ## Concepts
@@ -152,3 +153,4 @@ This is your interpretation, not the author's. The article's distinction between
 - [Context engineering](/concepts/ai-ml/context-engineering.md)
 - [Architecture decision record](/concepts/architecture/adr.md)
 - [Architecture diagrams and diagram-driven design](/concepts/architecture/architecture-diagrams.md)
+- [Ontology](/concepts/data/ontology.md)

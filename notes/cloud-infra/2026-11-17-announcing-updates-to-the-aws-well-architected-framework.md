@@ -23,6 +23,9 @@ domain: cloud-infra
 subdomain: cloud-platforms
 concepts:
 - well-architected
+- observability
+- machine-learning
+- identity-access-management
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -71,7 +74,7 @@ The release also updated service references throughout the Framework. It removed
 ## Well-Architected Cloud Foundations
 Best practices for account- and organization-level decisions were previously spread across the Framework and reviewed for every workload. Cloud Foundations consolidates them into guidance you apply when you set up or mature a multi-account environment. Of its best practices, 33 come from moving or merging existing practices from the pillars. The article says the rest are newly authored foundational guidance but does not give that split directly; by subtraction, 12 of the 45 are the newly authored ones.
 
-The relocated practices were consolidated and rewritten from an environment-wide perspective. New practices cover centralized event monitoring, an auditable cloud inventory record, and centralized DNS management. The result is 45 best practices across seven capabilities: Multi-account environment; Identity and access management; Central observability management; Resource and inventory management; Security and compliance; Cloud financial management; and Networking and connectivity.
+The relocated practices were consolidated and rewritten from an environment-wide perspective. New practices cover centralized event monitoring, an auditable cloud inventory record, and centralized DNS management. The result is 45 best practices across seven capabilities: Multi-account environment; [Identity and access management](/concepts/security/identity-access-management.md); Central [observability](/concepts/cloud-infra/observability.md) management; Resource and inventory management; Security and compliance; Cloud financial management; and Networking and connectivity.
 
 > ❌ **Anti-pattern — reviewing environment-wide practices for every workload:** Account- and organization-level practices are re-assessed in each workload review. **Why people do it:** the article says these practices were previously spread across the Framework and reviewed per workload, so the habit followed from the old structure. **Consequence:** the article says customers want to assess them once, so repeating them slows each review. **Fix:** assess them once in Cloud Foundations when setting up or maturing the environment, and inherit them in workload reviews.
 
@@ -97,7 +100,7 @@ The policies and reference architectures practice moves to Cloud Foundations. Wi
 Account-level concerns move to Cloud Foundations, including account structure, cost attribution, billing tools, and cost controls, where they form the core of the Cloud financial management capability. Within Cloud Workloads, overlapping practices are combined; decommissioning guidance merges into a single resource lifecycle management best practice. A new best practice covers using generative AI for operational efficiency.
 
 ### Sustainability
-This pillar introduces capabilities and best practices that follow how teams reduce workload impact: measuring and monitoring, provisioning resources, improving workload efficiency, and optimizing data and processing. Earlier general guidance has been converted to best practices based on customer feedback. A new best practice asks teams to use the most resource-efficient computational approach, including a less resource-intensive method or a smaller machine learning model where one meets the requirement. The pillar also expands guidance on combining resource usage efficiency metrics with carbon emissions data from the AWS Sustainability Console and API and from AWS Data Exports. Baselines and targets make progress measurable over time.
+This pillar introduces capabilities and best practices that follow how teams reduce workload impact: measuring and monitoring, provisioning resources, improving workload efficiency, and optimizing data and processing. Earlier general guidance has been converted to best practices based on customer feedback. A new best practice asks teams to use the most resource-efficient computational approach, including a less resource-intensive method or a smaller [machine learning](/concepts/ai-ml/machine-learning.md) model where one meets the requirement. The pillar also expands guidance on combining resource usage efficiency metrics with carbon emissions data from the AWS Sustainability Console and API and from AWS Data Exports. Baselines and targets make progress measurable over time.
 
 ## Call to action
 The article presents the Framework as more than a set of best practices and tools for finding improvement opportunities. It describes it as a mechanism for strengthening governance and driving better outcomes across an organization. Evaluating architecture consistently against best practices builds a culture of continuous improvement and surfaces critical issues before they affect workloads. The updated Framework will be available in 11 languages: English, Spanish, French, German, Italian, Japanese, Korean, Indonesian, Brazilian Portuguese, Simplified Chinese, and Traditional Chinese.
@@ -146,3 +149,8 @@ Your architecture reviews probably mix environment-wide controls with workload-s
 ### To go further
 - AWS Well-Architected Lenses — the technology- and industry-specific extensions the article mentions, including the lenses for generative and agentic AI.
 - The Well-Architected review process — the practice the new two-area structure is designed to make faster and more automatable.
+
+## 🔗 Concepts
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)
+- [Identity and access management (IAM)](/concepts/security/identity-access-management.md)

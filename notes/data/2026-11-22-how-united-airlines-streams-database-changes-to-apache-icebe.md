@@ -24,6 +24,9 @@ domain: data
 concepts:
 - dead-letter-queue
 - change-data-capture
+- serverless
+- scalability
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -31,7 +34,7 @@ notion_url: https://app.notion.com/p/420baf74172d8141800adc0b590c2faa
 ---
 
 ## 🎯 Core thesis
-A serverless change data capture pipeline from Aurora MySQL into Apache Iceberg tables on Amazon S3 can replace stale batch loads of reference data with near-real-time data that several query engines can read, and the Firehose buffer interval lets you trade latency against cost.
+A [serverless](/concepts/cloud-infra/serverless.md) change data capture pipeline from Aurora MySQL into Apache Iceberg tables on Amazon S3 can replace stale batch loads of reference data with near-real-time data that several query engines can read, and the Firehose buffer interval lets you trade latency against cost.
 
 ## 🧭 Why the author wrote it
 United Airlines needed reference data from its operational Aurora MySQL database to reach analysts within minutes while it migrated to a new analytics platform. The legacy batch process could not keep pace, so analysts worked from stale market data and business decisions were delayed. If the thesis holds, a managed streaming pipeline closes that gap without a custom application or servers for the delivery step.
@@ -53,7 +56,7 @@ Iceberg is an open table format whose data files and metadata live on object sto
 > 🔎 Added context: An Iceberg table records each commit as a snapshot, so readers see a consistent state. Time travel reads an earlier snapshot, which is what the article means by time travel.
 
 ### Amazon S3 and Parquet
-S3 holds the Iceberg data and metadata files. The data is stored in columnar Parquet format, which the article credits with durability, scalability and low storage cost. United's tables now hold over 2 TB. Storage is not the only cost: every update also writes a delete file, which adds S3 PUT charges.
+S3 holds the Iceberg data and metadata files. The data is stored in columnar Parquet format, which the article credits with durability, [scalability](/concepts/backend-systems/scalability.md) and low storage cost. United's tables now hold over 2 TB. Storage is not the only cost: every update also writes a delete file, which adds S3 PUT charges.
 
 ### AWS DMS Serverless
 DMS Serverless runs the replication without replication-instance sizing or management, and the walkthrough uses it for that reason. United itself runs standard provisioned DMS. The serverless mode has limits: it does not support custom CDC start points, so a replication stopped longer than the binlog retention window needs a full reload. It also runs inside your VPC with no public IP.
@@ -176,7 +179,7 @@ The Glue database, market_db, is a different resource from the Aurora database o
 The article warns that if the table's S3 location is registered with Lake Formation, you must create the table before registering it. Athena does not support DDL on Iceberg tables whose location is registered with Lake Formation.
 
 ## Step 5: Deploy CloudFormation stack
-The template provisions the Kinesis stream, DMS Serverless replication, Lambda function, Firehose delivery stream, IAM roles and CloudWatch logs. It does not create the source endpoint, VPC infrastructure, S3 bucket, Glue database or Iceberg table. The stack's resources are a Kinesis stream with four shards and 24-hour retention, DMS Serverless replication at 1 to 2 DCUs in full-load-and-CDC mode, a Kinesis target endpoint, the Lambda function, a Firehose delivery stream with an Iceberg destination, IAM roles, a KMS key for log encryption, and log groups.
+The template provisions the Kinesis stream, DMS Serverless replication, Lambda function, Firehose delivery stream, IAM roles and CloudWatch logs. It does not create the source endpoint, VPC infrastructure, S3 bucket, Glue database or Iceberg table. The stack's resources are a Kinesis stream with four shards and 24-hour retention, DMS Serverless replication at 1 to 2 DCUs in full-load-and-CDC mode, a Kinesis target endpoint, the Lambda function, a Firehose delivery stream with an Iceberg destination, IAM roles, a KMS key for log [encryption](/concepts/security/encryption.md), and log groups.
 
 ### CloudFormation
 You create the stack in the console by uploading the template from aws-samples, naming it iceberg-replication-stack, and setting parameters. These include DmsSourceEndpointArn, DmsSubnetGroupArn, DmsVpcSecurityGroupId, DmsSourceSecretArn, the DMS source table market_rule, Glue database market_db, Glue table market_rule, IcebergUniqueKey rule_id, and your S3 bucket. You then acknowledge IAM resource creation. The stack reaches CREATE_COMPLETE when it is done.
@@ -280,3 +283,6 @@ This is the pattern for a near-real-time reference-data feed into a multi-engine
 ## Concepts
 - [Dead-letter queue](/concepts/backend-systems/dead-letter-queue.md)
 - [Change data capture](/concepts/data/change-data-capture.md)
+- [Serverless](/concepts/cloud-infra/serverless.md)
+- [Scalability (vertical and horizontal)](/concepts/backend-systems/scalability.md)
+- [Encryption](/concepts/security/encryption.md)

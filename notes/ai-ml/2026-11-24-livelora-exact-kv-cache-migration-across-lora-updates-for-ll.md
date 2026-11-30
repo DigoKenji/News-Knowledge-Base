@@ -25,6 +25,9 @@ concepts:
 - ai-agent
 - inference-tradeoffs
 - lora
+- embedding
+- fine-tuning
+- logit
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -77,7 +80,7 @@ Publication runs in three phases. Under the serving lock, the coordinator captur
 | Stale K/V, no migration | Top-1 disagreement 8.0-17.3% (six scaling cases); 35.4% under stress | Migrated K/V: zero observed max error vs reference | Top-1 disagreement and K/V error |
 | Normalized-input retention, cadence 256 | Retained-boundary replay: 15.95 ms publication | LiveLoRA normalized: 6.55 ms publication | Publication latency; totals 19,945.65 vs 19,940.61 ms, effectively tied |
 
-The headline 68.98x and 51.06x rows measure publication cost only, in a fixed-history study with Gaussian adapter updates and random-token histories, and the authors state that task-level adaptation quality is unevaluated. Once decoding is included, the savings against full re-prefill fall to 16.24% and 3.90% in the matched 8K traces, and the authors report costs within 0.60% of boundary replay while using 3.42x less storage. The correctness checks are on one 3B model on one GPU: migrated keys and values match the reference exactly, and the logit differences trace to the custom attention kernel rather than to the migration math.
+The headline 68.98x and 51.06x rows measure publication cost only, in a fixed-history study with Gaussian adapter updates and random-token histories, and the authors state that task-level adaptation quality is unevaluated. Once decoding is included, the savings against full re-prefill fall to 16.24% and 3.90% in the matched 8K traces, and the authors report costs within 0.60% of boundary replay while using 3.42x less storage. The correctness checks are on one 3B model on one GPU: migrated keys and values match the reference exactly, and the [logit](/concepts/ai-ml/logit.md) differences trace to the custom attention kernel rather than to the migration math.
 
 ## ⚠️ Limitations
 - Only the final block is adapted. The compact form needs fixed K/V down-projections; trainable down-projections need the larger normalized-input store, and adapting earlier blocks needs replay of the adapted suffix, whose performance the authors do not establish.
@@ -114,8 +117,8 @@ This is interpretation, not the authors' claim. A serving layer for many agents 
 
 ### To go further
 - LoRA: Low-Rank Adaptation of Large Language Models (Hu et al., ICLR 2022) — the adapter method this design builds on.
-- LoRA-FA: Efficient and effective low rank representation fine-tuning — the fixed down-projection idea the design reuses.
-- RoFormer: Enhanced Transformer with Rotary Position Embedding — needed to follow the RoPE step in Eq. (3).
+- LoRA-FA: Efficient and effective low rank representation [fine-tuning](/concepts/ai-ml/fine-tuning.md) — the fixed down-projection idea the design reuses.
+- RoFormer: Enhanced Transformer with Rotary Position [Embedding](/concepts/ai-ml/embedding.md) — needed to follow the RoPE step in Eq. (3).
 - Revisiting dynamic evaluation: Online adaptation for large language models — the streaming-cache setting behind the paper's update intervals.
 
 ## 🔗 Concepts
@@ -124,3 +127,6 @@ This is interpretation, not the authors' claim. A serving layer for many agents 
 - [ai-agent](/concepts/ai-ml/ai-agent.md)
 - [inference-tradeoffs](/concepts/ai-ml/inference-tradeoffs.md)
 - [Low-rank adaptation (LoRA)](/concepts/ai-ml/lora.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Logit](/concepts/ai-ml/logit.md)

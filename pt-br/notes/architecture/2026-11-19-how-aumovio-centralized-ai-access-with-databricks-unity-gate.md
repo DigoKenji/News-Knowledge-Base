@@ -29,6 +29,7 @@ concepts:
 - oidc
 - oauth2
 - ai-gateway
+- infrastructure-as-code
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -225,3 +226,4 @@ Um gateway central coloca em um único serviço compartilhado o acesso a vários
 - [oidc](/pt-br/concepts/security/oidc.md)
 - [oauth2](/pt-br/concepts/security/oauth2.md)
 - [ai-gateway](/pt-br/concepts/ai-ml/ai-gateway.md)
+- [Infraestrutura como código](/pt-br/concepts/cloud-infra/infrastructure-as-code.md)

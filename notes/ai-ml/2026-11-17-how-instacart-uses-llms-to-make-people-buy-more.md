@@ -25,6 +25,14 @@ subdomain: llm-engineering
 concepts:
 - rag
 - inference-tradeoffs
+- machine-learning
+- quantization
+- context-engineering
+- lora
+- embedding
+- fine-tuning
+- distillation
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -51,7 +59,7 @@ Shoppers type loose phrases such as "bread no gluten" that rarely match catalog 
 The article splits product search into three activities: query understanding (QU), retrieval and ranking. QU reads what the user typed, retrieval finds a set of relevant products, and ranking decides the order in which those products are shown. The article's key point is that QU's output drives the other two stages, so a phrase like "bread no gluten" should be read as one shopping intent with a gluten-free attribute and not as three unrelated words.
 
 ### Query understanding (QU)
-QU is the step that infers the shopping intent behind the words in a search box. At Instacart it can produce three kinds of information: product categories that show which parts of the catalog matter, alternative queries that might find suitable products, and structured tags for the product, brand or specific attributes. Retrieval uses these outputs to gather candidates and ranking uses them to order those candidates. The Instacart team already had machine learning systems for this, but the difficulty was making them behave consistently across the huge range of things people search for.
+QU is the step that infers the shopping intent behind the words in a search box. At Instacart it can produce three kinds of information: product categories that show which parts of the catalog matter, alternative queries that might find suitable products, and structured tags for the product, brand or specific attributes. Retrieval uses these outputs to gather candidates and ranking uses them to order those candidates. The Instacart team already had [machine learning](/concepts/ai-ml/machine-learning.md) systems for this, but the difficulty was making them behave consistently across the huge range of things people search for.
 
 ### Supervised labels from behaviour
 A supervised model learns from examples paired with the correct answer, so classifying a query would require a label that says which category the query belongs to. Instacart can observe searches, clicks and purchases, but none of these directly shows whether the system understood the query correctly. A shopper who searches for "bread" and buys bananas does not make "bread" a fruit query, so the link between query and purchase is noisy. Human reviewers give cleaner labels, but they cost time and money.
@@ -81,7 +89,7 @@ General knowledge is not the same as knowing a particular store's catalog and cu
 This is the starting point the article describes. The model's training gives it a general sense of how products relate to each other, which helps with unfamiliar phrasings. The article is clear that this knowledge does not tell the model anything about one retailer's inventory or shopper behaviour, so the company had to add business context on top.
 
 ### Context engineering and RAG
-The first technique puts the relevant business information into the prompt before the model is asked for a prediction. The article calls this context engineering, and RAG (retrieval-augmented generation) is the main method used. The system pulls catalog records and historical patterns and passes them to the model together with the query. In the article's words, RAG here means giving the model all the useful business information before asking it to predict.
+The first technique puts the relevant business information into the prompt before the model is asked for a prediction. The article calls this [context engineering](/concepts/ai-ml/context-engineering.md), and RAG (retrieval-augmented generation) is the main method used. The system pulls catalog records and historical patterns and passes them to the model together with the query. In the article's words, RAG here means giving the model all the useful business information before asking it to predict.
 
 ### Post-processing validation
 The second technique checks the model's output. Instacart added guardrails that test how suitable an output is and how well it fits the product catalog. A model can produce a plausible answer that still does not match any real product, so validation is kept as a separate part of the system.
@@ -89,7 +97,7 @@ The second technique checks the model's output. Instacart added guardrails that 
 > ❌ **Anti-pattern — Trusting plausible output:** Accepting whatever category or tag the model produces because it sounds right. **Why people do it:** Language models are fluent, so their answers look reliable. **Consequence:** Outputs that do not match real catalog items reach retrieval or ranking. **Fix:** Add a validation layer that checks each output against the catalog and a relevance score, which the article describes.
 
 ### Fine-tuning smaller models
-The third technique is fine-tuning, meaning extra training that changes the model's parameters. Instead of repeating all the domain guidance in the prompt on every call, the team teaches a model to perform a particular task from high-quality examples. The article presents this as the route to a model that is smaller and faster while still carrying Instacart's domain knowledge. The later sections describe how this was done.
+The third technique is [fine-tuning](/concepts/ai-ml/fine-tuning.md), meaning extra training that changes the model's parameters. Instead of repeating all the domain guidance in the prompt on every call, the team teaches a model to perform a particular task from high-quality examples. The article presents this as the route to a model that is smaller and faster while still carrying Instacart's domain knowledge. The later sections describe how this was done.
 
 > ❌ **Anti-pattern — Repeating all domain guidance in every prompt:** Putting every catalog rule and example into each request. **Why people do it:** It is the quickest way to add knowledge without any training. **Consequence:** Each request carries more context, which adds cost and latency to every call. **Fix:** Teach the domain behaviour to a smaller model with high-quality examples, which the article attributes to fine-tuning. *(The article does not state this as an anti-pattern; it is the implied contrast in its wording.)*
 
@@ -157,7 +165,7 @@ For its real-time SRL system, Instacart fine-tuned Llama-3 8B, a model with abou
 Instacart trained the model with LoRA. In LoRA the original model weights stay fixed, and the model learns a comparatively small set of additional parameters. This reduces the training work needed to adapt the model to the task. The training examples all come from the offline pipeline.
 
 ### Knowledge distillation
-The article describes this as a form of knowledge distillation: a smaller model learns from outputs produced by a more capable teacher model. The result was a student that produced fewer incorrect tags but missed slightly more correct ones. The article presents this as the trade-off of the approach, which the team accepted to get a model that could serve live traffic.
+The article describes this as a form of knowledge [distillation](/concepts/ai-ml/distillation.md): a smaller model learns from outputs produced by a more capable teacher model. The result was a student that produced fewer incorrect tags but missed slightly more correct ones. The article presents this as the trade-off of the approach, which the team accepted to get a model that could serve live traffic.
 
 ## How Instacart Made the Model Fast For Live Search
 
@@ -171,10 +179,10 @@ After training, the LoRA adjustments can be combined into the base model's weigh
 > ❌ **Anti-pattern — Serving the adapter unmerged (implied):** Keeping the LoRA adapter as a separate step at inference time. **Why people do it:** It is the default output of LoRA training and is easy to keep swappable. **Consequence:** Each request does extra computation, which adds latency. **Fix:** Merge the adapter into the base weights before deployment. *(The article reports the merge's effect; the anti-pattern label is an inference from that result.)*
 
 ### FP8 quantization
-Quantization uses lower-precision numbers for model computation. The team tested FP8 quantization, which cut latency by another 10% but slightly reduced recall. Instacart deployed the unquantized model because it prioritised higher-quality results. Although a faster model was available, the team chose quality, and the article presents this as a deliberate engineering trade-off.
+[Quantization](/concepts/ai-ml/quantization.md) uses lower-precision numbers for model computation. The team tested FP8 quantization, which cut latency by another 10% but slightly reduced recall. Instacart deployed the unquantized model because it prioritised higher-quality results. Although a faster model was available, the team chose quality, and the article presents this as a deliberate engineering trade-off.
 
 ### Selective real-time inference
-The team also reduced how often live inference is needed. Caching had a large effect on overall cost, and according to the team's estimate only 2% of queries required real-time model inference. The smaller model therefore handled a limited share of traffic while cached tags covered the common cases. GPU autoscaling then ran fewer GPUs during quieter periods.
+The team also reduced how often live inference is needed. [Caching](/concepts/backend-systems/caching.md) had a large effect on overall cost, and according to the team's estimate only 2% of queries required real-time model inference. The smaller model therefore handled a limited share of traffic while cached tags covered the common cases. GPU autoscaling then ran fewer GPUs during quieter periods.
 
 ## Conclusion
 
@@ -188,7 +196,7 @@ The article ends with the next goal. Instacart aims to understand a shopper's br
 
 ## 🧠 Mental models
 ### Division of labour: history proposes, LLM interprets, guardrail filters
-**The model:** Each stage in the query pipeline has one job. Historical data supplies candidates, the LLM ranks and explains them in context, and an embedding check removes irrelevant results.
+**The model:** Each stage in the query pipeline has one job. Historical data supplies candidates, the LLM ranks and explains them in context, and an [embedding](/concepts/ai-ml/embedding.md) check removes irrelevant results.
 **How to apply it:** When designing an LLM feature, decide which component proposes options, which one judges them, and which one enforces the hard constraint.
 
 ### Teacher offline, student online
@@ -223,6 +231,16 @@ This is your interpretation, not the author's. The architecture fits a governanc
 ### From the article
 - [Building the Intent Engine](https://tech.instacart.com/building-the-intent-engine-how-instacart-is-revamping-query-understanding-with-llms-3ac8051ae7ac) — the original Instacart Tech Blog post, which the article cites as its source for the system details.
 ### To go further
-- LoRA: Low-Rank Adaptation of Large Language Models — the method behind the fine-tuning and adapter merge described in the article.
+- LoRA: [Low-Rank Adaptation](/concepts/ai-ml/lora.md) of Large Language Models — the method behind the fine-tuning and adapter merge described in the article.
 - Distilling the Knowledge in a Neural Network — the origin of the teacher-student idea the article applies to tag generation.
 - Retrieval-augmented generation — background on pulling business context into prompts, the article's primary method for domain grounding.
+
+## 🔗 Concepts
+- [Machine learning](/concepts/ai-ml/machine-learning.md)
+- [Quantization](/concepts/ai-ml/quantization.md)
+- [Context engineering](/concepts/ai-ml/context-engineering.md)
+- [Low-rank adaptation (LoRA)](/concepts/ai-ml/lora.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Distillation](/concepts/ai-ml/distillation.md)
+- [Caching](/concepts/backend-systems/caching.md)

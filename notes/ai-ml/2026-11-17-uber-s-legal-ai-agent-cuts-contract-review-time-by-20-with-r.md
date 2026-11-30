@@ -23,6 +23,10 @@ domain: ai-ml
 subdomain: ai-agents
 concepts:
 - rag
+- llm-as-a-judge
+- embedding
+- ontology
+- knowledge-graph
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -72,7 +76,7 @@ The loop records three things for each decision: what the lawyer chose, why, and
 At query time, the agent narrows the history in stages. Similarity search and metadata filtering reduce thousands of historical interactions to about 20 candidates. A second, language-model-based stage then evaluates their relevance. Exponential decay weighting, with a configurable half-life currently set to 365 days, favours recent decisions while keeping older ones. Domain experts also control the language and negotiation style.
 
 ### Similarity search and metadata filtering
-Similarity search finds stored records whose embeddings are close to the embedding of the current clause. Metadata filtering restricts that search using attributes attached to each record; the article does not list which attributes Uber uses. Together they make the first cut, from thousands of interactions to roughly 20 candidates. This matters because the second stage can only judge what the first stage passes through.
+Similarity search finds stored records whose embeddings are close to the [embedding](/concepts/ai-ml/embedding.md) of the current clause. Metadata filtering restricts that search using attributes attached to each record; the article does not list which attributes Uber uses. Together they make the first cut, from thousands of interactions to roughly 20 candidates. This matters because the second stage can only judge what the first stage passes through.
 
 ### LLM-based relevance filtering
 The second stage asks a language model to judge whether each of the roughly 20 candidates is relevant to the current edit. The article does not describe the prompt or criteria. It gives this stage a narrower job than the first: precision over recall, applied to a small set.
@@ -123,7 +127,7 @@ Uber is exploring agentic harnesses, including Claude Code and OpenCode, along w
 A harness is the runtime that lets a model use tools and follow a workflow. The article names Claude Code and OpenCode as options under evaluation, and skills as a way to structure repeatable work.
 
 ### Legal ontologies and knowledge graphs
-An ontology defines the concepts in a domain and how they relate. A knowledge graph stores those relationships as data. The article presents them as a future semantic foundation for more consistent interpretation and reasoning, not as a current component.
+An [ontology](/concepts/data/ontology.md) defines the concepts in a domain and how they relate. A [knowledge graph](/concepts/data/knowledge-graph.md) stores those relationships as data. The article presents them as a future semantic foundation for more consistent interpretation and reasoning, not as a current component.
 
 ## 🧠 Mental models
 ### Precedent over verdicts
@@ -160,3 +164,9 @@ This is your interpretation, not the author's. The pattern applies to any Staff-
 - Retrieval-augmented generation — how retrieval quality limits grounded answers.
 - Exponential decay weighting — how recency-weighted retrieval is tuned in practice.
 - Legal ontologies and knowledge graphs — the representation layer Uber plans to explore.
+
+## 🔗 Concepts
+- [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Ontology](/concepts/data/ontology.md)
+- [Knowledge graph](/concepts/data/knowledge-graph.md)

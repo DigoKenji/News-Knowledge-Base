@@ -20,7 +20,8 @@ source_type: blog
 published: '2026-11-19'
 domain: architecture
 subdomain: software-architecture
-concepts: []
+concepts:
+- ontology
 selected_by: discovery
 content: open
 complete: 'no'
@@ -75,4 +76,7 @@ This is your interpretation, not the author's. For an architect, the useful poin
 ### From the article
 - [The Invisible Systems: What Happens Between Services](https://blog.bytebytego.com/p/the-invisible-systems-what-happens) — the full article is behind the paywall; read it in full for the sections listed above.
 ### To go further
-- Retry storms (ontology concept `retry-storm`) — relevant to the article's planned section on how retries cause problems.
+- Retry storms ([ontology](/concepts/data/ontology.md) concept `retry-storm`) — relevant to the article's planned section on how retries cause problems.
+
+## 🔗 Concepts
+- [Ontology](/concepts/data/ontology.md)

@@ -27,6 +27,9 @@ concepts:
 - llm-as-a-judge
 - silent-failure
 - chaos-engineering
+- observability
+- ai-agent
+- devops
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -348,3 +351,6 @@ O texto extraído do artigo contém apenas este título. Nenhuma biografia de au
 - [llm-as-a-judge](/pt-br/concepts/ai-ml/llm-as-a-judge.md)
 - [silent-failure](/pt-br/concepts/backend-systems/silent-failure.md)
 - [chaos-engineering](/pt-br/concepts/backend-systems/chaos-engineering.md)
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [DevOps](/pt-br/concepts/software-engineering/devops.md)

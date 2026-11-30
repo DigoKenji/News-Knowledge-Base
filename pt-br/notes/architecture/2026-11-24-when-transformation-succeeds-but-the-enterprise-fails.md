@@ -20,7 +20,8 @@ source_type: blog
 published: '2026-11-23'
 domain: architecture
 subdomain: enterprise-architecture
-concepts: []
+concepts:
+- technical-debt
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -182,3 +183,6 @@ Sua formação em governança de IA se conecta diretamente a este artigo: as mes
 ### Para aprofundar
 - TOGAF Series Guide: Integrating Risk and Security within a TOGAF Enterprise Architecture — o guia que o artigo cita para integrar segurança e risco ao ADM, como na Figura 1.
 - "The Alignment Gap: Why It Exists, and How Enterprise Architecture Closes It" (Architecture & Governance Magazine) — o texto relacionado do artigo sobre o problema de alinhamento que a EA endereça.
+
+## 🔗 Conceitos
+- [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)

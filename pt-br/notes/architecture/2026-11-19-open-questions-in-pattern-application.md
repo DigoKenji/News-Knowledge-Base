@@ -23,6 +23,7 @@ domain: architecture
 subdomain: software-architecture
 concepts:
 - adr
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -207,3 +208,4 @@ Esta é a sua interpretação, não a do autor. Na governança de arquitetura, o
 
 ## 🔗 Conceitos
 - [adr](/pt-br/concepts/architecture/adr.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

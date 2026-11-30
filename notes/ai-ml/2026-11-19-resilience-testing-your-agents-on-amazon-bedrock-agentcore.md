@@ -27,6 +27,9 @@ concepts:
 - llm-as-a-judge
 - silent-failure
 - chaos-engineering
+- observability
+- ai-agent
+- devops
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -37,13 +40,13 @@ notion_url: https://app.notion.com/p/41dbaf74172d81c2a6abe0f5f75377a5
 Injecting faults into the tools of a running agent shows whether it fails safe or answers confidently from bad data, and because graceful failures are invisible to infrastructure monitoring, the agent's output itself has to be validated.
 
 ## 🧭 Why the author wrote it
-Teams test whether services survive infrastructure failures, but they rarely test what an AI agent does when its tools time out or return wrong data. The article starts from the fact that tool calls, networks and upstream services fail in production, and that an untested agent runs on assumptions. If the thesis holds, a healthy-looking availability dashboard can hide an agent that presents corrupted answers as facts.
+Teams test whether services survive infrastructure failures, but they rarely test what an [AI agent](/concepts/ai-ml/ai-agent.md) does when its tools time out or return wrong data. The article starts from the fact that tool calls, networks and upstream services fail in production, and that an untested agent runs on assumptions. If the thesis holds, a healthy-looking availability dashboard can hide an agent that presents corrupted answers as facts.
 
 ## Introduction (untitled in the source)
 The article opens with a question: when an agent's tools start failing, does it retry, fall back, or admit it cannot finish? It warns that the worse outcomes are a confident answer built on corrupted data, a raw error shown to the user, or a silent failure with no alert to operations. The experiment uses AWS Fault Injection Service (AWS FIS) to test how a Strands agent handles tool-level faults before a real impairment does. The goal is not to check that the tools work. It is to learn what the agent does when a tool fails or returns incorrect data, and whether you can detect it when it happens. The article sets three learning goals:
 - Structure a measurable resilience hypothesis for an AI agent.
 - Inject tool-level faults (canceled or corrupted tool results) into a running Strands agent on Amazon Bedrock AgentCore, using AWS FIS and AWS Systems Manager (SSM).
-- Build the observability to tell a safe failure from a silent one.
+- Build the [observability](/concepts/cloud-infra/observability.md) to tell a safe failure from a silent one.
 
 ### Tool-level faults
 A tool-level fault affects one tool call inside the agent, not the network or the infrastructure underneath it. The article distinguishes two kinds: a canceled call that returns an error, and a call that succeeds but carries corrupted data. Testing at this level tells you how the agent's reasoning reacts when one of its inputs is unreliable. This is different from testing whether the tools themselves work.
@@ -346,3 +349,6 @@ The extracted article text contains this heading only. No author biographies wer
 - [llm-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
 - [silent-failure](/concepts/backend-systems/silent-failure.md)
 - [chaos-engineering](/concepts/backend-systems/chaos-engineering.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [DevOps](/concepts/software-engineering/devops.md)

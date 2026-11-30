@@ -23,6 +23,7 @@ domain: ai-ml
 subdomain: ai-agents
 concepts:
 - model-context-protocol
+- rag
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -176,3 +177,6 @@ The article cites no links, so there is nothing to follow from it.
 - Principle of least privilege — the access-control principle behind the article's repeated advice to limit directories, accounts and write access.
 - Read-only database roles in PostgreSQL — how to create the safer starting point the author recommends for database work.
 - Browser automation security basics — the risks of giving a model control of a browser, which the article mentions only briefly.
+
+## 🔗 Concepts
+- [Retrieval-augmented generation](/concepts/ai-ml/rag.md)

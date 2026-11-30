@@ -60,6 +60,7 @@ concepts:
 - context-engineering
 - mlops-llmops
 - turn-detection
+- calibration
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -198,7 +199,7 @@ Promptfoo is the evaluation tool the author would choose for a repeatable suite 
 > ❌ **Anti-pattern — anecdotes instead of tests:** remembering a failure in a team chat without preserving it as a test. **Why people do it:** the fix looks done once someone has noticed the problem. **Consequence:** the same failure returns after the next prompt or model change. **Fix:** add the failing case to the evaluation suite as an assertion.
 
 ### 17. DeepEval
-DeepEval is a framework for code-driven evaluation of complete agent runs and of their individual steps. It provides metrics for tool correctness and task completion, alongside retrieval and conversational evaluation, and its Python testing workflow fits a team already running automated tests. For an appointment-booking agent, the author would check more than the final sentence: the run should use the intended calendar and produce a booking matching the approved time. A confident message that everything is arranged should fail if the underlying action is wrong. The author notes that DeepEval and Promptfoo overlap, so the choice should follow the team's workflow rather than installing both. Any model-based judge needs calibration against examples reviewed by a person.
+DeepEval is a framework for code-driven evaluation of complete agent runs and of their individual steps. It provides metrics for tool correctness and task completion, alongside retrieval and conversational evaluation, and its Python testing workflow fits a team already running automated tests. For an appointment-booking agent, the author would check more than the final sentence: the run should use the intended calendar and produce a booking matching the approved time. A confident message that everything is arranged should fail if the underlying action is wrong. The author notes that DeepEval and Promptfoo overlap, so the choice should follow the team's workflow rather than installing both. Any model-based judge needs [calibration](/concepts/ai-ml/calibration.md) against examples reviewed by a person.
 
 > ❌ **Anti-pattern — grading the sentence:** scoring an agent on how convincing its final message sounds. **Why people do it:** the reply is the most visible output. **Consequence:** an incorrect booking or action passes review. **Fix:** assert on the action taken, such as the calendar used and the time booked.
 
@@ -293,3 +294,4 @@ This is your interpretation, not the author's. For a Staff Architect, the useful
 - [Context engineering](/concepts/ai-ml/context-engineering.md)
 - [MLOps and LLMOps](/concepts/ai-ml/mlops-llmops.md)
 - [Turn detection](/concepts/ai-ml/turn-detection.md)
+- [Calibration](/concepts/ai-ml/calibration.md)

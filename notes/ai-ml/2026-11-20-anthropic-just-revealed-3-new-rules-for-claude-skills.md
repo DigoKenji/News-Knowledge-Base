@@ -19,7 +19,10 @@ source: Medium (UX Planet)
 source_type: medium
 published: '2026-11-01'
 domain: ai-ml
-concepts: []
+concepts:
+- ai-agent
+- embedding
+- design-pattern
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -78,7 +81,7 @@ Step 3: Generate a report
 **What this does:**
 - The YAML frontmatter gives the skill a `name` and a one-line `description` that tell Claude when to use it.
 - The top-level heading and numbered steps form the short, scannable core that the preview reads.
-- Step 1 refers to PRD.md rather than embedding the product requirements, which keeps SKILL.md small.
+- Step 1 refers to PRD.md rather than [embedding](/concepts/ai-ml/embedding.md) the product requirements, which keeps SKILL.md small.
 - The step text is kept in the file exactly as the author wrote it, including the spelling "requiremenet".
 
 ### Table of contents in referenced files
@@ -204,7 +207,7 @@ For the validation phase, the author recommends a feedback loop: run validation,
 - Multi-step workflows need checklists and a validate, fix, re-validate feedback loop.
 
 ## 🏛️ For Kenji
-A skill's SKILL.md works like the entry point of an interface that an AI agent reads. Its structure (what is up front, what is linked, how strictly each step is prescribed) is an information-architecture decision, and an audit of the skill library resembles an architecture governance review. This is your interpretation, not the author's. Question it raises: how would you measure whether a more prescriptive skill produces better outcomes than a looser one?
+A skill's SKILL.md works like the entry point of an interface that an [AI agent](/concepts/ai-ml/ai-agent.md) reads. Its structure (what is up front, what is linked, how strictly each step is prescribed) is an information-architecture decision, and an audit of the skill library resembles an architecture governance review. This is your interpretation, not the author's. Question it raises: how would you measure whether a more prescriptive skill produces better outcomes than a looser one?
 
 ## 📚 Reading plan
 ### From the article
@@ -212,4 +215,9 @@ A skill's SKILL.md works like the entry point of an interface that an AI agent r
 
 ### To go further
 - Anthropic's documentation on Claude Skills and their best practices — the source the article builds its rules on; the article gives no URL, so search for the official page.
-- Progressive disclosure as a design pattern in documentation and interface design — a general pattern that the article applies to skill files.
+- Progressive disclosure as a [design pattern](/concepts/software-engineering/design-pattern.md) in documentation and interface design — a general pattern that the article applies to skill files.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Design pattern](/concepts/software-engineering/design-pattern.md)

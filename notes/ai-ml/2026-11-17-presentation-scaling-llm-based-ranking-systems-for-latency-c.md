@@ -27,6 +27,13 @@ concepts:
 - kv-cache
 - inference-tradeoffs
 - llm-as-a-judge
+- observability
+- tokenization
+- embedding
+- fine-tuning
+- distillation
+- prompt-engineering
+- grpc
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -49,7 +56,7 @@ The end-to-end pipeline has three stages: query understanding, retrieval and ran
 This layer turns ambiguous raw text into a structured, normalized query. The speaker walks through a member who is a software engineer in the Bay Area with 5 years of experience, searching "find software engineer jobs near my location". The query planner identifies the search criteria (here job title and location) and chooses how to execute them. The query tagger enriches the query with data from the member profile, such as job title and location, and with any filters the member already uses. The query rewriter resolves self-referencing text: "near my location" is replaced with the member's actual location, Bay Area. The packaged, normalized query then goes to retrieval.
 
 ### Retrieval
-Retrieval must find the top-K semantically relevant jobs out of millions of postings without scoring each one. The query output is converted to an embedding, and a KNN (k-nearest-neighbour) vector search runs against an index built offline from embeddings of all jobs. This stage is tuned for recall rather than precision: passing a few extra candidates downstream is acceptable, while discarding a highly relevant job is not.
+Retrieval must find the top-K semantically relevant jobs out of millions of postings without scoring each one. The query output is converted to an [embedding](/concepts/ai-ml/embedding.md), and a KNN (k-nearest-neighbour) vector search runs against an index built offline from embeddings of all jobs. This stage is tuned for recall rather than precision: passing a few extra candidates downstream is acceptable, while discarding a highly relevant job is not.
 
 ### Ranking
 The ranker decides the display order of the retrieved candidates, and LinkedIn uses an LLM for it. The prompt gives the model the search query, the member profile description and one job, and asks whether the job matches the query, answering yes or no. The final score comes from the probability the model assigns to the "yes" token relative to "no". This is computed for every candidate, and business logic then decides which result is shown first. The speaker says the production prompt is essentially that one yes/no question.
@@ -79,7 +86,7 @@ Pruning removes parts of the model, such as layers, MLP layers or attention head
 A job description can be around 2,000 tokens. A request that ranks 100 jobs therefore carries about 100 times 2,000, or roughly 200,000 tokens, in a single pass. This is manageable with thousands of members but not with 1.3 billion, so the team reduced the context.
 
 ### Summarized item text
-An offline LLM summarizer compresses each job description from about 2,000 tokens to about 150 tokens. This is a 16x reduction in item prompt length, with less than 2% quality loss. All summarization runs offline. The online path only fetches the stored summary from a database and passes it to the ranker. The speaker says the team took prompt engineering seriously, because prompt length is the currency.
+An offline LLM summarizer compresses each job description from about 2,000 tokens to about 150 tokens. This is a 16x reduction in item prompt length, with less than 2% quality loss. All summarization runs offline. The online path only fetches the stored summary from a database and passes it to the ranker. The speaker says the team took [prompt engineering](/concepts/ai-ml/prompt-engineering.md) seriously, because prompt length is the currency.
 
 ### Single-embedding item representation
 The team went further and asked whether an item could be represented by one embedding instead of 150 tokens. An LLM takes the full description and compresses it into a single dense vector, so for compute purposes the item costs one token instead of 2,000. This is also computed offline, and the online path only fetches the stored result.
@@ -99,7 +106,7 @@ The key takeaway is that the best representation is not the longest one but the 
 Open-source engines such as SGLang, vLLM and TensorRT-LLM already deliver strong throughput for most workloads. The team did not assume that held for its own workload and found bottlenecks in CPU work, inter-process messaging, runtime behavior and the language itself.
 
 ### Batch tokenization
-Each request has about 50 prompts. The tokenizer ran over them one at a time in a Python for loop on the CPU, which stalled the GPU while the CPU worked serially. The fix was the batch API of the Hugging Face fast tokenizer, which accepts a batch of prompts and parallelizes the work across cores. The team then moved batching to the server side, so that clients which cannot batch do not each have to repeat the client-side logic. Server-side batching groups requests and runs one batch tokenization.
+Each request has about 50 prompts. The tokenizer ran over them one at a time in a Python for loop on the CPU, which stalled the GPU while the CPU worked serially. The fix was the batch API of the Hugging Face fast tokenizer, which accepts a batch of prompts and parallelizes the work across cores. The team then moved batching to the server side, so that clients which cannot batch do not each have to repeat the client-side logic. Server-side batching groups requests and runs one batch [tokenization](/concepts/ai-ml/tokenization.md).
 
 > ❌ **Anti-pattern — per-item tokenization loop:** tokenizing a batch of prompts one by one on the CPU. **Why people do it:** it is the straightforward way to write the loop. **Consequence:** the CPU is serial and the GPU waits for it. **Fix:** use the fast tokenizer's batch API, or batch on the server so each client does not need to.
 
@@ -130,7 +137,7 @@ The fix was to start the server, run warm-up requests, and then call `gc.freeze`
 > ❌ **Anti-pattern — letting the collector rescan long-lived objects:** leaving objects created at model load in the collector's scan set. **Why people do it:** it is the default behavior and the cost is invisible until latency is measured at the tail. **Consequence:** periodic spikes of about 300 milliseconds in P99. **Fix:** warm up the server, then call `gc.freeze` before serving traffic.
 
 ### The Global Interpreter Lock and process-level parallelism
-The Global Interpreter Lock (GIL) lets only one thread execute Python bytecode at a time. The speaker contrasts this with Java, C++ and other languages whose threads can run in true parallel. LinkedIn's model server places the SGLang engine behind a gRPC servicer process. The servicer deserializes the protobuf request, handles observability (logging and metrics), and dispatches the work to an SGLang worker process. At high QPS the single servicer became the bottleneck, so the team ran several servicer processes, each on its own CPU core. The SGLang worker then became the bottleneck, and the fix was again multiple processes. Each worker holds its own model copy and CUDA stream, and the processes time-slice the GPU. This worked because the model was small enough that several copies fit in GPU memory. The speaker's advice is that on Python production systems the GIL may be the single fix that most improves throughput.
+The Global Interpreter Lock (GIL) lets only one thread execute Python bytecode at a time. The speaker contrasts this with Java, C++ and other languages whose threads can run in true parallel. LinkedIn's model server places the SGLang engine behind a [gRPC](/concepts/backend-systems/grpc.md) servicer process. The servicer deserializes the protobuf request, handles [observability](/concepts/cloud-infra/observability.md) (logging and metrics), and dispatches the work to an SGLang worker process. At high QPS the single servicer became the bottleneck, so the team ran several servicer processes, each on its own CPU core. The SGLang worker then became the bottleneck, and the fix was again multiple processes. Each worker holds its own model copy and CUDA stream, and the processes time-slice the GPU. This worked because the model was small enough that several copies fit in GPU memory. The speaker's advice is that on Python production systems the GIL may be the single fix that most improves throughput.
 
 ## Part Four - Learnings at LinkedIn Scale
 ### Benchmark what you serve
@@ -152,7 +159,7 @@ Inference engineers, model engineers, prompt engineers and product managers, who
 ## Questions and Answers
 **Single-token embedding.** The speaker uses the LLM as a cross-encoder: the full text goes through one forward pass, and the embedding is taken from the last token, which is expected to carry the context of the whole text. The other option he mentions is averaging the token embeddings. Last-token pooling worked best for the team. Inside an LLM each token is already an embedding that feeds the matrix multiplications, so compressing 2,000 tokens into one item embedding is consistent with how the model works internally.
 
-**Structured pruning.** The method was trial and error in a research setting. The team took the 0.6 billion student ranker, masked certain layers in SFT-style experiments, starting with MLP layers just before the last layer, and measured quality. Quality was recovered through post-training or further training, with reinforcement-learning-based fine-tuning as an additional option.
+**Structured pruning.** The method was trial and error in a research setting. The team took the 0.6 billion student ranker, masked certain layers in SFT-style experiments, starting with MLP layers just before the last layer, and measured quality. Quality was recovered through post-training or further training, with reinforcement-learning-based [fine-tuning](/concepts/ai-ml/fine-tuning.md) as an additional option.
 
 **Product quality.** The team optimizes first for relevance (the exact person searched for should rank first) and engagement (clicks and reads for jobs). Throughput and cost are addressed only after product gains are confirmed. The earlier ranker was a small MLP that computed something like a cosine similarity. It was faster but gave worse answers. The speaker reports a 5% to 10% increase in the relevance metrics.
 
@@ -204,4 +211,13 @@ Where the request path includes a model, the cost is roughly input size times re
 - The SGLang scoring API and its open-source code — the serving mechanism behind the scoring path described here.
 - Python's `gc.freeze` and garbage-collection behavior — the fix for the tail-latency spikes.
 - Poisson arrival processes for load testing — the alternative to evenly spaced synthetic traffic.
-- Multi-teacher knowledge distillation and structured pruning — the two methods used to shrink the model.
+- Multi-teacher knowledge [distillation](/concepts/ai-ml/distillation.md) and structured pruning — the two methods used to shrink the model.
+
+## 🔗 Concepts
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Tokenization](/concepts/ai-ml/tokenization.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Distillation](/concepts/ai-ml/distillation.md)
+- [Prompt engineering](/concepts/ai-ml/prompt-engineering.md)
+- [gRPC](/concepts/backend-systems/grpc.md)

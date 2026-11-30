@@ -24,6 +24,8 @@ domain: data
 concepts:
 - data-drift
 - concept-drift
+- in-context-learning
+- fine-tuning
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -48,7 +50,7 @@ The author's three questions frame the rest of the note: is it really better, wh
 ## So what is Kumo, in plain words?
 Kumo Tabular works like teaching a new colleague by example. You show them fifty old customer records, marked as cancelled or stayed, then hand over a new record and ask for a judgment. Kumo receives a table in which some rows already have the answer and others are blank, and it fills in the blanks in one pass. There is no training run, no tuning and no feature engineering step.
 
-The AI term for this is in-context learning. It is the same trick that lets a chat model pick up a task from examples written in the prompt. Here the rows with answers act as those examples. The contrast is between hiring and training a new specialist for each question (the traditional approach) and using one generalist that has already studied millions of tables and only needs to look at yours.
+The AI term for this is [in-context learning](/concepts/ai-ml/in-context-learning.md). It is the same trick that lets a chat model pick up a task from examples written in the prompt. Here the rows with answers act as those examples. The contrast is between hiring and training a new specialist for each question (the traditional approach) and using one generalist that has already studied millions of tables and only needs to look at yours.
 
 Kumo comes in three sizes. Small has about 28 million parameters, Medium about 62 million and Large about 215 million. The author points out that this is tiny by current standards and small enough to run on a single graphics card, which matters for cost. Even Kumo Large is about half the size of TabFM.
 
@@ -91,7 +93,7 @@ Almost every model in the chart can be downloaded, but most cannot be used freel
 
 TabPFN-3.5 is the strictest case. Its license forbids using even the model's outputs for internal business decisions, so a churn analysis for your own company counts as use and requires Prior Labs' enterprise license. TabFM has the most workable route among the restricted models, since Google runs it inside its BigQuery data warehouse. That suits teams whose data already lives there.
 
-That leaves three models any company can use freely today: Kumo, TabICLv2 and Amazon's Mitra-v2. Kumo ranked about four places ahead of TabICLv2 and Mitra-v2 in the AIMultiple test. The article notes that Mitra-v2 ran there without the short fine-tuning step its makers use for their own published results, so it may be underrated. Among the models a business can freely use, the author's conclusion is that Kumo is the clear first pick.
+That leaves three models any company can use freely today: Kumo, TabICLv2 and Amazon's Mitra-v2. Kumo ranked about four places ahead of TabICLv2 and Mitra-v2 in the AIMultiple test. The article notes that Mitra-v2 ran there without the short [fine-tuning](/concepts/ai-ml/fine-tuning.md) step its makers use for their own published results, so it may be underrated. Among the models a business can freely use, the author's conclusion is that Kumo is the clear first pick.
 
 > ❌ **Anti-pattern — equating open code with a free license:** Assuming that a model is free to use commercially because its code or weights are downloadable. **Why people do it:** Downloadable weights look the same as open-source software. **Consequence:** A project may be built on a model whose license forbids business use, and its outputs may be restricted too. **Fix:** Read the license of the weights, not just the code, and check whether it covers outputs used for internal decisions.
 
@@ -237,3 +239,7 @@ For an architect, Kumo changes the cost of an ML feature. A per-question trainin
 - TabICL and TabICLv2 papers — the model family Kumo's design builds on, including the attention scaling idea.
 - OpenMDW-1.1 license text — read before using the weights in a commercial product.
 - Gradient-boosted trees (XGBoost) documentation — the baseline to compare against when the table is large or the speed budget is tight.
+
+## 🔗 Concepts
+- [In-context learning](/concepts/ai-ml/in-context-learning.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)

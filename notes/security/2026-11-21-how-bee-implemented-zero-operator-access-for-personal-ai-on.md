@@ -24,6 +24,8 @@ domain: security
 concepts:
 - zero-trust-architecture
 - remote-attestation
+- encryption
+- shared-responsibility-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -37,7 +39,7 @@ Bee can credibly promise that its own operators cannot read users' sensitive AI 
 Bee is a wearable personal AI that listens to a user's day, remembers commitments and ideas, and handles conversations about health, finances and family. The author argues this data must stay protected from Bee's own engineers, other Amazon employees and AWS infrastructure operators, which the article calls Zero Operator Access (ZOA). Bee's own controls cover the first two groups; protection from AWS infrastructure operators is inherited from the AWS Nitro System. If the thesis holds, a user does not have to trust a policy statement, because the user's device can verify the software before it shares any key.
 
 ## Solution overview
-The article frames security with the AWS shared responsibility model: security of the cloud belongs to AWS, and security in the cloud belongs to the customer. AWS operator access controls are designed so that AWS personnel have no technical pathway to customer data. Bee applies the same principle to its own operators, which means hardening every layer of the stack.
+The article frames security with the AWS [shared responsibility model](/concepts/security/shared-responsibility-model.md): security of the cloud belongs to AWS, and security in the cloud belongs to the customer. AWS operator access controls are designed so that AWS personnel have no technical pathway to customer data. Bee applies the same principle to its own operators, which means hardening every layer of the stack.
 
 ### EC2 instance attestation
 This is Bee's core control. A user's device releases the keys needed to decrypt their data only to instances running software it has verified. Attestation proves what runs inside an instance, but it cannot measure what surrounds the instance, such as which networks the instance can reach or who can change account permissions. Bee therefore pairs attestation-gated key release with network, storage and organizational controls that close those gaps. The article's Figure 1 shows how the controls fit together; only its caption is in the extracted text, so the diagram is not reproduced here.
@@ -99,7 +101,7 @@ All attested EC2 instances run in isolated subnets of an Amazon Virtual Private 
 In the networking design, Lambda functions receive only data already encrypted with user keys. They never see plaintext. This is the stricter of the two statements about Lambda in the article (see Runtime above), and the article does not explain the difference between them.
 
 ## Keep encryption keys out of persistent storage
-A user's encryption keys originate on their devices. After verifying an instance's attestation, the device releases a short-lived, scoped key to that instance. The key exists only in memory, in the application instance and in Redis key stores running inside attested instances with persistence disabled. It expires after 7 days without user activity. Because AWS never holds this key, no storage layer, backup, IAM policy or KMS grant can provide access to it.
+A user's [encryption](/concepts/security/encryption.md) keys originate on their devices. After verifying an instance's attestation, the device releases a short-lived, scoped key to that instance. The key exists only in memory, in the application instance and in Redis key stores running inside attested instances with persistence disabled. It expires after 7 days without user activity. Because AWS never holds this key, no storage layer, backup, IAM policy or KMS grant can provide access to it.
 
 ### Ciphertext at rest
 Sensitive data is encrypted inside the attested instance before it reaches Amazon RDS, Amazon ElastiCache or Amazon S3, so those services store only ciphertext. Plaintext stays inside the attested boundary. The article refers readers to the Bee Private Compute whitepaper for the full key hierarchy and data flow; that whitepaper is not expanded here.
@@ -169,3 +171,5 @@ The extracted article text includes link text only, not URLs, so each item below
 ## Concepts
 - [zero-trust-architecture](/concepts/security/zero-trust-architecture.md)
 - [remote-attestation](/concepts/security/remote-attestation.md)
+- [Encryption](/concepts/security/encryption.md)
+- [Shared responsibility model](/concepts/security/shared-responsibility-model.md)

@@ -1,5 +1,11 @@
 # Log
 
+## 2026-11-30
+- **Review:** First Monday review (ADR-0012), digest /digests/review/2026-11-30.md: 35 notes last week (architecture lane 8/6, no empty theme slots, 10 Medium deep dives), recall questions on 2 notes from 17 and 21 Nov. No new articles.
+- **Review:** Certification checklist /reviews/2026-11-30-certification.md with 38 draft concepts (17 from the daily runs, 21 from core vocabulary batch 2), waiting for Kenji.
+- **Update:** Concept links: 89 notes named a known concept without linking it; 197 links added (first mention, `concepts:` frontmatter and Concepts list), frontmatter and list mirrored to pt-br. "consensus" was skipped (mostly the Consensus product). Notes with no concept: 28 → 14.
+- **Update:** Re-expanded from the full text, now `complete: yes` (EN + pt-br): /notes/data/2026-11-19-data-contracts.md, /notes/security/2026-11-22-backtracking-agent-applications-security-incidents.md.
+
 ## 2026-11-29
 - **Creation:** Daily run (theme day: software-engineering): 5 notes (1 architecture-lane pick from Architecture & Governance Magazine on enterprise architecture models for AI agents, 2 software-engineering theme picks: Simon Willison on three LLM inflection points and InfoQ on Netflix Quasar measuring the blast radius of library API changes, 2 Medium deep dives from the PC run on Reflection AI's Beam and open-source infrastructure for production agents), 3 draft concepts (blast radius, open-weight model, turn detection), 3 foundation candidates, digest /digests/daily/2026-11-29.md. Inbox empty; PC queue at 8, no refill; no Fetched Medium rows left waiting.
 

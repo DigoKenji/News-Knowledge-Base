@@ -18,7 +18,9 @@ source: InfoQ
 source_type: blog
 published: '2026-11-18'
 domain: backend-systems
-concepts: []
+concepts:
+- control-plane
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -47,7 +49,7 @@ Push-based shuffle changes the read pattern rather than the location of the data
 > ❌ **Anti-pattern — shuffle storage inside the compute cluster:** External Shuffle Services run on the same nodes as compute and share their CPU, memory, disk I/O and network. **Why people do it:** the article does not say; it is the setup Magnet ran on. **Consequence:** shuffle load and compute load contend for the same resources, and shuffle data is tied to executor lifecycles. **Fix:** move shuffle storage to dedicated workers that scale on their own, as Celeborn does.
 
 ## Apache Celeborn: shuffle storage separated from compute
-With Apache Celeborn, map tasks push their intermediate data to dedicated workers. The workers aggregate and store each partition independently of the compute executors, and reducers fetch the data directly from those workers. Celeborn runs as a separate shuffle service with its own workers and a replicated control plane, unlike Magnet, which relied on merger services inside the Spark cluster. The article says this separation reduces resource contention between compute and shuffle.
+With Apache Celeborn, map tasks push their intermediate data to dedicated workers. The workers aggregate and store each partition independently of the compute executors, and reducers fetch the data directly from those workers. Celeborn runs as a separate shuffle service with its own workers and a replicated [control plane](/concepts/cloud-infra/control-plane.md), unlike Magnet, which relied on merger services inside the Spark cluster. The article says this separation reduces resource contention between compute and shuffle.
 
 ### Apache Celeborn
 Celeborn is an open-source remote shuffle service for big-data engines, and the article uses it with Spark and Flink. Its main idea is that shuffle data is held by a service, not by the executor that produced it. Storage can therefore grow with the volume of shuffle data, and an executor can finish or fail without losing the data other stages still need. This matters most at LinkedIn's scale, where shuffle volume and compute demand grow at different rates.
@@ -83,7 +85,7 @@ Compression trades CPU for bytes moved and stored. Zstandard typically compresse
 Workers were provisioned with 100 Gbps network interfaces, so network capacity is not the limit for fetching shuffle data. Slot selection, the step that assigns work to workers, became six times faster through JVM and data-plane optimizations. These changes sit alongside the hardware changes and together reduced per-task shuffle cost by nearly 90%.
 
 ## Converging on a unified Flink platform
-The converged Flink platform processes hundreds of millions of events per hour in historical backfills, completing multi-day workloads in single-digit hours. Thousands of pipelines now use unified Flink computations for nearline processing and historical corrections, replacing parallel Spark implementations. LinkedIn is exploring caching and faster upstream upgrades, and it continues to contribute to Celeborn.
+The converged Flink platform processes hundreds of millions of events per hour in historical backfills, completing multi-day workloads in single-digit hours. Thousands of pipelines now use unified Flink computations for nearline processing and historical corrections, replacing parallel Spark implementations. LinkedIn is exploring [caching](/concepts/backend-systems/caching.md) and faster upstream upgrades, and it continues to contribute to Celeborn.
 
 ### Unified Flink computations
 A unified computation uses one code path for both nearline (recent) and historical data, so the team no longer maintains a Spark version and a Flink version of the same logic. The article's evidence is the scale: thousands of pipelines moved over, and multi-day backfills now finish in single-digit hours. The article credits the shuffle work with making this migration possible, but it does not measure that dependency directly.
@@ -115,3 +117,7 @@ A unified computation uses one code path for both nearline (recent) and historic
 - Apache Spark push-based shuffle (Magnet, Spark 3.2) — the design that Celeborn replaces at LinkedIn.
 - Raft consensus and Apache Ratis — the replication and leader-election model behind the control plane.
 - Apache Flink unified batch and streaming — the processing model behind LinkedIn's converged backfill platform.
+
+## 🔗 Concepts
+- [Control plane](/concepts/cloud-infra/control-plane.md)
+- [Caching](/concepts/backend-systems/caching.md)

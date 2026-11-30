@@ -29,6 +29,15 @@ concepts:
 - inference-tradeoffs
 - llm-as-a-judge
 - structured-decision-model
+- ai-agent
+- calibration
+- reinforcement-learning
+- generative-models
+- embedding
+- hallucination
+- prompt-engineering
+- software-architecture
+- microservices
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -45,7 +54,7 @@ notion_url: https://app.notion.com/p/41bbaf74172d811ca5cbf40ffc57c3cd
 ---
 
 ## 🎯 Core thesis
-Most AI agent decisions (which tool to call, whether a result is relevant, whether to retry, where to route) are judgments that software needs as typed answers, so they should go to a specialized decision model and not to a generative LLM, which should be kept for the work that actually requires generated language.
+Most [AI agent](/concepts/ai-ml/ai-agent.md) decisions (which tool to call, whether a result is relevant, whether to retry, where to route) are judgments that software needs as typed answers, so they should go to a specialized decision model and not to a generative LLM, which should be kept for the work that actually requires generated language.
 
 ## 🧭 Why the author wrote it
 The author starts from a habit that has become default: every routing, classification and evaluation step is sent to an LLM that writes text, which is then parsed back into a decision. The article asks what changes if the most useful unit is a decision rather than a string, and argues that the architecture of agents would become more like ordinary software with a fuzzy decision layer.
@@ -79,7 +88,7 @@ Jev exposes three primitives. **Choice** selects one of a set of predefined alte
 > 🔎 Added context: "Noul" is the article's name for this primitive, as written. The article does not explain the term further, so treat it as the article's label for a probability-of-truth question.
 
 ### Parallel typed questions on one state
-The ticket example shows how this looks in use. The customer writes "My account was charged twice this morning. I need this fixed immediately." Instead of asking an LLM for a JSON object with department, priority, churn risk and escalation, the software poses four typed questions about the same message: a department Choice, an urgency Score from 1 to 5, a human_escalation Noul, and a churn_risk Score from 1 to 5. The software then receives decisions it can use directly, with no customer-facing paragraph, no reasoning essay, no JSON prompt engineering and no output parser.
+The ticket example shows how this looks in use. The customer writes "My account was charged twice this morning. I need this fixed immediately." Instead of asking an LLM for a JSON object with department, priority, churn risk and escalation, the software poses four typed questions about the same message: a department Choice, an urgency Score from 1 to 5, a human_escalation Noul, and a churn_risk Score from 1 to 5. The software then receives decisions it can use directly, with no customer-facing paragraph, no reasoning essay, no JSON [prompt engineering](/concepts/ai-ml/prompt-engineering.md) and no output parser.
 
 ```javascript
 State:
@@ -119,7 +128,7 @@ The author names the cost of that flexibility. When software needs the following
 - The example is the constrained answer the author contrasts with open-ended text generation. Jev makes the opposite tradeoff: it gives up free-form generation and specializes in bounded decisions.
 
 ### RLCD calibrated training
-TypeSafe says it built a separate model architecture, a parallel sampling approach and a training method it calls Reinforcement Learning for Calibrated Decisions (RLCD). The author notes that TypeSafe has not publicly disclosed everything about the internals, so claims about how Jev works should be treated accordingly. The interface, the author argues, shows the philosophy: an LLM tries to determine what to say, while Jev tries to determine what software should believe about a question.
+TypeSafe says it built a separate model architecture, a parallel sampling approach and a training method it calls [Reinforcement Learning](/concepts/ai-ml/reinforcement-learning.md) for Calibrated Decisions (RLCD). The author notes that TypeSafe has not publicly disclosed everything about the internals, so claims about how Jev works should be treated accordingly. The interface, the author argues, shows the philosophy: an LLM tries to determine what to say, while Jev tries to determine what software should believe about a question.
 
 ## The Real Difference: Generation vs Judgment
 The author rejects the simple framing "LLM = text and Jev = JSON". Modern LLMs already support structured outputs from OpenAI, Anthropic, Google and others, and tool calling has made integration with software much more reliable. The author's point is that structured output changes the format of an LLM's answer but does not necessarily change the job the model was optimized for.
@@ -241,7 +250,7 @@ The author proposes splitting responsibilities. A decision layer (Jev) sits betw
 - The first Jev box is the routing decision after the user request, choosing among tools or escalation.
 - The second Jev box is a completion check on the new state, which decides whether to continue or to generate a final answer.
 - The Generative LLM appears only once, at the end, where text is actually needed.
-- The author's summary is that this looks more like traditional software architecture than a large prompt wrapped around an LLM.
+- The author's summary is that this looks more like traditional [software architecture](/concepts/architecture/software-architecture.md) than a large prompt wrapped around an LLM.
 
 ## Think of Jev as a "Fuzzy If Statement"
 The article's most useful mental model is a semantic if statement. Ordinary code handles deterministic rules well:
@@ -341,13 +350,13 @@ class Decision(BaseModel):
 - `route` is a `Literal`, so the schema restricts the answer to three labels.
 - `priority` is an `int`, which fixes the type but not the scale or the meaning of the number.
 - `escalate` is a `bool`, which hides how certain the model was when it chose true or false.
-- The author's argument is that a schema fixes the shape of the answer but not its speed, cost or calibration.
+- The author's argument is that a schema fixes the shape of the answer but not its speed, cost or [calibration](/concepts/ai-ml/calibration.md).
 
 ### 1. Schema reliability
 Structured output helps ensure `route = billing` rather than a sentence such as "I believe this request should probably be sent to the billing team". Jev addresses this natively by restricting the output space to the declared choices.
 
 ### 2. Latency
-Generative models produce sequences, one token after another, so the time grows with the length of the answer. Jev evaluates multiple questions in parallel. TypeSafe currently reports end-to-end latency of roughly 70 to 500 milliseconds for Jev.
+[Generative models](/concepts/ai-ml/generative-models.md) produce sequences, one token after another, so the time grows with the length of the answer. Jev evaluates multiple questions in parallel. TypeSafe currently reports end-to-end latency of roughly 70 to 500 milliseconds for Jev.
 
 ### 3. Cost
 TypeSafe currently lists Jev at $0.042 per million input tokens, with no separately billed generated output. For occasional decisions this difference may be irrelevant; for millions or billions of agent decisions, the author says, it becomes architectural.
@@ -360,7 +369,7 @@ A structured LLM response might say `{"fraud": true}`. The harder question is ho
 > 🔎 Added context: a calibrated model is one whose stated probabilities match how often those outcomes actually occur. The article does not give calibration measurements for Jev.
 
 ## Wait — "Zero Hallucinations"?
-TypeSafe's marketing claims zero hallucinations, and the author separates two meanings. Because Jev's outputs are predefined, it cannot invent a new output type: if the choices are billing, technical and fraud, it cannot return `super-premium-customer-success-department`. In that sense, schema or type hallucination disappears.
+TypeSafe's marketing claims zero hallucinations, and the author separates two meanings. Because Jev's outputs are predefined, it cannot invent a new output type: if the choices are billing, technical and fraud, it cannot return `super-premium-customer-success-department`. In that sense, schema or type [hallucination](/concepts/ai-ml/hallucination.md) disappears.
 
 It can still be wrong. It can confidently classify a fraud request as billing. TypeSafe itself separates its type-safety guarantee from broader correctness and acknowledges uncertainty in some of its evaluations. The author's wording is that Jev is "incapable of producing an invalid output type, rather than incapable of making an incorrect decision", and the second claim would be much stronger and much harder to prove.
 
@@ -408,9 +417,9 @@ The author argues the obvious use cases are not glamorous, and that is why they 
 The author is clear about what Jev does not replace. Writing an email, explaining why a SQL query fails, summarizing ten documents, generating code and open-ended reasoning over an ambiguous problem all still belong to an LLM or a capable reasoning model. Jev is for questions where the answer is A or B, how much, yes or no, which route, and how confident we are. The author concludes that "Jev vs LLM" is the wrong framing, and that the better architecture is Jev plus an LLM plus deterministic code plus tools.
 
 ## Maybe the Future Isn't One Foundation Model
-The author observes that the industry has often aimed for an increasingly powerful foundation model that does everything, and that this has produced remarkable systems. Production engineering, however, tends to specialize. Databases did not eliminate caches, cloud did not eliminate CDNs, CPUs did not eliminate GPUs and microservices did not make every service identical. AI may follow the same path.
+The author observes that the industry has often aimed for an increasingly powerful foundation model that does everything, and that this has produced remarkable systems. Production engineering, however, tends to specialize. Databases did not eliminate caches, cloud did not eliminate CDNs, CPUs did not eliminate GPUs and [microservices](/concepts/architecture/microservices.md) did not make every service identical. AI may follow the same path.
 
-The author lists the possible specialized parts: generative models for language and content, reasoning models for hard multi-step problems, decision models for routing, scoring and classification, embedding models for semantic representation, vision models for perception, code for deterministic logic and tools for actions. An intelligent application is then an orchestration layer across these capabilities, not "everything → giant LLM".
+The author lists the possible specialized parts: generative models for language and content, reasoning models for hard multi-step problems, decision models for routing, scoring and classification, [embedding](/concepts/ai-ml/embedding.md) models for semantic representation, vision models for perception, code for deterministic logic and tools for actions. An intelligent application is then an orchestration layer across these capabilities, not "everything → giant LLM".
 
 ## Why the Name "Jev"?
 TypeSafe says the name honours economist William Stanley Jevons and the Jevons paradox. The simplified idea is that making a resource more efficient to use can increase total consumption of it rather than reduce it. The author applies this to intelligence: an intelligent decision that costs seconds and meaningful money is used occasionally, while one that costs milliseconds and almost nothing might be used once per user request, once per agent step, several times per step, or continuously throughout an application.
@@ -496,3 +505,14 @@ Your staff-level work on agent systems and AI governance is where this applies m
 - LLM-as-a-judge evaluation — for the quality and verification steps the author says are often done by another LLM call.
 - Multi-agent orchestration patterns — for routing and completion checks between specialist agents.
 - Jevons paradox — for the economic argument about cheaper intelligence increasing its use.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Calibration](/concepts/ai-ml/calibration.md)
+- [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
+- [Generative models (VAE, GAN, diffusion, autoregressive)](/concepts/ai-ml/generative-models.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Hallucination](/concepts/ai-ml/hallucination.md)
+- [Prompt engineering](/concepts/ai-ml/prompt-engineering.md)
+- [Software architecture](/concepts/architecture/software-architecture.md)
+- [Microservices](/concepts/architecture/microservices.md)

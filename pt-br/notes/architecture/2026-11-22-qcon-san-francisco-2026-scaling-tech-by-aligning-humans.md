@@ -20,7 +20,9 @@ source_type: blog
 published: '2026-11-21'
 domain: architecture
 subdomain: architecture-governance
-concepts: []
+concepts:
+- ai-agent
+- technical-debt
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -170,3 +172,7 @@ O artigo não cita links, então não há nada a seguir a partir dele.
 ### Para ir além
 - Arquitetura de negócio no TOGAF 9.2 — para comparar a estratégia técnica da palestra com a visão mais ampla do TOGAF sobre estratégias e produtos.
 - Trabalho de agentes de IA internos da Netflix — a experiência em que a palestra se baseou, embora o artigo não cite a fonte.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)

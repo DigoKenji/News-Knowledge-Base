@@ -20,7 +20,8 @@ source_type: blog
 published: '2026-11-19'
 domain: architecture
 subdomain: software-architecture
-concepts: []
+concepts:
+- ontology
 selected_by: discovery
 content: open
 complete: 'no'
@@ -78,3 +79,6 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto, o ponto útil
 - [The Invisible Systems: What Happens Between Services](https://blog.bytebytego.com/p/the-invisible-systems-what-happens) — o artigo completo está atrás da paywall; leia-o por inteiro para as seções listadas acima.
 ### Para aprofundar
 - Tempestades de retentativas (conceito de ontologia `retry-storm`) — relevante para a seção planejada do artigo sobre como retentativas causam problemas.
+
+## 🔗 Conceitos
+- [Ontologia](/pt-br/concepts/data/ontology.md)

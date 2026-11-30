@@ -20,7 +20,10 @@ source_type: blog
 published: '2024-11-01'
 domain: software-engineering
 subdomain: engineering-leadership
-concepts: []
+concepts:
+- well-architected
+- machine-learning
+- atam
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -104,7 +107,7 @@ The repository is the shared store of EA information that the other layers draw 
 This section moves from the framework to the EA lifecycle and asks where AI can enhance each stage. The lifecycle figure is an image in the original and is not reproduced here. The next eight sections take the stages in turn, each with an example.
 
 ## AI-Powered Strategic Planning
-The article says AI uses machine learning (ML) to find architecture and design patterns that experts might miss or not be looking for. Its example is AI analyzing historical technology project data to forecast product demand. The article says this leads to better application design, better project management and more efficient technology investment.
+The article says AI uses [machine learning](/concepts/ai-ml/machine-learning.md) (ML) to find architecture and design patterns that experts might miss or not be looking for. Its example is AI analyzing historical technology project data to forecast product demand. The article says this leads to better application design, better project management and more efficient technology investment.
 
 ### Machine learning (ML)
 ML models learn patterns from data rather than following hand-written rules. Here the data is historical project records, and the patterns are the design and investment choices that worked before.
@@ -202,6 +205,11 @@ This is your interpretation, not the author's. Your AI governance background fit
 
 ### To go further
 - Architecture decision records (ADR) — to see how AI-supported decisions can be recorded and reviewed.
-- ATAM tradeoff analysis — a structured method for checking the design claims that AI tools generate.
-- Well-Architected Framework — a reference set of review criteria to compare against AI-generated design recommendations.
+- [ATAM tradeoff analysis](/concepts/architecture/atam.md) — a structured method for checking the design claims that AI tools generate.
+- [Well-Architected Framework](/concepts/cloud-infra/well-architected.md) — a reference set of review criteria to compare against AI-generated design recommendations.
 - CMDB data quality — the practical foundation for any AI compliance check.
+
+## 🔗 Concepts
+- [Well-Architected Framework](/concepts/cloud-infra/well-architected.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)
+- [ATAM tradeoff analysis](/concepts/architecture/atam.md)

@@ -25,6 +25,7 @@ subdomain: data-science
 concepts:
 - feature-store
 - inference-tradeoffs
+- serverless
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -153,7 +154,7 @@ The accelerator lets you start with batch features, then add real-time streaming
 - [Part 2 — Real-time streaming](https://github.com/databricks-industry-solutions/feature-views-nbo-accelerator/tree/main/notebooks/part2_realtime_two_stage): configure a Unity Catalog Kafka connection and Amazon MSK reachability, then run Part 2. It reuses Part 1's catalog, features, online store and ranker.
 - [Demo and monitoring](https://github.com/databricks-industry-solutions/feature-views-nbo-accelerator/tree/main/apps/recommender-ui): launch the recommender Databricks app and open the AI/BI latency dashboard.
 
-The accelerator is deployed with [Declarative Automation Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/). The extracted text refers to a deployment command but does not include it. The article notes that deployment order matters, because the app depends on the Part 2 serving endpoints, which the notebooks create at runtime. Everything runs on serverless compute governed by Unity Catalog.
+The accelerator is deployed with [Declarative Automation Bundles (DABs)](https://docs.databricks.com/aws/en/dev-tools/bundles/). The extracted text refers to a deployment command but does not include it. The article notes that deployment order matters, because the app depends on the Part 2 serving endpoints, which the notebooks create at runtime. Everything runs on [serverless](/concepts/cloud-infra/serverless.md) compute governed by Unity Catalog.
 
 > 📋 **Checklist — Deployment order**
 > - [ ] Deploy the jobs.
@@ -223,3 +224,6 @@ Any architecture where batch training and online inference share features faces 
 - Little's law — the concurrency relationship behind the article's sizing formula (added by me; the article does not name it).
 - Scale-to-zero and cold starts in model serving — relevant to the tens-of-seconds first-request delay the article reports.
 - Consent, suitability and suppression controls for financial offers — the business rules the article says must be added before production.
+
+## 🔗 Concepts
+- [Serverless](/concepts/cloud-infra/serverless.md)

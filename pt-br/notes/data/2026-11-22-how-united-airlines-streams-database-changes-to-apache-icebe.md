@@ -23,6 +23,9 @@ domain: data
 concepts:
 - dead-letter-queue
 - change-data-capture
+- serverless
+- scalability
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -281,3 +284,6 @@ Este é o padrão para um feed de dados de referência quase em tempo real em um
 ## Conceitos
 - [Fila de mensagens mortas (dead-letter queue)](/pt-br/concepts/backend-systems/dead-letter-queue.md)
 - [Captura de dados de alteração (change data capture)](/pt-br/concepts/data/change-data-capture.md)
+- [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
+- [Escalabilidade (vertical e horizontal)](/pt-br/concepts/backend-systems/scalability.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)

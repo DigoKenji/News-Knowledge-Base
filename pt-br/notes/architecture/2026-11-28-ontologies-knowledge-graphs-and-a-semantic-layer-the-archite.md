@@ -33,6 +33,8 @@ concepts:
 - context-engineering
 - large-language-model
 - ontology
+- machine-learning
+- hallucination
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -279,3 +281,5 @@ Os temas do artigo são listados como: Ontologies · Semantic Layer · AI · Mac
 - [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
 - [Modelo de linguagem de grande porte e modelo fundacional](/pt-br/concepts/ai-ml/large-language-model.md)
 - [Ontologia](/pt-br/concepts/data/ontology.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)
+- [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)

@@ -27,6 +27,12 @@ concepts:
 - rag
 - multi-agent-orchestration
 - concept-drift
+- control-plane
+- observability
+- model-context-protocol
+- ai-gateway
+- blast-radius
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -66,7 +72,7 @@ In this article, an agent is a model that can retrieve context, call tools, and 
 > 🔎 Added context: "Agentic" here means the model can call tools, not just produce text. The rest of the article is about controlling that tool-calling power.
 
 ## Related Sponsors
-Despite its label, this section holds the article's architecture statement rather than a product pitch. The author describes the pattern used for an agentic operations platform in a regulated utility environment. The reference implementation uses Amazon Bedrock AgentCore, Amazon Bedrock, retrieval over enterprise runbooks and incident history, and Model Context Protocol (MCP) tool interfaces.
+Despite its label, this section holds the article's architecture statement rather than a product pitch. The author describes the pattern used for an agentic operations platform in a regulated utility environment. The reference implementation uses Amazon Bedrock AgentCore, Amazon Bedrock, retrieval over enterprise runbooks and incident history, and [Model Context Protocol](/concepts/ai-ml/model-context-protocol.md) (MCP) tool interfaces.
 
 The section states the principle in three sentences: "The model can propose anything. It can execute only what the policy gate authorizes, through the governed tool path, with human approval wherever policy requires it. Authority never lives inside the model." It also says prediction and autonomous remediation are intentionally enabled incrementally, and presents the ability to expand autonomy gradually and revoke it quickly as part of the architecture.
 
@@ -78,7 +84,7 @@ MCP standardizes how tools are described and invoked at the tool boundary. One s
 > 🔎 Added context: MCP is an open protocol for connecting models to external tools and data sources. The article uses it as the tool-description layer, not as a security control by itself.
 
 ## Why Utility Operations Need a Different Agentic Pattern
-A large utility estate spans custom applications, SaaS products, cloud platforms, integration layers, databases, observability tools, field systems, and third-party services. Each domain can be monitored well in isolation, yet the end-to-end service stays hard to reason about. The author lists recurring gaps:
+A large utility estate spans custom applications, SaaS products, cloud platforms, integration layers, databases, [observability](/concepts/cloud-infra/observability.md) tools, field systems, and third-party services. Each domain can be monitored well in isolation, yet the end-to-end service stays hard to reason about. The author lists recurring gaps:
 
 - Related signals appear in separate tools and are correlated manually.
 - Technical severity is visible, but the business consequence is not.
@@ -93,7 +99,7 @@ NERC is the North American Electric Reliability Corporation. Its Critical Infras
 > 🔎 Added context: The article links CIP-002-5.1a, where in-scope systems are defined. Read it before deciding which systems a platform like this may touch.
 
 ## The Control-Plane Pattern: Separate Reasoning from Execution
-The organizing idea is an AI control plane, a term borrowed from networking and cloud infrastructure, where one plane decides what should happen and a separate plane carries it out. The separation serves safety, auditability, and blast-radius containment. Figure 2 in the original shows reasoning authority separated from execution authority.
+The organizing idea is an AI [control plane](/concepts/cloud-infra/control-plane.md), a term borrowed from networking and cloud infrastructure, where one plane decides what should happen and a separate plane carries it out. The separation serves safety, auditability, and blast-radius containment. Figure 2 in the original shows reasoning authority separated from execution authority.
 
 In the reasoning plane, the orchestrator and domain agents analyze events, retrieve context, compare incidents with history, estimate business impact, predict failure modes, and propose remediation. None of them can change a production system directly. A proposed action crosses into the execution plane only through a deterministic policy gate and a governed tool gateway. The gate decides whether the action is permitted and what approval it needs. The gateway enforces final authorization, obtains narrowly scoped credentials, invokes the target, records the result, and performs or requests post-action validation.
 
@@ -122,7 +128,7 @@ AgentCore Gateway is where each agent-tool request is allowed or denied. It work
 AgentCore Evaluations supports continuous and on-demand evaluation of agent behavior, used in the lifecycle controls described later.
 
 ### Equivalent Services on Other Platforms
-The pattern needs a managed agent runtime, a retrieval layer, and a policy-enforcing tool gateway that agents cannot bypass. On Microsoft Azure, Microsoft Foundry Agent Service provides the runtime, Microsoft Entra supplies agent identities, Azure AI Search handles retrieval, and Azure API Management serves as the tool gateway and AI gateway for model and MCP traffic. Some of these governance features are still in preview. On Google Cloud, the Gemini Enterprise Agent Platform provides Agent Runtime and Agent Identity, with Agent Gateway as the tool gateway, enforcing IAM access policies and Model Armor screening for prompt injection.
+The pattern needs a managed agent runtime, a retrieval layer, and a policy-enforcing tool gateway that agents cannot bypass. On Microsoft Azure, Microsoft Foundry Agent Service provides the runtime, Microsoft Entra supplies agent identities, Azure AI Search handles retrieval, and Azure API Management serves as the tool gateway and [AI gateway](/concepts/ai-ml/ai-gateway.md) for model and MCP traffic. Some of these governance features are still in preview. On Google Cloud, the Gemini Enterprise Agent Platform provides Agent Runtime and Agent Identity, with Agent Gateway as the tool gateway, enforcing IAM access policies and Model Armor screening for prompt injection.
 
 ### End-to-End Responsibilities
 The boundary that matters sits between the agentic layer and the tool gateway. Everything above it reasons, and nothing above it can act. The author's table of the governed pipeline:
@@ -210,7 +216,7 @@ A confidence score is not an authorization token. Prediction carries no permissi
 > ❌ **Anti-pattern — Confidence as permission:** Letting a high-confidence prediction trigger execution. **Why people do it:** if the model is usually right, skipping review seems efficient. **Consequence:** the rare confident error reaches production unchecked. **Fix:** keep predictions on the governed path, with execution gated by policy and approvals alone.
 
 ## Governed Remediation: Deterministic Risk and Human Approval
-Human control should not be a sentence in a governance document. It should sit directly on the execution path. The platform maps every candidate action to a predefined risk class outside the model, driven by an approved action catalog that weighs operation, target environment, blast radius, reversibility, data impact, and dependency sensitivity. The policy is fixed, versioned, testable, and reviewable.
+Human control should not be a sentence in a governance document. It should sit directly on the execution path. The platform maps every candidate action to a predefined risk class outside the model, driven by an approved action catalog that weighs operation, target environment, [blast radius](/concepts/software-engineering/blast-radius.md), reversibility, data impact, and dependency sensitivity. The policy is fixed, versioned, testable, and reviewable.
 
 | Risk class | Examples | Governance |
 |---|---|---|
@@ -250,7 +256,7 @@ For regulated operations, governance is why the architecture has this shape.
 Model and agent changes follow production software discipline: version-controlled prompts and definitions, reviewed changes, evaluation before promotion, and rollback. Historical incidents and adversarial cases serve as regression tests. Production traces are sampled and scored for task completion, tool selection, groundedness, safety, and policy adherence. Confidence and recommendation quality are monitored for drift after deployment.
 
 ### Data minimization and OWASP guidance
-Logs and tickets can contain customer, employee, or security-sensitive data irrelevant to the task. Teams should establish data classification, domain isolation, encryption, and retention rules before broad ingestion. The author points to the OWASP Top 10 for LLM Applications, which treats prompt injection and excessive agency as distinct risks, and whose agentic guidance adds goal hijacking, tool misuse, identity and privilege abuse, and multi-agent interactions.
+Logs and tickets can contain customer, employee, or security-sensitive data irrelevant to the task. Teams should establish data classification, domain isolation, [encryption](/concepts/security/encryption.md), and retention rules before broad ingestion. The author points to the OWASP Top 10 for LLM Applications, which treats prompt injection and excessive agency as distinct risks, and whose agentic guidance adds goal hijacking, tool misuse, identity and privilege abuse, and multi-agent interactions.
 
 ### Audit evidence
 Audit evidence should answer more than "what did the system do?" For each consequential action, the organization should reconstruct the originating signal, retrieved evidence, recommendation, applicable policy, human decision, executed operation, identity used, and validated result. Immutability depends on the storage control; at minimum the record should be durable, access-controlled, and tamper-evident.
@@ -350,3 +356,11 @@ Purnang Borah wrote the article, and Rafał Gancarz is listed as reviewer. The e
 - Policy-as-code authorization — writing, versioning, and testing deny-by-default rules for agent actions.
 - Measuring predictive alerting — detection time, lead time, and false-positive rate against a baseline.
 - Runbook content governance — ownership, review intervals, and versioning for documents agents retrieve.
+
+## 🔗 Concepts
+- [Control plane](/concepts/cloud-infra/control-plane.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Model Context Protocol (MCP)](/concepts/ai-ml/model-context-protocol.md)
+- [AI gateway](/concepts/ai-ml/ai-gateway.md)
+- [Blast radius](/concepts/software-engineering/blast-radius.md)
+- [Encryption](/concepts/security/encryption.md)

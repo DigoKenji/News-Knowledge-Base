@@ -30,6 +30,7 @@ concepts:
 - machine-learning
 - concept-drift
 - human-in-the-loop
+- calibration
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -112,7 +113,7 @@ Escalation protocols route disagreement up the hierarchy and turn frontline disc
 Documentation formats favor linear, rule-based justifications and so set aside recognition-based expertise. The article's point is that the problem is not documentation as such, but formats that treat only explicit reasoning as legitimate. The proposed remedy is to add a "confidence level and basis for the decision" field that distinguishes the grounds behind each decision. Example options include "followed the established rule," "recognized a pattern I had seen before," and "something looks off, but I cannot yet explain why." Tacit expertise is then recognized and recorded in audit processes rather than excluded. In anti-money-laundering work, analysts could classify some cases as "alerts dismissed on recognized patterns" without writing a fully detailed justification for each closed alert. Traceability is preserved, and the way expert judgment actually operates is respected.
 
 ### Question what is accepted, not only what deviates
-Proportional oversight concentrates vigilance on cases classed as high-risk and reduces attention elsewhere. The counterweight is to examine conformity with the same rigor as deviation. In most governance models, accepting AI outputs is treated as natural, and only disagreement triggers review. But accepting a recommendation without questioning it can be as risky as contesting it. Periodically asking professionals to briefly reflect on why they agree with a routine classification turns alignment into active judgment rather than its absence. It also works as a calibration mechanism: if analysts cannot articulate why they agree, the organization receives an early signal that vigilance is slipping. For security operations centers, the article suggests random "concordance audits" of a small percentage of routine cases, which keeps low-risk classifications under periodic check without creating an unsustainable review burden.
+Proportional oversight concentrates vigilance on cases classed as high-risk and reduces attention elsewhere. The counterweight is to examine conformity with the same rigor as deviation. In most governance models, accepting AI outputs is treated as natural, and only disagreement triggers review. But accepting a recommendation without questioning it can be as risky as contesting it. Periodically asking professionals to briefly reflect on why they agree with a routine classification turns alignment into active judgment rather than its absence. It also works as a [calibration](/concepts/ai-ml/calibration.md) mechanism: if analysts cannot articulate why they agree, the organization receives an early signal that vigilance is slipping. For security operations centers, the article suggests random "concordance audits" of a small percentage of routine cases, which keeps low-risk classifications under periodic check without creating an unsustainable review burden.
 
 ## Closing: the design window is open now
 The author notes that AI governance leaders tend to worry about "bad models" or "bad users," and calls these emphases incomplete. Design choices in accountability mechanisms can reshape how employees interpret the value of their own judgment and the limits of their authority, through implicit relational signals that may erode the very vigilance these structures should protect. The paradox deserves attention now, while governance architectures are still being designed and can be recalibrated. For leaders implementing AI in threat detection, the imperative is to audit accountability structures with the same rigor applied to the algorithms, because the signals governance sends to the people who operate the system may matter as much as the system the organization adopts.
@@ -177,3 +178,4 @@ As an architect, you already design review steps, escalation paths and audit tra
 - [Machine learning](/concepts/ai-ml/machine-learning.md)
 - [Concept drift](/concepts/ai-ml/concept-drift.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
+- [Calibration](/concepts/ai-ml/calibration.md)

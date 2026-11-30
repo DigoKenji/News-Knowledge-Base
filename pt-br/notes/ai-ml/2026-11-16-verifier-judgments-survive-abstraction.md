@@ -25,6 +25,7 @@ subdomain: ai-agents
 concepts:
 - llm-as-a-judge
 - multi-agent-orchestration
+- observability
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d81ffbfd4cd7380001ea9
@@ -149,3 +150,6 @@ O texto principal não tem uma seção de limitações. O Apêndice G afirma que
 
 ---
 *Resumo gerado: 2026-11-16*
+
+## 🔗 Conceitos
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)

@@ -27,6 +27,7 @@ concepts:
 - rag
 - inference-tradeoffs
 - structured-decision-model
+- llm-as-a-judge
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -466,3 +467,6 @@ Esta é a sua interpretação, não a do autor. Sua experiência em governança 
 ### Para aprofundar
 - LLM como juiz — a forma mais antiga de usar um modelo para avaliar saídas, útil para comparar com decisões tipadas dos mesmos julgamentos.
 - Definir limiares de confiança a partir de um conjunto de avaliação — como calibrar os cortes de executar, confirmar e bloquear, que o artigo diz não deverem ser copiados de um blog.
+
+## 🔗 Conceitos
+- [LLM como juiz](/pt-br/concepts/ai-ml/llm-as-a-judge.md)

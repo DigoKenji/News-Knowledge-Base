@@ -27,6 +27,7 @@ concepts:
 - inference-tradeoffs
 - calibration
 - structured-decision-model
+- open-weight-model
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -99,7 +100,7 @@ Calibration asks whether a model's stated probabilities match how often it is ac
 ## The test
 Six models were compared: Jev, Claude Fable 5.1, GPT-6 Astra, Kimi K3, MiniMax M3 and DeepSeek V4.1 Flash. There were four tasks of 50 items each, drawn from public datasets with known answers: yes/no questions about a passage, routing across 77 banking intents plus "other" (78 options), star ratings, and the ChaosNLI ambiguity task. That makes 200 items in total.
 
-The fairness rules matter. Every model saw the same input, question and options. The LLMs had to reply in strict JSON that allowed only the listed options and gave a probability for each. For the 78-option routing task the LLMs returned one answer and one confidence instead, because Anthropic's API refused the larger format and it would have cost six times as much. The LLMs ran at "medium" reasoning effort. Jev followed TypeSafe's own guidance (the full intent list, and questions that name the field they concern). Each open-weight model was pinned to one host so that speed did not depend on which server OpenRouter picked. Every call was logged, and all numbers come from those logs.
+The fairness rules matter. Every model saw the same input, question and options. The LLMs had to reply in strict JSON that allowed only the listed options and gave a probability for each. For the 78-option routing task the LLMs returned one answer and one confidence instead, because Anthropic's API refused the larger format and it would have cost six times as much. The LLMs ran at "medium" reasoning effort. Jev followed TypeSafe's own guidance (the full intent list, and questions that name the field they concern). Each [open-weight model](/concepts/ai-ml/open-weight-model.md) was pinned to one host so that speed did not depend on which server OpenRouter picked. Every call was logged, and all numbers come from those logs.
 
 ### Human-label ambiguity
 Some items have no single right answer. ChaosNLI labels each sentence pair with 100 human judgments, and on many pairs those judgments split. A good decision system in that situation should express the split rather than pick one label with high confidence.
@@ -178,3 +179,6 @@ This is your interpretation, not the author's. In a Staff-level architecture rol
 - ChaosNLI (human label distributions for sentence-pair inference) — the source of the disagreement measurement and the best template for testing your own ambiguous decisions.
 - Model calibration and proper scoring rules — needed to judge whether a model's probabilities can be trusted before you build a cascade on them.
 - Cascade and model-routing patterns for LLM cost control — the general pattern behind the "Jev first, then escalate" result.
+
+## 🔗 Concepts
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md)

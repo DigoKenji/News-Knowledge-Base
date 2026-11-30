@@ -23,6 +23,7 @@ domain: ai-ml
 subdomain: ai-agents
 concepts:
 - model-context-protocol
+- rag
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -178,3 +179,6 @@ O artigo não cita links, então não há nada a seguir a partir dele.
 - Princípio do menor privilégio — o princípio de controle de acesso por trás do conselho repetido do artigo de limitar diretórios, contas e acesso de escrita.
 - Funções somente leitura em bancos PostgreSQL — como criar o ponto de partida mais seguro que o autor recomenda para trabalho com banco de dados.
 - Noções básicas de segurança em automação de navegador — os riscos de dar a um modelo o controle de um navegador, algo que o artigo menciona apenas brevemente.
+
+## 🔗 Conceitos
+- [Geração aumentada por recuperação (RAG)](/pt-br/concepts/ai-ml/rag.md)

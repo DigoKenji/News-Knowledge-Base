@@ -23,6 +23,9 @@ domain: security
 subdomain: appsec
 concepts:
 - model-context-protocol
+- ai-agent
+- distillation
+- incident-response
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -271,3 +274,8 @@ Este é um modelo de ameaças para sistemas que rodam agentes de LLM ou guardam 
 ### Para ir além
 - OWASP Top 10 for LLM Applications — uma checklist de riscos em nível de aplicação para sistemas baseados em LLM, incluindo as questões de agentes e credenciais acima.
 - MITRE ATT&CK — mapeie a tabela de TTPs de LLMJacking do artigo para técnicas e detecções que sua equipe já acompanha.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Destilação](/pt-br/concepts/ai-ml/distillation.md)
+- [Resposta a incidentes](/pt-br/concepts/security/incident-response.md)

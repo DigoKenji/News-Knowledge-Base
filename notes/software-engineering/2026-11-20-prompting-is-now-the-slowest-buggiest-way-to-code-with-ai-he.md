@@ -19,7 +19,8 @@ source: Medium (AI Advances)
 source_type: medium
 published: '2026-10-30'
 domain: software-engineering
-concepts: []
+concepts:
+- generative-models
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -79,7 +80,7 @@ He sets aside "magic prompts", cure-all prompting frameworks and tutorials that 
 The author's toy example is a refund function for a payment system. The AI returns sensible code with error handling and a few tests, and everything passes. Then a customer is refunded twice. The assistant was never told that the same payment must not be refunded twice, and nothing was said about partial refunds, concurrent requests, or a network drop in the middle of a financial operation. He calls this missing semantic context: the business rules and dependencies that decide whether code is correct.
 
 ### Token models and hidden semantics
-The author accepts that today's token-based generative models can reason about context. His point is that they cannot reliably reconstruct or verify the hidden semantics that professional software depends on. The implementation you need depends on more than the prompt.
+The author accepts that today's token-based [generative models](/concepts/ai-ml/generative-models.md) can reason about context. His point is that they cannot reliably reconstruct or verify the hidden semantics that professional software depends on. The implementation you need depends on more than the prompt.
 
 ```javascript
 y = F(x, z)
@@ -200,3 +201,6 @@ For an architect, the article turns business rules into a first-class artifact t
 - Frederick P. Brooks Jr., *The Mythical Man-Month* — the source of the coordination argument and the surgical-team model the author revisits.
 - Google's DORA research reports — the author's basis for saying AI amplifies existing engineering strengths and weaknesses.
 - Microsoft research on organizational structure and software quality — the article cites it for coordination effects, but gives no title.
+
+## 🔗 Concepts
+- [Generative models (VAE, GAN, diffusion, autoregressive)](/concepts/ai-ml/generative-models.md)

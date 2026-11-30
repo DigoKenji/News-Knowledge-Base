@@ -23,6 +23,7 @@ domain: ai-ml
 concepts:
 - knowledge-graph
 - semantic-search
+- rag
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -163,3 +164,6 @@ O autor argumenta que tratar a IA como alavanca focada, e não como novidade con
 - Documentação do modelo Whisper (OpenAI): para entender o que o reconhecimento de fala local troca em termos de compromissos.
 - Grafos de conhecimento na gestão de conhecimento pessoal: para avaliar se a conexão automática ajuda na sua leitura.
 - Geração aumentada por recuperação com citações de fontes: para construir seu próprio assistente fundamentado sobre documentos internos.
+
+## 🔗 Conceitos
+- [Geração aumentada por recuperação (RAG)](/pt-br/concepts/ai-ml/rag.md)

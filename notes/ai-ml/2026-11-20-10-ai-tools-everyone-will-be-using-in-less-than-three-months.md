@@ -24,6 +24,7 @@ domain: ai-ml
 concepts:
 - knowledge-graph
 - semantic-search
+- rag
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -161,4 +162,7 @@ The author argues that treating AI as focused leverage, not as a conversational 
 ### To go further
 - Whisper (OpenAI) model documentation: to understand what local speech recognition trades off.
 - Knowledge graphs in personal knowledge management: to judge whether automatic linking helps your reading.
-- Retrieval-augmented generation with source citations: to build your own grounded assistant over internal documents.
+- [Retrieval-augmented generation](/concepts/ai-ml/rag.md) with source citations: to build your own grounded assistant over internal documents.
+
+## 🔗 Concepts
+- [Retrieval-augmented generation](/concepts/ai-ml/rag.md)

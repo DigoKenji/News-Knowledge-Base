@@ -28,6 +28,8 @@ concepts:
 - bounded-context
 - ai-agent
 - strangler-fig
+- technical-debt
+- domain-driven-design
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -98,7 +100,7 @@ The author uses a Capability-Application Alignment Model built around five relat
 The five areas form one chain. The inventory defines the capabilities. Maturity shows how well each one runs today. Criticality shows how much a weakness matters. Application alignment links each capability to the systems that support it, and sequencing turns those findings into an order of work. The model is presented as the author's own practice ("In practice, I use..."), so it is one architect's method rather than a published standard.
 
 ### Building the Capability Inventory
-Building the inventory takes structured work between business and technology teams. The author says that, in the author's experience, Domain-Driven Design workshops are an effective way to bring subject-matter experts together around the operating environment as it works in practice. The workshops examine business processes, people, applications and the upstream and downstream dependencies behind each capability. This often uncovers details that application inventories do not reveal. A process that looks automated may still depend on spreadsheets, manual reconciliation or the knowledge of a few employees. Several applications may support parts of one capability, and one application may hold responsibilities that belong to several business domains.
+Building the inventory takes structured work between business and technology teams. The author says that, in the author's experience, [Domain-Driven Design](/concepts/architecture/domain-driven-design.md) workshops are an effective way to bring subject-matter experts together around the operating environment as it works in practice. The workshops examine business processes, people, applications and the upstream and downstream dependencies behind each capability. This often uncovers details that application inventories do not reveal. A process that looks automated may still depend on spreadsheets, manual reconciliation or the knowledge of a few employees. Several applications may support parts of one capability, and one application may hold responsibilities that belong to several business domains.
 
 > ❌ **Anti-pattern — Inventory built from applications alone:** treating the application list as a description of the business. **Why people do it:** the application list is the artifact that already exists. **Consequence:** manual workarounds and shared responsibilities stay invisible. **Fix:** run structured workshops that walk through how each capability is actually delivered.
 
@@ -124,7 +126,7 @@ Contract expirations, vendor availability and implementation windows will inevit
 > ❌ **Anti-pattern — Sequencing by lifecycle:** ordering modernization by contract dates, vendor availability, implementation windows or application age. **Why people do it:** these pressures are real and visible, and the article acknowledges they will influence the roadmap. **Consequence:** the program may modernize convenient systems and leave high-exposure capabilities untouched. **Fix:** rank by business exposure and maturity gap, and treat contract and vendor timing as constraints on that order.
 
 ## Choosing the Modernization Path After the Capability Work
-Capability priorities give the business context for deciding how the supporting technology should change. The answer does not have to be the same across the organization. Some parts of the legacy environment may warrant incremental replacement. Others can keep operating behind APIs or an integration layer. Certain capabilities may justify migration to a modern or SaaS platform. Each path has different implications for cost, implementation risk, technical debt and the control the organization keeps.
+Capability priorities give the business context for deciding how the supporting technology should change. The answer does not have to be the same across the organization. Some parts of the legacy environment may warrant incremental replacement. Others can keep operating behind APIs or an integration layer. Certain capabilities may justify migration to a modern or SaaS platform. Each path has different implications for cost, implementation risk, [technical debt](/concepts/software-engineering/technical-debt.md) and the control the organization keeps.
 
 ### Incremental Replacement
 The author has found incremental modernization particularly useful. Replacing the legacy environment in stages lets the business keep operating throughout the transition. Teams can validate individual capabilities as they move into the new architecture, which reduces the disruption of a large migration. Careful sequencing is essential wherever old and new systems have to coexist for an extended period.
@@ -243,4 +245,5 @@ This applies directly to architecture work at the Staff level, because the artic
 - [bounded-context](/concepts/architecture/bounded-context.md)
 - [ai-agent](/concepts/ai-ml/ai-agent.md)
 - [strangler-fig](/concepts/architecture/strangler-fig.md)
-
+- [Technical debt](/concepts/software-engineering/technical-debt.md)
+- [Domain-driven design (DDD)](/concepts/architecture/domain-driven-design.md)

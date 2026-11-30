@@ -25,6 +25,10 @@ subdomain: ai-agents
 concepts:
 - rag
 - inference-tradeoffs
+- agent-memory
+- calibration
+- semantic-search
+- embedding
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -123,3 +127,9 @@ Esta é uma interpretação, não uma afirmação dos autores. O Jetriever ficar
 - Calibração de probabilidades de decisão de LLMs — o artigo diz que testes diretos de calibração ainda são necessários.
 - Recuperação em cascata: uma primeira etapa barata antes da pontuação por item, cara — o próximo experimento proposto pelo artigo.
 - Índices aproximados de vizinhos mais próximos — a alternativa que o desenho de rerank completo do artigo evita.
+
+## 🔗 Conceitos
+- [Memória de agente](/pt-br/concepts/ai-ml/agent-memory.md)
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)
+- [Busca semântica](/pt-br/concepts/ai-ml/semantic-search.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)

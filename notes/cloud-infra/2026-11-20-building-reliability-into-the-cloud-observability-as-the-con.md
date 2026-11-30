@@ -24,6 +24,13 @@ domain: cloud-infra
 concepts:
 - chaos-engineering
 - silent-failure
+- control-plane
+- observability
+- calibration
+- blast-radius
+- cascading-failure
+- caching
+- correlated-failure
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -31,7 +38,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d8194a4b2e310479cc345
 ---
 
 ## 🎯 Core thesis
-Observability should drive system behavior, not only inform humans: a signal should trigger an automated action, a follow-up check should confirm the action worked, and multi-region failover is only trustworthy after it has run under real production load and has been tested end to end.
+[Observability](/concepts/cloud-infra/observability.md) should drive system behavior, not only inform humans: a signal should trigger an automated action, a follow-up check should confirm the action worked, and multi-region failover is only trustworthy after it has run under real production load and has been tested end to end.
 
 ## 🧭 Why the author wrote it
 The author's team lost a Terraform module registry to an S3 behavior they had never modeled, then spent hours assuming the fault was theirs. The article argues that the assumption "cloud infrastructure is reliable by default" is what makes teams under-build detection, response and confirmation, and that a regional outage forced the team to design failover around real traffic instead of diagrams.
@@ -68,12 +75,12 @@ The hypothesis was not obvious even to AWS support. The author backed it with cl
 Detection took a few hours. Recovery took nearly 24 hours. Most of that time went to support calls proving the problem was on AWS's side, waiting for AWS to acknowledge that other customers were affected, and waiting for the rollback to ship. Once AWS rolled back the S3 deployment, concurrent signed-URL requests stabilized, and the registry recovered without any change on the team's side.
 
 ## Observability Should Drive Decisions, Not Just Display Them
-The author's experience is that every organization makes the same mistake. Someone builds a good observability system early. The dashboards are thoughtful, the alerts are calibrated and the runbooks are linked. Then the system grows, engineers move on, and new services are wired in without anyone updating what came before. Alerts drift out of calibration, and dashboards show issues nobody on the current team knows how to read. When something breaks at a bad hour, the on-call engineer may spend twenty minutes working out what the dashboards mean. The author calls this a design failure, not a skills gap. The dashboards were built as a reporting layer. They were never connected to anything that acts on what they show, so a human is still the bridge between signal and response.
+The author's experience is that every organization makes the same mistake. Someone builds a good observability system early. The dashboards are thoughtful, the alerts are calibrated and the runbooks are linked. Then the system grows, engineers move on, and new services are wired in without anyone updating what came before. Alerts drift out of [calibration](/concepts/ai-ml/calibration.md), and dashboards show issues nobody on the current team knows how to read. When something breaks at a bad hour, the on-call engineer may spend twenty minutes working out what the dashboards mean. The author calls this a design failure, not a skills gap. The dashboards were built as a reporting layer. They were never connected to anything that acts on what they show, so a human is still the bridge between signal and response.
 
 The mistake has nothing to do with tooling, query language or layout. It is treating observability as a way to inform humans rather than a way to drive system behavior.
 
 ### Reporting layer vs control plane
-The article contrasts two designs. In reporting, a human receives an alert, interprets it under stress, decides what to do and acts. In a control plane, the system receives the signal, evaluates it against a defined policy, acts, and then tells the human what happened. The author's point is about scaling: the reporting model scales with headcount and on-call rotation, while the control-plane model keeps working when both are stretched thin.
+The article contrasts two designs. In reporting, a human receives an alert, interprets it under stress, decides what to do and acts. In a [control plane](/concepts/cloud-infra/control-plane.md), the system receives the signal, evaluates it against a defined policy, acts, and then tells the human what happened. The author's point is about scaling: the reporting model scales with headcount and on-call rotation, while the control-plane model keeps working when both are stretched thin.
 
 The author also notes that the tools already exist. Prometheus has had alerting rules and webhook routing for years. Terraform can reconfigure routing weights. The components have not been wired together with automation as the explicit goal. The same pattern applies at every scale, from pod autoscaling to regional failover: observe, decide, act and confirm.
 
@@ -87,7 +94,7 @@ The author's second point is that the observability stack concentrates expertise
 Figure 1 in the article shows the reporting layer and the control plane side by side. The difference is whether a human or the system bridges signal to response.
 
 ## Designing Multi-Region Failover That Survives Real Failures
-The author notes that no one needs a whitepaper to understand why multi-region matters, only an outage. After a major regional failure at one cloud provider, the team had the conversation about moving the Terraform registry to an active-active architecture. The registry is called during every pipeline execution, including every build, deployment and release. When it goes down, all of them stop across every team. The blast radius of that dependency was much larger than the architecture diagram suggested.
+The author notes that no one needs a whitepaper to understand why multi-region matters, only an outage. After a major regional failure at one cloud provider, the team had the conversation about moving the Terraform registry to an active-active architecture. The registry is called during every pipeline execution, including every build, deployment and release. When it goes down, all of them stop across every team. The [blast radius](/concepts/software-engineering/blast-radius.md) of that dependency was much larger than the architecture diagram suggested.
 
 ### Active-active vs active-passive
 The team chose active-active. The author stresses that the reason for this choice comes up less often than it should: the team wanted the secondary region under real production load before it was needed for failover.
@@ -108,7 +115,7 @@ The author is candid that multi-region is expensive to build and maintain. For a
 ### Correlated failure across regions
 The article names two failure modes that a clean chaos test does not reveal. The first is a failure that is not regional. The S3 incident hit both regions at the same time because both depended on the same S3 behavior. Regional failover cannot fix that. Failover shifts traffic to the other region, which is failing the same way, so failover triggers there as well and traffic shifts back. The automation keeps moving traffic between two broken regions and adds noise to an incident it cannot resolve. Route 53 behaves the same way at the DNS layer: when every weighted record is unhealthy, it returns all of them rather than none. The correct automated response to a shared-dependency failure is to hold traffic where it is and page a human.
 
-🔎 Added context: A correlated failure is one that takes out several redundant components at once because they share a dependency, which defeats redundancy built only at the component level.
+🔎 Added context: A [correlated failure](/concepts/backend-systems/correlated-failure.md) is one that takes out several redundant components at once because they share a dependency, which defeats redundancy built only at the component level.
 
 > ❌ **Anti-pattern — failover into a shared dependency:** Automated failover that keeps moving traffic between regions that depend on the same broken service. **Why people do it:** Failover is the expected automated response to any regional health alert. **Consequence:** Traffic oscillates, noise increases, and the incident is never resolved by the automation. **Fix:** Detect when all regions degrade together, stop the failover, hold traffic in place, and escalate to a human.
 
@@ -331,8 +338,17 @@ This applies directly to architecture work on any shared control-plane dependenc
 - The article's body cites no external links, so there is no link to follow from it.
 
 ### To go further
-- AWS Route 53 health checks and weighted routing policies: how failing health checks remove records from answers, and how TTL and resolver caching affect failover timing.
+- AWS Route 53 health checks and weighted routing policies: how failing health checks remove records from answers, and how TTL and resolver [caching](/concepts/backend-systems/caching.md) affect failover timing.
 - Terraform module downloads and the go-getter library: how Terraform fetches modules, including the HEAD request used to check resumability.
 - Prometheus alerting rules and Alertmanager routing: `for` durations, composite expressions and webhook receivers.
 - Chaos engineering and game days: how teams plan and run controlled failure exercises in production.
 - Correlated failures in multi-region design: shared dependencies that defeat regional redundancy.
+
+## 🔗 Concepts
+- [Control plane](/concepts/cloud-infra/control-plane.md)
+- [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Calibration](/concepts/ai-ml/calibration.md)
+- [Blast radius](/concepts/software-engineering/blast-radius.md)
+- [Cascading failure](/concepts/backend-systems/cascading-failure.md)
+- [Caching](/concepts/backend-systems/caching.md)
+- [Correlated failure](/concepts/backend-systems/correlated-failure.md)

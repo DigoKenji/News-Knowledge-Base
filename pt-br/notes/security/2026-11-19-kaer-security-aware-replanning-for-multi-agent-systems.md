@@ -31,6 +31,7 @@ concepts:
 - llm-as-a-judge
 - threat-modeling
 - information-flow-control
+- attack-surface
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -124,3 +125,4 @@ Isto é interpretação, não uma afirmação dos autores. Em uma arquitetura re
 - [llm-as-a-judge](/pt-br/concepts/ai-ml/llm-as-a-judge.md)
 - [threat-modeling](/pt-br/concepts/security/threat-modeling.md)
 - [information-flow-control](/pt-br/concepts/security/information-flow-control.md)
+- [Superfície de ataque](/pt-br/concepts/security/attack-surface.md)

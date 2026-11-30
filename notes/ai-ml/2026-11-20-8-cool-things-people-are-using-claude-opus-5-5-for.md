@@ -18,7 +18,8 @@ source: Medium (Generative AI)
 source_type: medium
 published: '2026-09-27'
 domain: ai-ml
-concepts: []
+concepts:
+- ai-agent
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -90,7 +91,7 @@ The author expects some errors when people try this themselves, because Blender'
 ## 6. Creating Brand Presentations
 
 ### Full brand decks from a prompt
-The author has recommended AI presentation tools such as Gamma, Plus AI and NotebookLM. He suggests Claude with Opus 5.5 may now be at the top of that list. The deck Yahyavision shared has a cohesive futuristic look: a custom interlocking logo, the tagline "Every AI Agent, One Index," website mockups, app icons, and a teal and cyan palette with Electric Lime and Cerulean Blue. He plans a comparison against Gemini Notebook in coming days.
+The author has recommended AI presentation tools such as Gamma, Plus AI and NotebookLM. He suggests Claude with Opus 5.5 may now be at the top of that list. The deck Yahyavision shared has a cohesive futuristic look: a custom interlocking logo, the tagline "Every [AI Agent](/concepts/ai-ml/ai-agent.md), One Index," website mockups, app icons, and a teal and cyan palette with Electric Lime and Cerulean Blue. He plans a comparison against Gemini Notebook in coming days.
 
 ## 7. Building Frontend Shells and Dashboards
 
@@ -142,3 +143,6 @@ Your interpretation, not the author's: for an architect, the useful part is the 
 - Anthropic's announcement and model documentation for Opus 5.5 — to confirm the capabilities and pricing the author describes.
 - Three.js and TSL documentation — needed if you pin versions as the author advises for section 3.
 - Blender Python API release notes — to check the version drift the author expects in section 5.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)

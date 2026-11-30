@@ -28,6 +28,7 @@ concepts:
 - multi-agent-orchestration
 - zero-trust-architecture
 - agent-harness
+- attack-surface
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -96,7 +97,7 @@ This is interpretation, not the authors' claim. Discovery agents would plug into
 - Patching reached A4 C1 in October 2025, but expert correctness (C2) came only in September 2026, and patch validation is the least measured task.
 - CVE records more than doubled in 2026, and the share rated Critical or High rose from 46% to 56%.
 - The time from report to fix (96 to 119 days) and from record to listed attack (2 to 5 days) has not shifted noticeably, and most bulk reports to outside maintainers remain unfixed.
-- The best-supported mitigations are established practices: memory-safe languages, a smaller attack surface, compartmentalization and automatic updates.
+- The best-supported mitigations are established practices: memory-safe languages, a smaller [attack surface](/concepts/security/attack-surface.md), compartmentalization and automatic updates.
 
 ## 📚 Reading plan
 ### From the paper
@@ -110,3 +111,6 @@ This is interpretation, not the authors' claim. Discovery agents would plug into
 - CyberGym: evaluating AI agents' real-world cybersecurity capabilities at scale — the benchmark the paper uses as complementary evidence.
 - Coordinated vulnerability disclosure and the 90-day fix window — the policy that the time-to-fix results are measured against.
 - Milk or wine: does software security improve with age? — the classic study of how long vulnerabilities live in code, relevant to the old-bug finding.
+
+## 🔗 Concepts
+- [Attack surface](/concepts/security/attack-surface.md)

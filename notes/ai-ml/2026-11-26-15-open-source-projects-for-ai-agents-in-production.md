@@ -48,6 +48,7 @@ concepts:
 - software-testing
 - durable-execution
 - sandboxed-execution
+- calibration
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -227,7 +228,7 @@ The article describes its server-side implementation as separating market-data r
 
 The article presents this as a useful application pattern: external facts define a bounded research question, an asynchronous task performs the investigation, and a structured result stays available under a stable task ID.
 
-The article's caution: evaluate forecast quality on resolved markets, because a generated probability is not evidence of calibration. The documented self-hosted mode has no authentication and uses the operator's Valyu API key, so review access and spending controls before exposing it to others.
+The article's caution: evaluate forecast quality on resolved markets, because a generated probability is not evidence of [calibration](/concepts/ai-ml/calibration.md). The documented self-hosted mode has no authentication and uses the operator's Valyu API key, so review access and spending controls before exposing it to others.
 
 ## Frequently asked questions
 
@@ -295,3 +296,4 @@ For an architect, the useful move is the article's separation of responsibilitie
 - [software-testing](/concepts/software-engineering/software-testing.md)
 - [durable-execution](/concepts/backend-systems/durable-execution.md)
 - [sandboxed-execution](/concepts/security/sandboxed-execution.md)
+- [Calibration](/concepts/ai-ml/calibration.md)

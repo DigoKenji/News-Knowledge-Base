@@ -25,6 +25,9 @@ concepts:
 - agent-harness
 - inference-tradeoffs
 - multi-agent-orchestration
+- ai-agent
+- fine-tuning
+- distillation
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -254,7 +257,7 @@ A context pipeline is the route information takes into the model's window and th
 
 The naive harness loads everything. It sends the whole file when the agent asked about one function, the whole search output when one line was needed, and every earlier turn. Turn twenty therefore pays again for everything turns one to nineteen read.
 
-The fix is delegation with distillation. A subagent gets its own context window, explores tens of thousands of tokens and returns one to two thousand. The main thread sees only the answer.
+The fix is delegation with [distillation](/concepts/ai-ml/distillation.md). A subagent gets its own context window, explores tens of thousands of tokens and returns one to two thousand. The main thread sees only the answer.
 
 ```py
 def subagent_search(query):
@@ -372,7 +375,7 @@ The author's rule was sound, but it sat in the wrong place for two weeks. That c
 - Harness gains often vanish on new tasks: GEPA fell from 70.8% on its tuning set to 54.5% across the wider set, below its 56.8% start.
 
 ## 🏛️ For Kenji
-Your architecture work faces the same gap between stated and enforced rules whenever you put an AI agent on a delivery path. The layer questions in the checklist give you a way to review an agent setup the way you would review any control, by asking where each rule is enforced and what it costs. This is your interpretation, not the author's. The question it raises for you: which of your current agent rules would fail an audit that asks for a file path rather than a sentence?
+Your architecture work faces the same gap between stated and enforced rules whenever you put an [AI agent](/concepts/ai-ml/ai-agent.md) on a delivery path. The layer questions in the checklist give you a way to review an agent setup the way you would review any control, by asking where each rule is enforced and what it costs. This is your interpretation, not the author's. The question it raises for you: which of your current agent rules would fail an audit that asks for a file path rather than a sentence?
 
 ## 📚 Reading plan
 ### From the article
@@ -381,5 +384,10 @@ Your architecture work faces the same gap between stated and enforced rules when
 - Terminal-Bench and Terminal-Bench Pro — the agent benchmark behind the 40x cost comparison; read it to judge how the tasks were chosen.
 - Hugging Face harness-versus-scaffold glossary (May 2026) — the vocabulary source the article cites for defining a harness.
 - Harness-Bench — the report on lower cross-harness variance in stronger model backends.
-- Baseten's Gemma 3 27B clinical-note fine-tuning write-up — the source of the eval-as-reward-signal caveat.
+- Baseten's Gemma 3 27B clinical-note [fine-tuning](/concepts/ai-ml/fine-tuning.md) write-up — the source of the eval-as-reward-signal caveat.
 - GEPA continual-learning evaluation on Terminal-Bench 2.0 — the source of the 70.8% to 54.5% drop on new tasks.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
+- [Distillation](/concepts/ai-ml/distillation.md)

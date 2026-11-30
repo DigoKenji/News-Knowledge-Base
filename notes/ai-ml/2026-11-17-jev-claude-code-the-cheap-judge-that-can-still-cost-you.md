@@ -20,7 +20,9 @@ source_type: medium
 published: '2026-09-21'
 domain: ai-ml
 subdomain: llm-engineering
-concepts: []
+concepts:
+- calibration
+- llm-as-a-judge
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -107,7 +109,7 @@ If Jev is advisory, a wrong answer is just another signal. If Jev is a hard gate
 | Hard gate | Whether Claude sees an item at all | Maximum call reduction | False negatives become invisible |
 | Soft prioritizer | Order and urgency | Faster attention without discarding evidence | Low-ranked items may still be neglected |
 | Independent signal | One input to deterministic policy | Combines semantic judgment with explicit rules | More policy and monitoring work |
-| Uncertainty router | Which ambiguous items escalate | Automates clear cases and preserves a fallback | Thresholds require calibration on your data |
+| Uncertainty router | Which ambiguous items escalate | Automates clear cases and preserves a fallback | Thresholds require [calibration](/concepts/ai-ml/calibration.md) on your data |
 
 The hard gate is the most seductive because its savings are easiest to show, and it is the design in which Jev's recall becomes a ceiling for the rest of the pipeline. The article's illustration: a gate passes 90% of genuine regressions, and the downstream coding agent correctly identifies 97% of the regressions it receives. Ignoring correlated errors, end-to-end recall is about 0.90 × 0.97 = 0.873, or 87.3%. The illustration is explicitly not a reported Jev benchmark.
 
@@ -328,6 +330,10 @@ In an architect's role, this is a pattern for any cheap classifier placed in fro
 - Cloudflare Workers AI: Jev Model Documentation — the model's documentation. No URL in the extracted text.
 
 ### To go further
-- Evaluating LLM-as-a-judge pipelines — how to measure judge accuracy against labeled outcomes.
+- Evaluating [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md) pipelines — how to measure judge accuracy against labeled outcomes.
 - Shadow-mode deployment of ML and AI components — how to log and compare decisions without changing routes.
 - Calibrating confidence thresholds on labeled data — how to set routing cutoffs for your own error costs.
+
+## 🔗 Concepts
+- [Calibration](/concepts/ai-ml/calibration.md)
+- [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)

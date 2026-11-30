@@ -47,6 +47,7 @@ concepts:
 - software-testing
 - durable-execution
 - sandboxed-execution
+- calibration
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -296,3 +297,4 @@ Para um arquiteto, o movimento útil é a separação de responsabilidades feita
 - [software-testing](/pt-br/concepts/software-engineering/software-testing.md)
 - [durable-execution](/pt-br/concepts/backend-systems/durable-execution.md)
 - [sandboxed-execution](/pt-br/concepts/security/sandboxed-execution.md)
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)

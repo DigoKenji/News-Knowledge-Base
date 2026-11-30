@@ -23,6 +23,9 @@ domain: cloud-infra
 subdomain: cloud-platforms
 concepts:
 - well-architected
+- observability
+- machine-learning
+- identity-access-management
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -148,3 +151,8 @@ As revisões de arquitetura de vocês provavelmente misturam controles de todo o
 ### Para aprofundar
 - AWS Well-Architected Lenses — as extensões específicas de tecnologia e setor citadas no artigo, incluindo as lenses para IA generativa e agêntica.
 - O processo de revisão Well-Architected — a prática que a nova estrutura de duas áreas foi desenhada para tornar mais rápida e mais fácil de automatizar.
+
+## 🔗 Conceitos
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)
+- [Gestão de identidades e acessos (IAM)](/pt-br/concepts/security/identity-access-management.md)

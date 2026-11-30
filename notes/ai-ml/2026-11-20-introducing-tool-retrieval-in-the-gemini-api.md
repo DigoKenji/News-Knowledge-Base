@@ -22,6 +22,8 @@ published: '2026-11-19'
 domain: ai-ml
 concepts:
 - model-context-protocol
+- embedding
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -126,7 +128,7 @@ From there, the article says, it is normal function calling. Your code runs the 
 There is no index to build or host. Gemini runs the search on the server, so the only changes to your code are the new tool and the flag on each deferred tool.
 
 ### Prefix caching
-The article says Tool Retrieval plays well with prefix caching. Deferred schemas stay out of the start of the prompt, and the schemas the model loads are appended later in the conversation. The cached prefix therefore stays the same from turn to turn. The practical effect is that loading schemas does not invalidate the cache for earlier turns.
+The article says Tool Retrieval plays well with prefix [caching](/concepts/backend-systems/caching.md). Deferred schemas stay out of the start of the prompt, and the schemas the model loads are appended later in the conversation. The cached prefix therefore stays the same from turn to turn. The practical effect is that loading schemas does not invalidate the cache for earlier turns.
 
 ### Remote MCP servers
 Tool Retrieval also works with remote MCP servers in the Gemini API. Set `defer_loading: true` on an `mcp_server` tool and every tool that server exposes loads on demand. You can connect a large server without listing its tools one by one. This is the [Model Context Protocol](https://ai.google.dev/gemini-api/docs/function-calling#mcp) integration path described in the article.
@@ -136,7 +138,7 @@ Tool Retrieval also works with remote MCP servers in the Gemini API. Set `defer_
 **How to apply it:** Write each deferred tool's name and description as if they are the only thing the model will read before deciding. Keep the schema for the moment the model commits to a tool.
 
 ## How client-side retrieval works
-If you maintain your own tool registry, embedding index, or per-user permission filter, declare `tool_search` with `"execution": "client"` and define your search parameters. Your app then runs the lookup. The article notes two consequences: it adds one round trip per search, and tools do not need to be declared upfront, so you can expose new tools mid-conversation when a user connects an integration.
+If you maintain your own tool registry, [embedding](/concepts/ai-ml/embedding.md) index, or per-user permission filter, declare `tool_search` with `"execution": "client"` and define your search parameters. Your app then runs the lookup. The article notes two consequences: it adds one round trip per search, and tools do not need to be declared upfront, so you can expose new tools mid-conversation when a user connects an integration.
 
 ### Client-side retrieval
 The model emits a `function_call` for your search tool, your code runs the search against its own registry, and it returns matching `{"type": "function", ...}` declarations in a `function_result`. You own the search logic, which is what makes per-user permission filtering possible.
@@ -210,3 +212,7 @@ This is your interpretation, not the author's. Tool loading is a context-budget 
 - Prefix caching — why a stable prompt prefix keeps cached computation valid across turns.
 - Model Context Protocol (MCP) — the open standard behind the remote MCP server integration.
 - Tool-selection accuracy with large tool catalogs — how the candidate list size affects the model's choice.
+
+## 🔗 Concepts
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Caching](/concepts/backend-systems/caching.md)

@@ -27,6 +27,12 @@ concepts:
 - rag
 - multi-agent-orchestration
 - concept-drift
+- control-plane
+- observability
+- model-context-protocol
+- ai-gateway
+- blast-radius
+- encryption
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -352,3 +358,11 @@ Purnang Borah escreveu o artigo, e Rafał Gancarz consta como revisor. A página
 - Autorização como código (policy-as-code) — escrever, versionar e testar regras de negação por padrão para ações de agentes.
 - Medição de alertas preditivos — tempo de detecção, antecedência e taxa de falsos positivos em relação a uma linha de base.
 - Governança de conteúdo de runbooks — responsabilidade, intervalos de revisão e versionamento de documentos que os agentes recuperam.
+
+## 🔗 Conceitos
+- [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Model Context Protocol (MCP)](/pt-br/concepts/ai-ml/model-context-protocol.md)
+- [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
+- [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)

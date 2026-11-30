@@ -49,6 +49,8 @@ concepts:
 - reinforcement-learning
 - sandboxed-execution
 - open-weight-model
+- software-engineering
+- caching
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -355,3 +357,5 @@ O próximo modelo já está em treinamento, e Laskin diz que é um grande salto 
 - [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
 - [Execução em sandbox](/pt-br/concepts/security/sandboxed-execution.md)
 - [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)
+- [Engenharia de software](/pt-br/concepts/software-engineering/software-engineering.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

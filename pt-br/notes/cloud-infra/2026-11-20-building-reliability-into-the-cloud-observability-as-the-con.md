@@ -23,6 +23,13 @@ domain: cloud-infra
 concepts:
 - chaos-engineering
 - silent-failure
+- control-plane
+- observability
+- calibration
+- blast-radius
+- cascading-failure
+- caching
+- correlated-failure
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -337,3 +344,12 @@ Isto se aplica diretamente ao trabalho de arquitetura de qualquer dependência d
 - Regras de alerta do Prometheus e roteamento do Alertmanager: durações `for`, expressões compostas e receptores de webhook.
 - Engenharia do caos e game days: como as equipes planejam e executam exercícios controlados de falha em produção.
 - Falhas correlacionadas em desenhos multirregião: dependências compartilhadas que anulam a redundância regional.
+
+## 🔗 Conceitos
+- [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)
+- [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)
+- [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md)
+- [Falha em cascata](/pt-br/concepts/backend-systems/cascading-failure.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Falha correlacionada](/pt-br/concepts/backend-systems/correlated-failure.md)

@@ -23,6 +23,7 @@ domain: backend-systems
 concepts:
 - hybrid-memory-disk-cache
 - gc-pressure
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -123,3 +124,4 @@ Esta é a sua interpretação, não a do autor. Para a arquitetura de sistemas, 
 ## Conceitos
 - [hybrid-memory-disk-cache](/pt-br/concepts/backend-systems/hybrid-memory-disk-cache.md)
 - [gc-pressure](/pt-br/concepts/backend-systems/gc-pressure.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

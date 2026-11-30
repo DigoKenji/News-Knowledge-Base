@@ -29,6 +29,7 @@ concepts:
 - speculative-decoding
 - prefill-decode-disaggregation
 - inference-tradeoffs
+- logit
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d8191acbce9e684f19975
@@ -129,7 +130,7 @@ In a simulated 96-GPU cluster, speculation's miss-request speedup over CALLO-Str
 ## 💡 Key Insights
 
 - Invalidated KV misses only the edit, so its error is structured: the predicted next token matched the exact KV at 98.3% of positions.
-- Draft failures are foreseeable from the target's own logit gap. Where the gap is at least one, agreement with the exact model is 97–100%; below 0.5 it is 65%. Near-ties are 2.4% of draft positions but 60% of first mismatches.
+- Draft failures are foreseeable from the target's own [logit](/concepts/ai-ml/logit.md) gap. Where the gap is at least one, agreement with the exact model is 97–100%; below 0.5 it is 65%. Near-ties are 2.4% of draft positions but 60% of first mismatches.
 - The authors position CALLO for latency-sensitive tasks with short replies, where the re-prefill wait is a large share of remaining latency.
 
 ## 🔍 Follow-up References
@@ -162,3 +163,6 @@ None added; this summary uses only the paper's text and bibliography.
 
 ---
 *Summary generated: 2026-11-16*
+
+## 🔗 Concepts
+- [Logit](/concepts/ai-ml/logit.md)

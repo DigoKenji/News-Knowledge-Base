@@ -52,7 +52,17 @@
  "medium_queue": {
   "queued_for_pc": 8,
   "fetched_waiting": 0,
-  "fetched_expanded_today": 2,
+  "fetched_expanded_today": 0,
   "failed": 0
- }
+ },
+ "last_review": "2026-11-30T06:47:00-03:00",
+ "review_history": [
+  {
+   "date": "2026-11-30",
+   "notes": [
+    "/notes/software-engineering/2026-11-17-ai-powered-enterprise-architecture-a-strategic-imperative.md",
+    "/notes/architecture/2026-11-21-a-capability-first-approach-to-modernizing-retirement-servic.md"
+   ]
+  }
+ ]
 }

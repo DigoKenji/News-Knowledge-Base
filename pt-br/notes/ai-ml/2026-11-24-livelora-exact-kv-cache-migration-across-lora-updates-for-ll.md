@@ -24,6 +24,9 @@ concepts:
 - ai-agent
 - inference-tradeoffs
 - lora
+- embedding
+- fine-tuning
+- logit
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -125,3 +128,6 @@ Esta é uma interpretação, não uma afirmação dos autores. Uma camada de ser
 - [ai-agent](/pt-br/concepts/ai-ml/ai-agent.md)
 - [inference-tradeoffs](/pt-br/concepts/ai-ml/inference-tradeoffs.md)
 - [Adaptação de baixo posto (LoRA)](/pt-br/concepts/ai-ml/lora.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
+- [Logit](/pt-br/concepts/ai-ml/logit.md)

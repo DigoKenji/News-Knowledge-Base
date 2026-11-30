@@ -20,7 +20,9 @@ source_type: medium
 published: '2026-09-21'
 domain: ai-ml
 subdomain: llm-engineering
-concepts: []
+concepts:
+- calibration
+- llm-as-a-judge
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -333,3 +335,7 @@ Em um papel de arquiteto, este é um padrão para qualquer classificador barato 
 - Evaluating LLM-as-a-judge pipelines — como medir a acurácia do juiz em relação a resultados rotulados.
 - Shadow-mode deployment of ML and AI components — como registrar e comparar decisões sem alterar rotas.
 - Calibrating confidence thresholds on labeled data — como definir cortes de roteamento para os seus próprios custos de erro.
+
+## 🔗 Conceitos
+- [Calibração](/pt-br/concepts/ai-ml/calibration.md)
+- [LLM como juiz](/pt-br/concepts/ai-ml/llm-as-a-judge.md)

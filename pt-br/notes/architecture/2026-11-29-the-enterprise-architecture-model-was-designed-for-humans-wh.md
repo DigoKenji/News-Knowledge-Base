@@ -29,6 +29,7 @@ concepts:
 - context-engineering
 - adr
 - architecture-diagrams
+- ontology
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -153,3 +154,4 @@ Esta é a sua interpretação, não a do autor. A distinção do artigo entre ar
 - [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
 - [Registro de decisão de arquitetura](/pt-br/concepts/architecture/adr.md)
 - [Diagramas de arquitetura e design orientado por diagramas](/pt-br/concepts/architecture/architecture-diagrams.md)
+- [Ontologia](/pt-br/concepts/data/ontology.md)

@@ -50,6 +50,8 @@ concepts:
 - reinforcement-learning
 - sandboxed-execution
 - open-weight-model
+- software-engineering
+- caching
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -77,7 +79,7 @@ The author argues that free models have stopped being a footnote. Vercel's AI ga
 
 ### AI gateway
 
-An AI gateway is a shared proxy that sits between applications and model providers, handling routing, authentication, cost tracking, rate limits, caching and logging for every model call. The article uses Vercel's gateway as a measurement point: its traffic mix shows how much real usage has moved from closed to open models. This is a useful signal because gateway data reflects what applications actually call, not what is announced. The author does not describe the gateway's internals, so the figures should be read as a usage trend rather than a precise market share.
+An AI gateway is a shared proxy that sits between applications and model providers, handling routing, authentication, cost tracking, rate limits, [caching](/concepts/backend-systems/caching.md) and logging for every model call. The article uses Vercel's gateway as a measurement point: its traffic mix shows how much real usage has moved from closed to open models. This is a useful signal because gateway data reflects what applications actually call, not what is announced. The author does not describe the gateway's internals, so the figures should be read as a usage trend rather than a precise market share.
 
 > 🔎 Added context: A gateway is also the usual place where an organisation enforces policies about which models its teams may call.
 
@@ -187,7 +189,7 @@ The result held up well. Training stayed stable on data up to 107 versions old, 
 
 ### 7. It taught itself skills nobody gave it
 
-One training phase focused on reasoning, software engineering and terminal work and included no browsing tasks. Beam got better at browsing the web anyway. Once it had internet access, it figured out by itself how to ask other AI models for help and how to use tools that pull text out of documents and images. No one showed it how.
+One training phase focused on reasoning, [software engineering](/concepts/software-engineering/software-engineering.md) and terminal work and included no browsing tasks. Beam got better at browsing the web anyway. Once it had internet access, it figured out by itself how to ask other AI models for help and how to use tools that pull text out of documents and images. No one showed it how.
 
 #### Tool-using agents
 
@@ -354,3 +356,5 @@ The next model is already in training, and Laskin says it is a big step up. Even
 - [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
 - [Sandboxed Execution](/concepts/security/sandboxed-execution.md)
 - [Open-weight model](/concepts/ai-ml/open-weight-model.md)
+- [Software engineering](/concepts/software-engineering/software-engineering.md)
+- [Caching](/concepts/backend-systems/caching.md)

@@ -23,6 +23,7 @@ domain: ai-ml
 subdomain: mlops
 concepts:
 - llm-as-a-judge
+- ai-agent
 selected_by: forwarded
 content: handoff
 notion_url: https://app.notion.com/p/41abaf74172d8100b77ec67af665737b
@@ -67,8 +68,11 @@ Questions are combined into custom metrics, and each question has its own weight
 
 ## Follow-up Reading
 
-- 🔗 Sarthak Rastogi, *AI Agent Engineering* newsletter — https://lnkd.in/ehxEYRJY → The author's tutorials on building and improving AI apps and agents, linked from the post.
+- 🔗 Sarthak Rastogi, *[AI Agent](/concepts/ai-ml/ai-agent.md) Engineering* newsletter — https://lnkd.in/ehxEYRJY → The author's tutorials on building and improving AI apps and agents, linked from the post.
 - 📚 Zheng et al., 2023, *Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena* (NeurIPS 2023) → The standard study of LLM judges and their biases, useful background for the reliability problem this post targets.
 
 ---
 *Summary generated: 2026-11-16*
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)

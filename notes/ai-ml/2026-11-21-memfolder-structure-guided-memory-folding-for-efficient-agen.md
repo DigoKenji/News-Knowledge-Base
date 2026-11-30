@@ -27,6 +27,7 @@ concepts:
 - rag
 - llm-as-a-judge
 - agent-memory
+- embedding
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -44,7 +45,7 @@ Records about the same entity or event should share one retrieval unit, and that
 
 ## ⚙️ How it works
 ### 1. RecordFolder: consolidate N records into K units
-RecordFolder takes the store's records with their embeddings and timestamps and maps them to K groups, where K = max{1, round(κN)} for a keep ratio κ. An LLM first extracts entities (people, works, activities, topics) and gives them short canonical labels, carrying a label registry across sessions and merging label variants with embedding similarity at least θ_ent = 0.85. Anchors are chosen one at a time: the first by density-peak clustering, later ones by novelty, so each new anchor is locally dense and far from the anchors already chosen. Records are then assigned to their nearest anchor, and Hungarian matching links records into non-branching temporal chains, keeping a link only when its gain over the record's anchor is positive. Each group is merged in one LLM call in time order, and singleton records are left as they are.
+RecordFolder takes the store's records with their embeddings and timestamps and maps them to K groups, where K = max{1, round(κN)} for a keep ratio κ. An LLM first extracts entities (people, works, activities, topics) and gives them short canonical labels, carrying a label registry across sessions and merging label variants with [embedding](/concepts/ai-ml/embedding.md) similarity at least θ_ent = 0.85. Anchors are chosen one at a time: the first by density-peak clustering, later ones by novelty, so each new anchor is locally dense and far from the anchors already chosen. Records are then assigned to their nearest anchor, and Hungarian matching links records into non-branching temporal chains, keeping a link only when its gain over the record's anchor is positive. Each group is merged in one LLM call in time order, and singleton records are left as they are.
 
 The affinity used for linking combines entity overlap with embedding similarity:
 
@@ -117,3 +118,4 @@ Interpretation, not the authors' claim: if you run a long-lived assistant on a M
 - [rag](/concepts/ai-ml/rag.md)
 - [llm-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
 - [agent-memory](/concepts/ai-ml/agent-memory.md)
+- [Embedding](/concepts/ai-ml/embedding.md)

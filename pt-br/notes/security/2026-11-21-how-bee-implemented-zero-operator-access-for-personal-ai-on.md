@@ -23,6 +23,8 @@ domain: security
 concepts:
 - zero-trust-architecture
 - remote-attestation
+- encryption
+- shared-responsibility-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -170,3 +172,5 @@ O texto extraído do artigo inclui apenas o texto dos links, não as URLs, entã
 ## Conceitos
 - [zero-trust-architecture](/pt-br/concepts/security/zero-trust-architecture.md)
 - [remote-attestation](/pt-br/concepts/security/remote-attestation.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Modelo de responsabilidade compartilhada](/pt-br/concepts/security/shared-responsibility-model.md)
