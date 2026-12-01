@@ -1,5 +1,6 @@
 # Resumos diários
 
+- [2026-12-01](/pt-br/digests/daily/2026-12-01.md) — Dia temático de IA/ML: por que pilotos de IA bem-sucedidos não escalam, o DoorDash desacoplando a recuperação de busca do raciocínio e o EnvOpt com ambientes em ciclo fechado para o pós-treinamento de agentes. 3 notas, 1 conceito em rascunho
 - [2026-11-29](/pt-br/digests/daily/2026-11-29.md) — Dia temático de engenharia de software: modelos de arquitetura empresarial para agentes de IA, três pontos de inflexão de LLMs, Quasar da Netflix e raio de impacto de APIs, Beam da Reflection AI e infraestrutura open source para agentes em produção. 5 notas, 3 conceitos em rascunho
 - [2026-11-28](/pt-br/digests/daily/2026-11-28.md) — Dia temático de segurança: OpenAI e o Shirudo da Cisco, testes de reidentificação validados sob as diretrizes do EDPB, organizações de alta confiabilidade, ontologias e camadas semânticas, e OKF + RAG. 5 notas, 5 conceitos em rascunho
 - [2026-11-27](/pt-br/digests/daily/2026-11-27.md) — Dia temático de cloud: Docker vs Kubernetes, o timeout de 30 minutos do Lambda, investimento em IA sob incerteza de plataforma, desenvolvimento orientado por especificação e projetos de IA para acompanhar em 2027. 5 notas, 4 conceitos em rascunho

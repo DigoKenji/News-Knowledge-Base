@@ -87,3 +87,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - architecture repository — first seen in [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md)
 - architecture decision — first seen in [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md)
 - enterprise context — first seen in [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md)
+- data governance — first seen in [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md)
+- decision rationale — first seen in [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md)
+- shared business semantics — first seen in [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md)

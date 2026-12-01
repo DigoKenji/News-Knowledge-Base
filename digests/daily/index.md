@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-01](/digests/daily/2026-12-01.md) — AI/ML theme day: why successful AI pilots fail to scale, DoorDash decoupling search retrieval from reasoning, EnvOpt closed-loop environments for agent post-training. 3 notes, 1 draft concept
 - [2026-11-29](/digests/daily/2026-11-29.md) — Software engineering theme day: enterprise architecture models for AI agents, three LLM inflection points, Netflix Quasar and API blast radius, Reflection AI's Beam and open-source infrastructure for production agents. 5 notes, 3 draft concepts
 - [2026-11-28](/digests/daily/2026-11-28.md) — Security theme day: OpenAI and Cisco's Shirudo, validating re-identification tests under the EDPB guidelines, high-reliability organizations, ontologies and semantic layers, and OKF + RAG. 5 notes, 5 draft concepts
 - [2026-11-27](/digests/daily/2026-11-27.md) — Cloud theme day: Docker vs Kubernetes, the 30-minute Lambda timeout, AI investment under platform uncertainty, spec-driven development and AI projects to watch in 2027. 5 notes, 4 draft concepts

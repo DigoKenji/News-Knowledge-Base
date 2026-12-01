@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-01
+- **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick from Architecture & Governance Magazine on why successful AI pilots fail to scale, 2 ai-ml theme picks: InfoQ on DoorDash decoupling search retrieval from reasoning and arXiv 2611.41901 EnvOpt on closed-loop environment optimization for agent post-training), 1 draft concept (verifier), 3 foundation candidates, digest /digests/daily/2026-12-01.md. Inbox empty; no Fetched Medium rows (PC run tonight); PC queue at 8, no refill.
+
 ## 2026-11-30
 - **Review:** First Monday review (ADR-0012), digest /digests/review/2026-11-30.md: 35 notes last week (architecture lane 8/6, no empty theme slots, 10 Medium deep dives), recall questions on 2 notes from 17 and 21 Nov. No new articles.
 - **Review:** Certification checklist /reviews/2026-11-30-certification.md with 38 draft concepts (17 from the daily runs, 21 from core vocabulary batch 2), waiting for Kenji.

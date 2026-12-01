@@ -1,5 +1,7 @@
 # Notes — AI/ML Engineering
 
+- [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](/notes/ai-ml/2026-12-01-envopt-closed-loop-environment-optimization-for-agent-post-t.md) — EnvOpt's closed loop of traceable analysis, reviewed environment construction and target-linked feedback beats static and vanilla agent-generated training environments.
+- [DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning](/notes/ai-ml/2026-12-01-doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval.md) — Decoupling search retrieval from model reasoning lets teams swap providers and cut search costs over 98% with comparable accuracy.
 - [The American DeepSeek Is Here, and It Just Beat Opus 5 on a Viral Test](/notes/ai-ml/2026-11-29-the-american-deepseek-is-here-and-it-just-beat-opus-5-on-a-v.md) — Reflection AI's open Beam roughly matches China's last-generation open models, and its real case is efficiency rather than leadership.
 - [20 Open-Source Projects for AI Agents In Production](/notes/ai-ml/2026-11-29-20-open-source-projects-for-ai-agents-in-production.md) — Production agents need explicit boundaries for permissions, state, isolation, evaluation and spending, not just a better model.
 - [OKF + RAG: The Ultimate AI Agent Architecture](/notes/ai-ml/2026-11-28-okf-rag-the-ultimate-ai-agent-architecture.md) — Curated Markdown knowledge plus RAG search gives agents deterministic facts and broad reach, avoiding hallucinated answers on critical data.

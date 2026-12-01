@@ -86,6 +86,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Calibração](/pt-br/concepts/ai-ml/calibration.md)
 - [LLM como juiz](/pt-br/concepts/ai-ml/llm-as-a-judge.md)
 - [Viés de posição](/pt-br/concepts/ai-ml/position-bias.md)
+- [Verificador](/pt-br/concepts/ai-ml/verifier.md)
 
 ## MLOps
 

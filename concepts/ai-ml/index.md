@@ -86,6 +86,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Calibration](/concepts/ai-ml/calibration.md)
 - [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
 - [Position bias](/concepts/ai-ml/position-bias.md)
+- [Verifier](/concepts/ai-ml/verifier.md)
 
 ## MLOps
 
