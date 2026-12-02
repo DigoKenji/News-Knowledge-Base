@@ -1,5 +1,7 @@
 # Notes — Backend & Systems Engineering
 
+- [The Spaces Public Beta is Now Live](/notes/backend-systems/2026-12-02-the-spaces-public-beta-is-now-live.md) — AT Protocol spaces let apps share data with any chosen group instead of the whole public internet, and the public beta is live.
+- [How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training](/notes/backend-systems/2026-12-02-how-pinterest-built-llm-powered-search-in-20-languages-with.md) — Pinterest distilled an LLM relevance judge into a fast student model, and online testing improved live search ranking quality.
 - [How OpenAI’s Performance Factory keeps ChatGPT fast](/notes/backend-systems/2026-11-25-how-openais-performance-factory-keeps-chatgpt-fast.md) — OpenAI's Performance Factory uses Codex agents in task workflows to investigate, fix and verify performance regressions, with adversarial review and human sign-off.
 - [DoorDash Dispatch: Building a Lightning-Fast Delivery System](/notes/backend-systems/2026-11-25-doordash-dispatch-building-a-lightning-fast-delivery-system.md) — DoorDash rebuilt dispatch by splitting coordination from heavy computation and decomposing optimization, then rolled out safely via shadow testing and switchbacks.
 - [Muru](/notes/backend-systems/2026-11-22-muru.md) — Muru is an AI-assisted Rust server for Python web apps, and its author's judgment, not the AI, sets the quality bar.

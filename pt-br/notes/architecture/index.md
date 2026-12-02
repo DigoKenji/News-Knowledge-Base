@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [IA no setor financeiro](/pt-br/notes/architecture/2026-12-02-ia-no-setor-financeiro.md) — A IA no setor financeiro só escala quando custo, retorno, dados, segurança e infraestrutura são acompanhados juntos, e não depois.
 - [Why Successful AI Pilots Can Fail to Scale](/pt-br/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md) — Pilotos fracassam ao escalar quando as empresas carecem de significado compartilhado, responsabilidade definida e raciocínio capturado; a maturidade em IA está em saber se cada iniciativa fortalece a próxima.
 - [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/pt-br/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md) — A arquitetura empresarial deve migrar da modelagem abrangente para um contexto conectado, provisionado por tarefa, tanto para pessoas quanto para agentes de IA.
 - [Ontologies, Knowledge Graphs, and a Semantic Layer: The Architecture That Makes AI Stop Guessing](/pt-br/notes/architecture/2026-11-28-ontologies-knowledge-graphs-and-a-semantic-layer-the-archite.md) — Respostas corretas de IA em domínios estruturados exigem uma ontologia para o significado, um grafo de conhecimento para os fatos e uma camada de orquestração que valide ambos antes da geração.

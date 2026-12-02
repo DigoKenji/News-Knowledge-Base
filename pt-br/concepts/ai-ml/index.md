@@ -31,6 +31,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Atenção latente multi-cabeça](/pt-br/concepts/ai-ml/multi-head-latent-attention.md)
 - [Embedding posicional rotacional (RoPE)](/pt-br/concepts/ai-ml/rope.md)
 - [Modelos de mundo](/pt-br/concepts/ai-ml/world-models.md) — **draft**
+- [Atenção linear](/pt-br/concepts/ai-ml/linear-attention.md) — **rascunho**
 
 ## PLN
 
@@ -55,6 +56,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Modelo de decisão estruturado](/pt-br/concepts/ai-ml/structured-decision-model.md)
 - [Alucinação](/pt-br/concepts/ai-ml/hallucination.md) — **rascunho**
 - [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md) — **rascunho**
+- [Inferência local](/pt-br/concepts/ai-ml/local-inference.md) — **rascunho**
 
 ## Recuperação e RAG
 
@@ -65,6 +67,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [RAG sem vetores](/pt-br/concepts/ai-ml/vectorless-rag.md)
 - ↗ [Grafo de conhecimento](/pt-br/concepts/data/knowledge-graph.md) — origem: Dados e Ciência de Dados
 - ↗ [Ontologia](/pt-br/concepts/data/ontology.md) — origem: Dados e Ciência de Dados
+- [Cross-encoder](/pt-br/concepts/ai-ml/cross-encoder.md) — **rascunho**
 
 ## Agentes de IA
 
@@ -79,6 +82,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Envenenamento de memória](/pt-br/concepts/security/memory-poisoning.md) — origem: Cibersegurança
 - ↗ [Execução em Sandbox](/pt-br/concepts/security/sandboxed-execution.md) — origem: Cibersegurança
 - [Detecção de turno](/pt-br/concepts/ai-ml/turn-detection.md) — **rascunho**
+- [Wiki de LLM](/pt-br/concepts/ai-ml/llm-wiki.md) — **rascunho**
 
 ## Avaliação
 

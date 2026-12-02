@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-02
+- **Creation:** Daily run (theme day: backend-systems): 5 notes (1 architecture-lane pick from the PC run, MIT SMR Brasil on AI in the financial sector and FinOps; 2 backend-systems theme picks: AT Protocol Spaces public beta and ByteByteGo on Pinterest's distilled LLM search relevance; 2 Medium deep dives from the PC run: a local Qwen3.8-27B agent and a Claude-maintained second brain), 4 draft concepts (cross-encoder, local-inference, linear-attention, llm-wiki), 3 foundation candidates, digest /digests/daily/2026-12-02.md. Inbox empty; 3 Fetched Medium rows wait; PC queue refilled to 5 (backlog cursor 0 → 17). arXiv API returned 403.
+
 ## 2026-12-01
 - **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick from Architecture & Governance Magazine on why successful AI pilots fail to scale, 2 ai-ml theme picks: InfoQ on DoorDash decoupling search retrieval from reasoning and arXiv 2611.41901 EnvOpt on closed-loop environment optimization for agent post-training), 1 draft concept (verifier), 3 foundation candidates, digest /digests/daily/2026-12-01.md. Inbox empty; no Fetched Medium rows (PC run tonight); PC queue at 8, no refill.
 

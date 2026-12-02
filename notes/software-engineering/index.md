@@ -1,5 +1,6 @@
 # Notes — Software Engineering Practice
 
+- [I Stopped Taking Notes. Claude Code Now Maintains My Second Brain.](/notes/software-engineering/2026-12-02-i-stopped-taking-notes-claude-code-now-maintains-my-second-b.md) — The schema, not the notes, is what makes a Claude-maintained second brain trustworthy.
 - [Three LLM inflection points in twelve months](/notes/software-engineering/2026-11-29-three-llm-inflection-points-in-twelve-months.md) — Coding agents passed three inflection points in a year, and Fable-class frontier models now set the baseline for what to expect.
 - [Netflix Builds Quasar to Measure the Blast Radius of Library API Changes](/notes/software-engineering/2026-11-29-netflix-builds-quasar-to-measure-the-blast-radius-of-library.md) — Netflix's Quasar maps library API changes to actual consumer repositories, but missing references never prove an API is unused.
 - [The Best Developer Is No Longer the One Who Writes the Best Code](/notes/software-engineering/2026-11-27-the-best-developer-is-no-longer-the-one-who-writes-the-best.md) — Spec-driven development shifts developer value from coding speed to precise intent and rigorous verification, raising the bar.

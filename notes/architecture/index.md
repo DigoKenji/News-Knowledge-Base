@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md) — AI in finance scales only when cost, return and data, security and infrastructure are tracked together, not after the fact.
 - [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md) — Pilots fail to scale when enterprises lack shared meaning, ownership and captured reasoning; AI maturity is whether each initiative strengthens the next.
 - [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md) — Enterprise architecture should move from comprehensive modelling toward connected context, provisioned by task for both people and AI agents.
 - [Ontologies, Knowledge Graphs, and a Semantic Layer: The Architecture That Makes AI Stop Guessing](/notes/architecture/2026-11-28-ontologies-knowledge-graphs-and-a-semantic-layer-the-archite.md) — Correct AI answers in structured domains need an ontology for meaning, a knowledge graph for facts and an orchestration layer to validate both before generation.

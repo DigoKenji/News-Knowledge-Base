@@ -31,6 +31,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Multi-head latent attention](/concepts/ai-ml/multi-head-latent-attention.md)
 - [Rotary position embedding (RoPE)](/concepts/ai-ml/rope.md)
 - [World models](/concepts/ai-ml/world-models.md) — **draft**
+- [Linear attention](/concepts/ai-ml/linear-attention.md) — **draft**
 
 ## NLP
 
@@ -55,6 +56,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Structured decision model](/concepts/ai-ml/structured-decision-model.md)
 - [Hallucination](/concepts/ai-ml/hallucination.md) — **draft**
 - [Open-weight model](/concepts/ai-ml/open-weight-model.md) — **draft**
+- [Local inference](/concepts/ai-ml/local-inference.md) — **draft**
 
 ## Retrieval and RAG
 
@@ -65,6 +67,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Vectorless RAG](/concepts/ai-ml/vectorless-rag.md)
 - ↗ [Knowledge graph](/concepts/data/knowledge-graph.md) — home: Data & Data Science
 - ↗ [Ontology](/concepts/data/ontology.md) — home: Data & Data Science
+- [Cross-encoder](/concepts/ai-ml/cross-encoder.md) — **draft**
 
 ## AI agents
 
@@ -79,6 +82,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - ↗ [Memory poisoning](/concepts/security/memory-poisoning.md) — home: Cybersecurity
 - ↗ [Sandboxed Execution](/concepts/security/sandboxed-execution.md) — home: Cybersecurity
 - [Turn detection](/concepts/ai-ml/turn-detection.md) — **draft**
+- [LLM wiki](/concepts/ai-ml/llm-wiki.md) — **draft**
 
 ## Evaluation
 

@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-02](/digests/daily/2026-12-02.md) — Backend & systems theme day: FinOps as the base for scaling AI in finance (MIT SMR Brasil), AT Protocol Spaces public beta, Pinterest's distilled LLM search ranking, plus Medium deep dives on a local Qwen agent and a Claude-maintained second brain. 5 notes, 4 draft concepts
 - [2026-12-01](/digests/daily/2026-12-01.md) — AI/ML theme day: why successful AI pilots fail to scale, DoorDash decoupling search retrieval from reasoning, EnvOpt closed-loop environments for agent post-training. 3 notes, 1 draft concept
 - [2026-11-29](/digests/daily/2026-11-29.md) — Software engineering theme day: enterprise architecture models for AI agents, three LLM inflection points, Netflix Quasar and API blast radius, Reflection AI's Beam and open-source infrastructure for production agents. 5 notes, 3 draft concepts
 - [2026-11-28](/digests/daily/2026-11-28.md) — Security theme day: OpenAI and Cisco's Shirudo, validating re-identification tests under the EDPB guidelines, high-reliability organizations, ontologies and semantic layers, and OKF + RAG. 5 notes, 5 draft concepts

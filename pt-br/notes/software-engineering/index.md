@@ -1,5 +1,6 @@
 # Notas — Prática de Engenharia de Software
 
+- [Parei de fazer anotações. O Claude Code agora mantém meu segundo cérebro.](/pt-br/notes/software-engineering/2026-12-02-i-stopped-taking-notes-claude-code-now-maintains-my-second-b.md) — O esquema, e não as anotações, é o que torna um segundo cérebro mantido pelo Claude confiável.
 - [Três pontos de inflexão dos LLMs em doze meses](/pt-br/notes/software-engineering/2026-11-29-three-llm-inflection-points-in-twelve-months.md) — Agentes de programação ultrapassaram três pontos de inflexão em um ano, e modelos de fronteira da classe Fable agora definem a referência do que esperar.
 - [Netflix Builds Quasar to Measure the Blast Radius of Library API Changes](/pt-br/notes/software-engineering/2026-11-29-netflix-builds-quasar-to-measure-the-blast-radius-of-library.md) — O Quasar da Netflix mapeia mudanças de API de bibliotecas para os repositórios consumidores reais, mas referências ausentes nunca provam que uma API não é usada.
 - [O melhor desenvolvedor já não é quem escreve o melhor código](/pt-br/notes/software-engineering/2026-11-27-the-best-developer-is-no-longer-the-one-who-writes-the-best.md) — O desenvolvimento orientado a especificações desloca o valor do desenvolvedor da velocidade de programação para a intenção precisa e a verificação rigorosa, elevando a barra.

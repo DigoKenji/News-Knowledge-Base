@@ -90,3 +90,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - data governance — first seen in [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md)
 - decision rationale — first seen in [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md)
 - shared business semantics — first seen in [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md)
+- return on investment — first seen in [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md)
+- cost allocation — first seen in [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md)
+- guardrail — first seen in [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md)
