@@ -93,3 +93,8 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - return on investment — first seen in [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md)
 - cost allocation — first seen in [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md)
 - guardrail — first seen in [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md)
+- failure isolation — first seen in [Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets](/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md)
+- fleet isolation — first seen in [Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets](/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md)
+- open exchange — first seen in [Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets](/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md)
+- semantic layer — first seen in [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md)
+- context layer — first seen in [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md)

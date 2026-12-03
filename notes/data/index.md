@@ -1,5 +1,7 @@
 # Notes — Data & Data Science
 
+- [Large CSV imports in Datasette (Datasette Advent Day 1)](/notes/data/2026-12-03-large-csv-imports-in-datasette-datasette-advent-day-1.md) — Datasette 1.0a46 lets users import CSV or TSV files of any size in the browser, streamed and sent in batches.
+- [Incremental rewind with Spark Declarative Pipelines](/notes/data/2026-12-03-incremental-rewind-with-spark-declarative-pipelines.md) — Databricks argues that rewinding an entire declarative pipeline, tables and streaming state together, beats restoring tables and running ad hoc backfills.
 - [QCon San Francisco 2026: Automating Spark Upgrades with Codex Agents at OpenAI](/notes/data/2026-11-26-qcon-san-francisco-2026-automating-spark-upgrades-with-codex.md) — Agents create the most value in open-ended platform operations when deterministic systems provide the guarantees and guardrails.
 - [sqlite3_rsync: Database Remote-Copy Tool For SQLite](/notes/data/2026-11-26-sqlite3-rsync-database-remote-copy-tool-for-sqlite.md) — sqlite3_rsync copies or syncs SQLite databases over SSH, sending only differing pages and avoiding full local duplicates.
 - [What is a semantic knowledge graph, and does your AI need one?](/notes/data/2026-11-22-what-is-a-semantic-knowledge-graph-and-does-your-ai-need-one.md) — Agentic AI needs a semantic layer and knowledge graphs that encode business context, not just data, to act reliably.

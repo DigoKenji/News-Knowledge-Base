@@ -1,5 +1,7 @@
 # Notes — Architecture
 
+- [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md) — Semantic layers fix metric definitions, ontologies supply business meaning and reasoning, and production AI agents need both built in order.
+- [Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets](/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md) — Uber split its ads marketplace into supply, orchestration and demand layers, isolating provider failures and running separate production fleets on one codebase.
 - [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md) — AI in finance scales only when cost, return and data, security and infrastructure are tracked together, not after the fact.
 - [Why Successful AI Pilots Can Fail to Scale](/notes/architecture/2026-12-01-why-successful-ai-pilots-can-fail-to-scale.md) — Pilots fail to scale when enterprises lack shared meaning, ownership and captured reasoning; AI maturity is whether each initiative strengthens the next.
 - [The Enterprise Architecture Model Was Designed for Humans. What Happens When Its Primary Consumers Are Agents?](/notes/architecture/2026-11-29-the-enterprise-architecture-model-was-designed-for-humans-wh.md) — Enterprise architecture should move from comprehensive modelling toward connected context, provisioned by task for both people and AI agents.

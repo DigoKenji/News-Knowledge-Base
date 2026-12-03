@@ -18,10 +18,12 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Captura de alterações de dados (CDC)](/pt-br/concepts/data/change-data-capture.md)
 - [Sincronização Delta](/pt-br/concepts/data/delta-sync.md)
 - [Evolução de schema e compatibilidade de dados](/pt-br/concepts/data/schema-evolution.md) — **rascunho**
+- [Viagem no tempo](/pt-br/concepts/data/time-travel.md) — **rascunho**
 
 ## Analytics e data warehousing
 
 - [Data warehouse, data lake e lakehouse](/pt-br/concepts/data/data-warehouse-lake-lakehouse.md) — core · **rascunho**
+- [Camada semântica](/pt-br/concepts/data/semantic-layer.md) — **rascunho**
 
 ## Governança de dados
 

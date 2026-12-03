@@ -18,10 +18,12 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Change data capture](/concepts/data/change-data-capture.md)
 - [Delta Sync](/concepts/data/delta-sync.md)
 - [Schema evolution and data compatibility](/concepts/data/schema-evolution.md) — **draft**
+- [Time travel](/concepts/data/time-travel.md) — **draft**
 
 ## Analytics and warehousing
 
 - [Data warehouse, data lake and lakehouse](/concepts/data/data-warehouse-lake-lakehouse.md) — core · **draft**
+- [Semantic layer](/concepts/data/semantic-layer.md) — **draft**
 
 ## Data governance
 

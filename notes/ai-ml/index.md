@@ -1,5 +1,6 @@
 # Notes — AI/ML Engineering
 
+- [Forget Harness Agent. Recursive Agent Harness² 10x Better](/notes/ai-ml/2026-12-03-forget-harness-agent-recursive-agent-harness-10x-better.md) — Harness² improves an agent's execution environment by testing edits against execution traces and learning which fixes transfer across tasks.
 - [I Run Qwen3.8–27B as My Local Personal Agent — And It Feels Amazing](/notes/ai-ml/2026-12-02-i-run-qwen3-8-27b-as-my-local-personal-agent-and-it-feels-am.md) — A local 27B model under a memory-keeping agent harness can handle most daily work privately and at near-zero marginal cost.
 - [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](/notes/ai-ml/2026-12-01-envopt-closed-loop-environment-optimization-for-agent-post-t.md) — EnvOpt's closed loop of traceable analysis, reviewed environment construction and target-linked feedback beats static and vanilla agent-generated training environments.
 - [DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning](/notes/ai-ml/2026-12-01-doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval.md) — Decoupling search retrieval from model reasoning lets teams swap providers and cut search costs over 98% with comparable accuracy.

@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-03](/digests/daily/2026-12-03.md) — Data theme day: Uber's modular ads marketplace with isolated fleets, Databricks incremental pipeline rewind, large CSV imports in Datasette, plus Medium deep dives on ontology vs semantic layer and recursive agent harnesses. 5 notes, 2 draft concepts
 - [2026-12-02](/digests/daily/2026-12-02.md) — Backend & systems theme day: FinOps as the base for scaling AI in finance (MIT SMR Brasil), AT Protocol Spaces public beta, Pinterest's distilled LLM search ranking, plus Medium deep dives on a local Qwen agent and a Claude-maintained second brain. 5 notes, 4 draft concepts
 - [2026-12-01](/digests/daily/2026-12-01.md) — AI/ML theme day: why successful AI pilots fail to scale, DoorDash decoupling search retrieval from reasoning, EnvOpt closed-loop environments for agent post-training. 3 notes, 1 draft concept
 - [2026-11-29](/digests/daily/2026-11-29.md) — Software engineering theme day: enterprise architecture models for AI agents, three LLM inflection points, Netflix Quasar and API blast radius, Reflection AI's Beam and open-source infrastructure for production agents. 5 notes, 3 draft concepts
