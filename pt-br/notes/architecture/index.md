@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [Quando agentes de IA começam a delegar, quem realmente está no controle?](/pt-br/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md) — A delegação entre múltiplos agentes precisa de uma fronteira determinística e fora de banda que imponha autoridade, proveniência e revogação, e não prosa de política semântica.
 - [Ontologia vs. Camada Semântica: Por que seu agente de IA precisa dos dois](/pt-br/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md) — Camadas semânticas corrigem definições de métricas, ontologias fornecem significado de negócio e raciocínio, e agentes de IA em produção precisam de ambas, construídas em sequência.
 - [Uber reformula o marketplace de anúncios com arquitetura modular e frotas isoladas](/pt-br/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md) — A Uber dividiu seu marketplace de anúncios em camadas de oferta, orquestração e demanda, isolando falhas dos provedores e executando frotas de produção separadas sobre uma mesma base de código.
 - [IA no setor financeiro](/pt-br/notes/architecture/2026-12-02-ia-no-setor-financeiro.md) — A IA no setor financeiro só escala quando custo, retorno, dados, segurança e infraestrutura são acompanhados juntos, e não depois.

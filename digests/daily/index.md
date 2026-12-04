@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-04](/digests/daily/2026-12-04.md) — Cloud theme day: control when AI agents delegate, Vercel CDN cache bypass rules for frameworks, USC AIHub shared GenAI infrastructure on four H100s. 3 notes, 2 draft concepts
 - [2026-12-03](/digests/daily/2026-12-03.md) — Data theme day: Uber's modular ads marketplace with isolated fleets, Databricks incremental pipeline rewind, large CSV imports in Datasette, plus Medium deep dives on ontology vs semantic layer and recursive agent harnesses. 5 notes, 2 draft concepts
 - [2026-12-02](/digests/daily/2026-12-02.md) — Backend & systems theme day: FinOps as the base for scaling AI in finance (MIT SMR Brasil), AT Protocol Spaces public beta, Pinterest's distilled LLM search ranking, plus Medium deep dives on a local Qwen agent and a Claude-maintained second brain. 5 notes, 4 draft concepts
 - [2026-12-01](/digests/daily/2026-12-01.md) — AI/ML theme day: why successful AI pilots fail to scale, DoorDash decoupling search retrieval from reasoning, EnvOpt closed-loop environments for agent post-training. 3 notes, 1 draft concept

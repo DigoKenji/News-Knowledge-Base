@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md) — Multi-agent delegation needs a deterministic, out-of-band boundary that enforces authority, provenance and revocation, not semantic policy prose.
 - [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md) — Semantic layers fix metric definitions, ontologies supply business meaning and reasoning, and production AI agents need both built in order.
 - [Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets](/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md) — Uber split its ads marketplace into supply, orchestration and demand layers, isolating provider failures and running separate production fleets on one codebase.
 - [IA no setor financeiro](/notes/architecture/2026-12-02-ia-no-setor-financeiro.md) — AI in finance scales only when cost, return and data, security and infrastructure are tracked together, not after the fact.

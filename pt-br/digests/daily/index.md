@@ -1,5 +1,6 @@
 # Resumos diários
 
+- [2026-12-04](/pt-br/digests/daily/2026-12-04.md) — Dia temático de cloud: controle quando agentes de IA delegam, regras de bypass de cache da CDN da Vercel para frameworks, infraestrutura de GenAI compartilhada da USC AIHub com quatro H100. 3 notas, 2 conceitos em rascunho
 - [2026-12-03](/pt-br/digests/daily/2026-12-03.md) — Dia temático de dados: o marketplace modular de anúncios da Uber com frotas isoladas, o rewind incremental de pipelines no Databricks, grandes importações de CSV no Datasette, além de deep dives do Medium sobre ontologia vs. camada semântica e harnesses recursivos de agentes. 5 notas, 2 conceitos em rascunho
 - [2026-12-02](/pt-br/digests/daily/2026-12-02.md) — Dia temático de backend e sistemas: FinOps como base para escalar IA no setor financeiro (MIT SMR Brasil), beta público dos Spaces do AT Protocol, ranking de busca com LLM destilado da Pinterest, além de deep dives do Medium sobre um agente Qwen local e um segundo cérebro mantido pelo Claude. 5 notas, 4 conceitos em draft
 - [2026-12-01](/pt-br/digests/daily/2026-12-01.md) — Dia temático de IA/ML: por que pilotos de IA bem-sucedidos não escalam, o DoorDash desacoplando a recuperação de busca do raciocínio e o EnvOpt com ambientes em ciclo fechado para o pós-treinamento de agentes. 3 notas, 1 conceito em rascunho

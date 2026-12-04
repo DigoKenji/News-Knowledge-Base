@@ -91,6 +91,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
 - [Position bias](/concepts/ai-ml/position-bias.md)
 - [Verifier](/concepts/ai-ml/verifier.md)
+- [Answer coverage](/concepts/ai-ml/answer-coverage.md) — **draft**
+- [Abstention](/concepts/ai-ml/abstention.md) — **draft**
 
 ## MLOps
 

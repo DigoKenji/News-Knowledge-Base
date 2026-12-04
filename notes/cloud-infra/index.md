@@ -1,5 +1,7 @@
 # Notes — Cloud & Infrastructure
 
+- [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](/notes/cloud-infra/2026-12-04-usc-aihub-design-and-empirical-characterization-of-shared-ge.md) — Four H100s can serve a university's shared AI for chat, APIs and RAG, but agents cost far more time and first-token latency rises with concurrency.
+- [Vercel CDN adds cache bypass rules for frameworks](/notes/cloud-infra/2026-12-04-vercel-cdn-adds-cache-bypass-rules-for-frameworks.md) — Vercel lets frameworks emit declarative cache-bypass rules, and Next.js uses them to bypass only when bot-facing metadata is missing.
 - [AWS Lambda Doubles Its Timeout to 30 Minutes after Eight Years at 15](/notes/cloud-infra/2026-11-27-aws-lambda-doubles-its-timeout-to-30-minutes-after-eight-yea.md) — AWS doubled Lambda's timeout to 30 minutes, but queues, streams and concurrency limits must be checked before the new value is safe.
 - [EP234: Docker vs Kubernetes](/notes/cloud-infra/2026-11-27-ep234-docker-vs-kubernetes.md) — Docker packages applications and Kubernetes orchestrates them across machines; the article also explains Redis internals, model tradeoffs, watermarking and nine distributed patterns.
 - [Probing DNS at Cloudflare](/notes/cloud-infra/2026-11-24-probing-dns-at-cloudflare.md) — Cloudflare extended its Flamingo testing framework to probe DNS propagation continuously, and uses those SLO measurements to gate releases.

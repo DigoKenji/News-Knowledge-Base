@@ -98,3 +98,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - open exchange — first seen in [Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets](/notes/architecture/2026-12-03-uber-redesigns-ads-marketplace-with-modular-architecture-and.md)
 - semantic layer — first seen in [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md)
 - context layer — first seen in [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md)
+- provenance — first seen in [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md)
+- trust boundary — first seen in [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md)
+- authority delegation — first seen in [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md)
