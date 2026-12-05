@@ -10,6 +10,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Least privilege and defense in depth](/concepts/security/least-privilege.md) — core
 - [Threat, vulnerability and risk](/concepts/security/threat-vulnerability-risk.md) — core
 - [Differential privacy](/concepts/security/differential-privacy.md) — **draft**
+- [Distinguisher](/concepts/security/distinguisher.md) — **draft**
 
 ## Identity and access
 
@@ -37,6 +38,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Sandboxed Execution](/concepts/security/sandboxed-execution.md)
 - [Text watermarking](/concepts/security/text-watermarking.md) — **draft**
 - [Membership inference](/concepts/security/membership-inference.md) — **draft**
+- ↗ [Automated reasoning](/concepts/software-engineering/automated-reasoning.md) — home: Software Engineering Practice
 
 ## Cloud security
 

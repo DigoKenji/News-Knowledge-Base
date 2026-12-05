@@ -23,6 +23,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Teste de software](/pt-br/concepts/software-engineering/software-testing.md) — core · **rascunho**
 - [Regressão de desempenho](/pt-br/concepts/software-engineering/performance-regression.md) — **rascunho**
 - [Teste sombra](/pt-br/concepts/software-engineering/shadow-testing.md) — **rascunho**
+- [Raciocínio automatizado](/pt-br/concepts/software-engineering/automated-reasoning.md) — **rascunho**
 - ↗ [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md) — origem: Engenharia de Backend e Sistemas
 - ↗ [Teste de simulação determinística](/pt-br/concepts/backend-systems/deterministic-simulation-testing.md) — origem: Engenharia de Backend e Sistemas
 

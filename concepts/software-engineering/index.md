@@ -23,6 +23,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Software testing](/concepts/software-engineering/software-testing.md) — core · **draft**
 - [Performance regression](/concepts/software-engineering/performance-regression.md) — **draft**
 - [Shadow testing](/concepts/software-engineering/shadow-testing.md) — **draft**
+- [Automated reasoning](/concepts/software-engineering/automated-reasoning.md) — **draft**
 - ↗ [Chaos engineering](/concepts/backend-systems/chaos-engineering.md) — home: Backend & Systems Engineering
 - ↗ [Deterministic simulation testing](/concepts/backend-systems/deterministic-simulation-testing.md) — home: Backend & Systems Engineering
 

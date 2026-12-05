@@ -101,3 +101,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - provenance — first seen in [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md)
 - trust boundary — first seen in [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md)
 - authority delegation — first seen in [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md)
+- enterprise resource planning (ERP) — first seen in [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md)
+- legacy system — first seen in [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md)
+- forward-deployed engineer — first seen in [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md)

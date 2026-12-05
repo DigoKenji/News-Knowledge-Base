@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-05
+- **Creation:** Daily run (theme day: security): 3 notes (1 architecture-lane pick: CIO.com on whether to wait for agentic AI before replacing an ERP; 2 security theme picks: InfoQ on AWS Greenlight drafting and formally verifying agent policies, and Meta Engineering on AI-assisted cryptanalysis of AEGIS-128L), 2 draft concepts (automated-reasoning, distinguisher), 3 foundation candidates, digest /digests/daily/2026-12-05.md. Inbox empty; 1 Fetched Medium row waits (the course listicle, scored 1, skipped again); PC queue at 6, no refill. Dropped two CIO.com sponsored posts (Tata Communications ThreadSpan, Bain data platform).
+
 ## 2026-12-04
 - **Creation:** Daily run (theme day: cloud-infra): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine on keeping control when AI agents delegate to each other; 2 cloud-infra theme picks: arXiv 2612.06141 USC AIHub, a shared four-H100 GenAI service for a university, and Vercel CDN cache bypass rules for frameworks), 2 draft concepts (answer-coverage, abstention), 3 foundation candidates, digest /digests/daily/2026-12-04.md. Inbox empty; 1 Fetched Medium row waits (the course listicle, scored 1, skipped again); PC queue at 6, no refill. Dropped two CIO.com sponsored posts (AWS European Sovereign Cloud, Bain data platform).
 
