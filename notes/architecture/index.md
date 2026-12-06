@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Sovereign AI: Strategic control across your stack](/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md) — Sovereign AI is not owning the whole stack but deciding, layer by layer, where control must stay in your hands.
 - [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md) — Waiting for AI maturity before an ERP replacement is a costly choice; fund data, process and people foundations now, then modernize in phases.
 - [When AI Agents Start Delegating, Who Is Really in Control?](/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md) — Multi-agent delegation needs a deterministic, out-of-band boundary that enforces authority, provenance and revocation, not semantic policy prose.
 - [Ontology vs. Semantic Layer: Why Your AI Agent Needs Both](/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md) — Semantic layers fix metric definitions, ontologies supply business meaning and reasoning, and production AI agents need both built in order.

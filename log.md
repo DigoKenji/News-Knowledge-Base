@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-06
+- **Creation:** Daily run (theme day: software-engineering): 3 notes (1 architecture-lane pick: CIO.com on deciding AI sovereignty layer by layer across platform, data and model; 2 software-engineering theme picks: InfoQ on scoring AI test automation on reliability, perception and intent beyond pass rate, and Pragmatic Engineer on how Ramp builds with AI), 0 draft concepts (false-heal mapped to silent-failure; sovereign-ai not drafted), 3 foundation candidates, digest /digests/daily/2026-12-06.md. Inbox empty; 1 Fetched Medium row waits (the course listicle, scored 1, skipped again); PC queue at 6, no refill. Dropped a CIO.com sponsored post (Bain data platform) and Simon Willison's short ty 1.0 link post.
+
 ## 2026-12-05
 - **Creation:** Daily run (theme day: security): 3 notes (1 architecture-lane pick: CIO.com on whether to wait for agentic AI before replacing an ERP; 2 security theme picks: InfoQ on AWS Greenlight drafting and formally verifying agent policies, and Meta Engineering on AI-assisted cryptanalysis of AEGIS-128L), 2 draft concepts (automated-reasoning, distinguisher), 3 foundation candidates, digest /digests/daily/2026-12-05.md. Inbox empty; 1 Fetched Medium row waits (the course listicle, scored 1, skipped again); PC queue at 6, no refill. Dropped two CIO.com sponsored posts (Tata Communications ThreadSpan, Bain data platform).
 

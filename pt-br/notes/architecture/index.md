@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [IA soberana: controle estratégico em toda a sua stack](/pt-br/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md) — IA soberana não é possuir toda a stack, mas decidir, camada por camada, onde o controle deve permanecer em suas mãos.
 - [Os CIOs devem esperar pela IA agêntica antes de substituir seu ERP?](/pt-br/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md) — Esperar pela maturidade da IA antes de substituir o ERP é uma escolha cara; invista agora nas bases de dados, processos e pessoas e, depois, modernize em fases.
 - [Quando agentes de IA começam a delegar, quem realmente está no controle?](/pt-br/notes/architecture/2026-12-04-when-ai-agents-start-delegating-who-is-really-in-control.md) — A delegação entre múltiplos agentes precisa de uma fronteira determinística e fora de banda que imponha autoridade, proveniência e revogação, e não prosa de política semântica.
 - [Ontologia vs. Camada Semântica: Por que seu agente de IA precisa dos dois](/pt-br/notes/architecture/2026-12-03-ontology-vs-semantic-layer-why-your-ai-agent-needs-both.md) — Camadas semânticas corrigem definições de métricas, ontologias fornecem significado de negócio e raciocínio, e agentes de IA em produção precisam de ambas, construídas em sequência.

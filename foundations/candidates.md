@@ -104,3 +104,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - enterprise resource planning (ERP) — first seen in [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md)
 - legacy system — first seen in [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md)
 - forward-deployed engineer — first seen in [Should CIOs wait for agentic AI before replacing their ERP?](/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md)
+- sovereignty — first seen in [Sovereign AI: Strategic control across your stack](/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md)
+- accountability gap — first seen in [Sovereign AI: Strategic control across your stack](/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md)
+- model swappability — first seen in [Sovereign AI: Strategic control across your stack](/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md)
