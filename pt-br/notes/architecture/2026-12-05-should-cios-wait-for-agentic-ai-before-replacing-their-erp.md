@@ -26,6 +26,7 @@ subdomain: application-architecture
 concepts:
 - data-governance-quality
 - human-in-the-loop
+- attack-surface
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -203,3 +204,4 @@ Sua interpretação, não a do autor: no seu trabalho de arquitetura em nível d
 ## Conceitos
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
+- [Superfície de ataque](/pt-br/concepts/security/attack-surface.md)

@@ -35,6 +35,7 @@ concepts:
 - identity-access-management
 - version-control-code-review
 - blast-radius
+- semantic-layer
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -442,7 +443,7 @@ Data contracts rarely stand alone. Three connections matter most: linking column
 
 ## Linking Data Contracts to Ontologies
 ### Ontology
-An [ontology](/concepts/data/ontology.md) is a formal model of the kinds of things in a domain and the relationships between them. The article notes that documenting the semantics of individual datasets is not enough when agents combine sources, so semantics need an overarching semantic layer. Ontologies can be described with RDF or OWL, or with the ontology standard in the Apache Ossie project, currently incubating at the Apache Software Foundation.
+An [ontology](/concepts/data/ontology.md) is a formal model of the kinds of things in a domain and the relationships between them. The article notes that documenting the semantics of individual datasets is not enough when agents combine sources, so semantics need an overarching [semantic layer](/concepts/data/semantic-layer.md). Ontologies can be described with RDF or OWL, or with the ontology standard in the Apache Ossie project, currently incubating at the Apache Software Foundation.
 
 ### Metadata De-duplication
 A concept such as Customer ID can be defined once, with its examples, confidentiality and privacy classification. Data contracts then link to that definition and inherit its characteristics instead of restating them. This reduces duplication for the producer.
@@ -760,3 +761,4 @@ Published on 18 November 2026.
 - [Identity and access management (IAM)](/concepts/security/identity-access-management.md)
 - [Version control and code review](/concepts/software-engineering/version-control-code-review.md)
 - [Blast radius](/concepts/software-engineering/blast-radius.md)
+- [Semantic layer](/concepts/data/semantic-layer.md)

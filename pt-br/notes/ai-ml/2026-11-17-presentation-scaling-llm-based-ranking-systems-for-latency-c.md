@@ -34,6 +34,7 @@ concepts:
 - distillation
 - prompt-engineering
 - grpc
+- cross-encoder
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -223,3 +224,4 @@ Quando o caminho da requisição inclui um modelo, o custo é aproximadamente o 
 - [Destilação](/pt-br/concepts/ai-ml/distillation.md)
 - [Engenharia de prompt](/pt-br/concepts/ai-ml/prompt-engineering.md)
 - [gRPC](/pt-br/concepts/backend-systems/grpc.md)
+- [Cross-encoder](/pt-br/concepts/ai-ml/cross-encoder.md)

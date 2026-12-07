@@ -23,6 +23,7 @@ concepts:
 - ai-agent
 - quantization
 - open-weight-model
+- verifier
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -357,3 +358,4 @@ Esta é a sua interpretação, não a do autor: para trabalho de arquitetura, um
 - [ai-agent](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Quantização](/pt-br/concepts/ai-ml/quantization.md)
 - [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)
+- [Verificador](/pt-br/concepts/ai-ml/verifier.md)

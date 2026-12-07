@@ -24,6 +24,7 @@ domain: backend-systems
 concepts:
 - api-design
 - distributed-system
+- data-model
 selected_by: theme
 content: open
 complete: 'yes'
@@ -102,7 +103,7 @@ The author calls the public beta "the starting gun, not the finish line" of a lo
 ## 🧠 Mental models
 ### A space is a miniature network
 **The model:** A space is a lightweight, low-overhead, miniature version of the global atproto network. It keeps the same storage, lexicons and app model, but serves a bounded social context.
-**How to apply:** For a feature that serves a bounded group, reuse the network's conventions for storage and schemas instead of inventing a private data model.
+**How to apply:** For a feature that serves a bounded group, reuse the network's conventions for storage and schemas instead of inventing a private [data model](/concepts/data/data-model.md).
 
 ### The boundary is the access rule
 **The model:** The boundary around a space's social context decides who can access it, and a grant of access covers all of the data inside the space.
@@ -132,3 +133,4 @@ This is your interpretation, not the author's. For an architect, the article mak
 ## 🔗 Concepts
 - [API and API design](/concepts/architecture/api-design.md)
 - [Distributed system](/concepts/backend-systems/distributed-system.md)
+- [Data model (relational, document, graph)](/concepts/data/data-model.md)

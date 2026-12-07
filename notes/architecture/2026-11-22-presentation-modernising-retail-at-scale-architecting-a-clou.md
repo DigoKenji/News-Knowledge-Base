@@ -30,6 +30,7 @@ concepts:
 - bounded-context
 - observability
 - microservices
+- ci-cd
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -165,7 +166,7 @@ The platform changes from a system of record to a system of delegation, because 
 
 ## What Could Have Been Better?
 ### One central tech platform, built early
-Tesco moved to public cloud early, and each team built its own CI/CD, [observability](/concepts/cloud-infra/observability.md) and other tooling. Every team claimed to have the best pipeline, but the author wanted one CI/CD pipeline, not 50. Portfolio management came late. With about 6,000 technology staff and hundreds of products, Tesco now uses a product maturity model to place each product on a maturity curve.
+Tesco moved to public cloud early, and each team built its own [CI/CD](/concepts/software-engineering/ci-cd.md), [observability](/concepts/cloud-infra/observability.md) and other tooling. Every team claimed to have the best pipeline, but the author wanted one CI/CD pipeline, not 50. Portfolio management came late. With about 6,000 technology staff and hundreds of products, Tesco now uses a product maturity model to place each product on a maturity curve.
 
 > ❌ **Anti-pattern — A pipeline per team:** Each team builds its own CI/CD and observability. **Why people do it:** each team believes its own pipeline is the best. **Consequence:** duplicated effort across many pipelines. **Fix:** build one central technology platform early.
 
@@ -258,3 +259,4 @@ Your interpretation, not the author's: this matters for any enterprise architect
 - [Bounded context](/concepts/architecture/bounded-context.md)
 - [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
 - [Microservices](/concepts/architecture/microservices.md)
+- [Continuous integration and continuous delivery (CI/CD)](/concepts/software-engineering/ci-cd.md)

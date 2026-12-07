@@ -35,6 +35,7 @@ concepts:
 - ontology
 - machine-learning
 - hallucination
+- semantic-layer
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -283,3 +284,4 @@ Os temas do artigo são listados como: Ontologies · Semantic Layer · AI · Mac
 - [Ontologia](/pt-br/concepts/data/ontology.md)
 - [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)
 - [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)
+- [Camada semântica](/pt-br/concepts/data/semantic-layer.md)

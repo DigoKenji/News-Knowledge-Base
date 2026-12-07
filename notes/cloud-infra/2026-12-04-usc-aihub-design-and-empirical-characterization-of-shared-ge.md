@@ -44,6 +44,7 @@ concepts:
 - large-language-model
 - answer-coverage
 - abstention
+- quantization
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -108,7 +109,7 @@ The MMLU table shows why one metric is not enough: Llama 3.1 8B answers every re
 These results do not establish statistical significance or causation. The authors say the five-question covered-SciQ gain is not statistically significant, and the institutional and visual samples are small (12 cross-document items, one run per setting). The HumanEval comparison measures a single call against an agent that can run tests, not a model comparison. The visual tasks are simple and template-based, and the authors say they are probably too easy to separate stronger vision models.
 
 ## ⚠️ Limitations
-- The model comparison is confounded by capacity, quantization or inference settings, serving engine, GPU assignment and shared load.
+- The model comparison is confounded by capacity, [quantization](/concepts/ai-ml/quantization.md) or inference settings, serving engine, GPU assignment and shared load.
 - The MMLU test covers 300 questions in six subjects per model and does not measure teaching effectiveness.
 - HumanEval may underrepresent agent value on larger repositories; only two full Codex runs exist (41.5% and 47.6%), and the seven-task repeat study is exploratory.
 - The SciQ corpus was built from test-set support passages, which creates a deliberately favourable condition; string matching on the expected document can miss adequate alternative evidence.
@@ -158,3 +159,4 @@ This is interpretation, not the authors' claim. The reusable idea is the split b
 - [Large language model and foundation model](/concepts/ai-ml/large-language-model.md)
 - [Answer coverage](/concepts/ai-ml/answer-coverage.md)
 - [Abstention](/concepts/ai-ml/abstention.md)
+- [Quantization](/concepts/ai-ml/quantization.md)

@@ -28,6 +28,7 @@ concepts:
 - ai-agent
 - multi-agent-orchestration
 - ontology
+- semantic-layer
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -35,7 +36,7 @@ notion_url: https://app.notion.com/p/420baf74172d811d888bfd346469d409
 ---
 
 ## 🎯 Core thesis
-AI agents that do real work need a semantic layer that encodes business meaning and context over enterprise data, and knowledge graphs are the structure that holds that context.
+AI agents that do real work need a [semantic layer](/concepts/data/semantic-layer.md) that encodes business meaning and context over enterprise data, and knowledge graphs are the structure that holds that context.
 
 ## 🧭 Why the author wrote it
 Enterprises have already spent heavily on data lakes, lakehouses, ERP and CRM systems, yet the article argues that raw data does not explain what is happening in a business. If that is right, encoding business context becomes an architecture requirement for agentic AI rather than an optional analytics project.
@@ -145,3 +146,4 @@ For a Staff Architect deciding how agents get enterprise context, the semantic l
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Multi-agent orchestration](/concepts/ai-ml/multi-agent-orchestration.md)
 - [Ontology](/concepts/data/ontology.md)
+- [Semantic layer](/concepts/data/semantic-layer.md)

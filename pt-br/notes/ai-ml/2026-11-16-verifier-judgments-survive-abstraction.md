@@ -26,6 +26,7 @@ concepts:
 - llm-as-a-judge
 - multi-agent-orchestration
 - observability
+- abstention
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d81ffbfd4cd7380001ea9
@@ -153,3 +154,4 @@ O texto principal não tem uma seção de limitações. O Apêndice G afirma que
 
 ## 🔗 Conceitos
 - [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
+- [Abstenção](/pt-br/concepts/ai-ml/abstention.md)

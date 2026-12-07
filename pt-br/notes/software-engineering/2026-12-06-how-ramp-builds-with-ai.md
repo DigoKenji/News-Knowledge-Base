@@ -38,6 +38,8 @@ concepts:
 - human-in-the-loop
 - version-control-code-review
 - ci-cd
+- quantization
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -254,3 +256,5 @@ Interpretação, não do autor: na sua atuação como arquiteto, o padrão da Ra
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
 - [Controle de versão e revisão de código](/pt-br/concepts/software-engineering/version-control-code-review.md)
 - [Integração contínua e entrega contínua (CI/CD)](/pt-br/concepts/software-engineering/ci-cd.md)
+- [Quantização](/pt-br/concepts/ai-ml/quantization.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)

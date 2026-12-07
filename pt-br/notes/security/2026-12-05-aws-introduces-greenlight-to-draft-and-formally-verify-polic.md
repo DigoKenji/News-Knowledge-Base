@@ -33,6 +33,7 @@ concepts:
 - human-in-the-loop
 - ai-security
 - automated-reasoning
+- idempotency
 selected_by: theme
 content: open
 complete: 'yes'
@@ -170,3 +171,4 @@ Em trabalho de arquitetura, isso se encaixa em governança de agentes: onde vive
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
 - [Segurança de IA e aprendizado de máquina adversarial](/pt-br/concepts/security/ai-security.md)
 - [Raciocínio automatizado](/pt-br/concepts/software-engineering/automated-reasoning.md)
+- [Idempotência](/pt-br/concepts/backend-systems/idempotency.md)

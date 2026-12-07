@@ -23,6 +23,7 @@ domain: backend-systems
 concepts:
 - api-design
 - distributed-system
+- data-model
 selected_by: theme
 content: open
 complete: 'yes'
@@ -134,3 +135,4 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto, o artigo torn
 ## 🔗 Conceitos
 - [API e design de API](/pt-br/concepts/architecture/api-design.md)
 - [Sistema distribuído](/pt-br/concepts/backend-systems/distributed-system.md)
+- [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)

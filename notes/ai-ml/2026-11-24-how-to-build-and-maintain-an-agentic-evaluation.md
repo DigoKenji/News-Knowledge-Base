@@ -24,6 +24,7 @@ concepts:
 - ai-agent
 - quantization
 - open-weight-model
+- verifier
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -31,7 +32,7 @@ notion_url: https://app.notion.com/p/422baf74172d81dd9b05c464970d8244
 ---
 
 ## 🎯 Core thesis
-An agentic evaluation is only trustworthy when its task, environment, harness, verifier and traces are each built, checked and shared openly, because every part of the surrounding software can change the score.
+An agentic evaluation is only trustworthy when its task, environment, harness, [verifier](/concepts/ai-ml/verifier.md) and traces are each built, checked and shared openly, because every part of the surrounding software can change the score.
 
 ## 🧭 Why the author wrote it
 98.2% of model-benchmark scores are reported by only one party, and held-back test sets make results harder to check. The authors argue that sharing infrastructure, grading methods and evidence, with controlled review where public release is unsafe, makes scores checkable and reusable.
@@ -356,3 +357,4 @@ This is your interpretation, not the author's: for architecture work, an evaluat
 - [ai-agent](/concepts/ai-ml/ai-agent.md)
 - [Quantization](/concepts/ai-ml/quantization.md)
 - [Open-weight model](/concepts/ai-ml/open-weight-model.md)
+- [Verifier](/concepts/ai-ml/verifier.md)

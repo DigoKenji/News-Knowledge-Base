@@ -38,6 +38,8 @@ concepts:
 - human-in-the-loop
 - version-control-code-review
 - ci-cd
+- quantization
+- caching
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -66,7 +68,7 @@ The episode's topics, in order, are: how the CTO merges hundreds of pull request
 An agent harness is the software around a language model that turns it into an agent. It builds the context, exposes tools, runs the loop, enforces rules and keeps state. The article calls Inspect Ramp's coding harness, and it is also the cloud development environment that new joiners use. Much of the episode's agent work runs through it: merged PRs from automations, reviewer agents, and bug-fix videos. The Pragmatic Engineer has a separate deep dive on why Ramp built Inspect in-house, and the linked post "Why We Built Our Own Background Agent" is Ramp's own account of the background agent work.
 
 ### AI gateway and model routing (Ramp Router)
-An AI gateway is a shared proxy between applications and LLM providers. It centralizes routing, authentication, cost tracking, rate limits, caching, logging and policy in one place. Ramp Router is described in the article as smart model routing, and the episode shows one routing decision in action: work moves to a cheaper flex tier automatically when it qualifies (takeaway 3). The episode also covers tracking AI spend, which is the cost-tracking role of a gateway. The linked "Introducing Router.com" post is Ramp's launch announcement.
+An AI gateway is a shared proxy between applications and LLM providers. It centralizes routing, authentication, cost tracking, rate limits, [caching](/concepts/backend-systems/caching.md), logging and policy in one place. Ramp Router is described in the article as smart model routing, and the episode shows one routing decision in action: work moves to a cheaper flex tier automatically when it qualifies (takeaway 3). The episode also covers tracking AI spend, which is the cost-tracking role of a gateway. The linked "Introducing Router.com" post is Ramp's launch announcement.
 
 ### Managed agent platform (Laminar)
 An AI agent is a system in which a language model decides, step by step, which actions to take with tools, observes the results and adapts, within set limits. A managed agent platform runs that loop as a service, so teams do not build the scheduling, tool access and state handling themselves. The article names Laminar as Ramp's managed agents platform and links "Building Laminar: Ramp's Managed Agents Platform", which is the place to check its design. The article also links Claude Managed Agents, a separate product that the article does not connect to Laminar.
@@ -92,7 +94,7 @@ An embedding is a learned list of numbers, a vector, that represents an item so 
 **Takeaway 3. Flex tiers make AI tokens about half price at night and on weekends.** OpenAI and Anthropic both offer a flex tier without a guaranteed time to first token. Veeral says that outside peak load, this tier matches the standard tier in performance about half of the time, so Ramp switches to it automatically.
 
 ### Inference throughput, latency and cost
-Serving a model trades latency, throughput and cost against each other. Batch size, hardware, quantization and caching each move one at the expense of another. Ramp's case is a tier that gives up a service guarantee in exchange for a lower price. The lower price is available outside peak hours, when the tier is usually as fast as standard.
+Serving a model trades latency, throughput and cost against each other. Batch size, hardware, [quantization](/concepts/ai-ml/quantization.md) and caching each move one at the expense of another. Ramp's case is a tier that gives up a service guarantee in exchange for a lower price. The lower price is available outside peak hours, when the tier is usually as fast as standard.
 
 > 🔎 Added context: Time to first token is the delay before the first output token arrives. A tier with no guarantee on it can be slower at times, and the article says that outside peak load it is as fast as standard about half the time.
 
@@ -252,3 +254,5 @@ Interpretation, not the author's: In an architect's work, Ramp's pattern puts mo
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
 - [Version control and code review](/concepts/software-engineering/version-control-code-review.md)
 - [Continuous integration and continuous delivery (CI/CD)](/concepts/software-engineering/ci-cd.md)
+- [Quantization](/concepts/ai-ml/quantization.md)
+- [Caching](/concepts/backend-systems/caching.md)

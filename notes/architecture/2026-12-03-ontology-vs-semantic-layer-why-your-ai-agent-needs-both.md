@@ -40,6 +40,7 @@ concepts:
 - context-engineering
 - rag
 - semantic-layer
+- ai-agent
 selected_by: medium (PC run)
 content: member-session
 complete: 'yes'
@@ -51,7 +52,7 @@ foundation_candidates:
 ---
 
 ## 🎯 Core thesis
-An AI agent gives trustworthy answers over enterprise data only when a semantic layer fixes how metrics are calculated and an ontology fixes what business concepts mean, and teams build them in a deliberate order.
+An [AI agent](/concepts/ai-ml/ai-agent.md) gives trustworthy answers over enterprise data only when a semantic layer fixes how metrics are calculated and an ontology fixes what business concepts mean, and teams build them in a deliberate order.
 
 ## 🧭 Why the author wrote it
 The OceanBase team shipped DataPilot and kept seeing one metric return different values depending on who asked, while agents guessed or picked the first definition they found. If the thesis holds, the context layer between raw data and the agent is the main lever for trust, more than the choice of model.
@@ -241,3 +242,4 @@ Your AI governance background and your architecture work both meet here: metric 
 - [context-engineering](/concepts/ai-ml/context-engineering.md)
 - [rag](/concepts/ai-ml/rag.md)
 - [semantic-layer](/concepts/data/semantic-layer.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)

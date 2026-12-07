@@ -28,6 +28,7 @@ concepts:
 - ai-agent
 - multi-agent-orchestration
 - ontology
+- semantic-layer
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -147,3 +148,4 @@ Para um Staff Architect que decide como os agentes obtêm contexto corporativo, 
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Orquestração multiagente](/pt-br/concepts/ai-ml/multi-agent-orchestration.md)
 - [Ontologia](/pt-br/concepts/data/ontology.md)
+- [Camada semântica](/pt-br/concepts/data/semantic-layer.md)

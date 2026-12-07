@@ -32,6 +32,7 @@ concepts:
 - rag
 - calibration
 - logit
+- abstention
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -62,7 +63,7 @@ The article cites two examples, both from embedded posts. Jev can find flights u
 
 The broader idea is not tied to one vendor. If you have historical outcomes for a repeated decision, you can train a much cheaper model to answer it, attach a confidence estimate, and abstain to the frontier model when it is unsure. That changes the architecture of the agent.
 
-> 🔎 Added context: Selective prediction means a classifier may decline to answer. Abstention trades coverage (the share of inputs it answers) against the error rate on the answered inputs.
+> 🔎 Added context: Selective prediction means a classifier may decline to answer. [Abstention](/concepts/ai-ml/abstention.md) trades coverage (the share of inputs it answers) against the error rate on the answered inputs.
 
 ## The Frontier Model Becomes the Escalation Path
 Take a support workflow that processes 10 million tickets per month, where every ticket reaches a frontier model for triage. The model chooses among a few actions: route to billing, route to technical support, route to sales, or escalate to a human. Most tickets are not ambiguous, and the company probably has years of tickets with the final routing decision attached.
@@ -329,3 +330,4 @@ Many of the decisions in your own AI governance and agent designs (routing, guar
 
 ## 🔗 Concepts
 - [Logit](/concepts/ai-ml/logit.md)
+- [Abstention](/concepts/ai-ml/abstention.md)

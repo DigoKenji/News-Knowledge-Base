@@ -26,6 +26,7 @@ concepts:
 - serverless
 - scalability
 - encryption
+- time-travel
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -287,3 +288,4 @@ Este é o padrão para um feed de dados de referência quase em tempo real em um
 - [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
 - [Escalabilidade (vertical e horizontal)](/pt-br/concepts/backend-systems/scalability.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Viagem no tempo](/pt-br/concepts/data/time-travel.md)

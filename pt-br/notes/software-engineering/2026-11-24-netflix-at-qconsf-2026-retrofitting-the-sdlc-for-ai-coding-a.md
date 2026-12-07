@@ -24,6 +24,7 @@ concepts:
 - graph-rag
 - model-context-protocol
 - context-engineering
+- sdlc
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -188,3 +189,4 @@ A última regra tem o maior peso na prática descrita pelo próprio artigo. As m
 - [graph-rag](/pt-br/concepts/ai-ml/graph-rag.md)
 - [model-context-protocol](/pt-br/concepts/ai-ml/model-context-protocol.md)
 - [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
+- [Ciclo de vida de desenvolvimento de software (SDLC)](/pt-br/concepts/software-engineering/sdlc.md)

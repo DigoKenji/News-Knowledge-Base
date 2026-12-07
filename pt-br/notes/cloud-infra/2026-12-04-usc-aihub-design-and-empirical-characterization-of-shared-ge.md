@@ -44,6 +44,7 @@ concepts:
 - large-language-model
 - answer-coverage
 - abstention
+- quantization
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -160,3 +161,4 @@ Esta é uma interpretação, não uma afirmação dos autores. A ideia reutiliz�
 - [Grande modelo de linguagem e modelo de fundação](/pt-br/concepts/ai-ml/large-language-model.md)
 - [Cobertura de respostas](/pt-br/concepts/ai-ml/answer-coverage.md)
 - [Abstenção](/pt-br/concepts/ai-ml/abstention.md)
+- [Quantização](/pt-br/concepts/ai-ml/quantization.md)

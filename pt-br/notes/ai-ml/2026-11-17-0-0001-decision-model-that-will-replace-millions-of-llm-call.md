@@ -32,6 +32,7 @@ concepts:
 - rag
 - calibration
 - logit
+- abstention
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -331,3 +332,4 @@ Muitas das decisões dos seus próprios projetos de governança de IA e de agent
 
 ## 🔗 Conceitos
 - [Logit](/pt-br/concepts/ai-ml/logit.md)
+- [Abstenção](/pt-br/concepts/ai-ml/abstention.md)

@@ -34,6 +34,7 @@ concepts:
 - distillation
 - prompt-engineering
 - grpc
+- cross-encoder
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -157,7 +158,7 @@ Throughput has to be squeezed from every place at once: a smaller model, shorter
 Inference engineers, model engineers, prompt engineers and product managers, who define product policy, should meet regularly, for example weekly, in one recurring forum. The speaker says many issues are caught there before production. His conclusion is that the first optimization is removing communication barriers between these roles.
 
 ## Questions and Answers
-**Single-token embedding.** The speaker uses the LLM as a cross-encoder: the full text goes through one forward pass, and the embedding is taken from the last token, which is expected to carry the context of the whole text. The other option he mentions is averaging the token embeddings. Last-token pooling worked best for the team. Inside an LLM each token is already an embedding that feeds the matrix multiplications, so compressing 2,000 tokens into one item embedding is consistent with how the model works internally.
+**Single-token embedding.** The speaker uses the LLM as a [cross-encoder](/concepts/ai-ml/cross-encoder.md): the full text goes through one forward pass, and the embedding is taken from the last token, which is expected to carry the context of the whole text. The other option he mentions is averaging the token embeddings. Last-token pooling worked best for the team. Inside an LLM each token is already an embedding that feeds the matrix multiplications, so compressing 2,000 tokens into one item embedding is consistent with how the model works internally.
 
 **Structured pruning.** The method was trial and error in a research setting. The team took the 0.6 billion student ranker, masked certain layers in SFT-style experiments, starting with MLP layers just before the last layer, and measured quality. Quality was recovered through post-training or further training, with reinforcement-learning-based [fine-tuning](/concepts/ai-ml/fine-tuning.md) as an additional option.
 
@@ -221,3 +222,4 @@ Where the request path includes a model, the cost is roughly input size times re
 - [Distillation](/concepts/ai-ml/distillation.md)
 - [Prompt engineering](/concepts/ai-ml/prompt-engineering.md)
 - [gRPC](/concepts/backend-systems/grpc.md)
+- [Cross-encoder](/concepts/ai-ml/cross-encoder.md)

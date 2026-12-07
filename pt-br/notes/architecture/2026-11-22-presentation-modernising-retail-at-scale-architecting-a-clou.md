@@ -29,6 +29,7 @@ concepts:
 - bounded-context
 - observability
 - microservices
+- ci-cd
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -259,3 +260,4 @@ Sua interpretação, não a do autor: isso importa para qualquer arquiteto corpo
 - [Bounded context](/pt-br/concepts/architecture/bounded-context.md)
 - [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md)
 - [Microservices](/pt-br/concepts/architecture/microservices.md)
+- [Integração contínua e entrega contínua (CI/CD)](/pt-br/concepts/software-engineering/ci-cd.md)

@@ -25,6 +25,7 @@ concepts:
 - graph-rag
 - model-context-protocol
 - context-engineering
+- sdlc
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -37,7 +38,7 @@ Letting AI coding agents and engineers ship together safely is mostly a problem 
 ## 🧭 Why the author wrote it
 Khuzam starts from a gap: agents promised speed, but Netflix's Commerce team had spent 20 years building its code, docs and tests for human readers. The talk describes how the team retrofitted its software development lifecycle so agents and engineers could ship together. If the thesis holds, the fixes are ordinary good engineering aimed at a new kind of reader.
 
-> 🔎 Added context: The software development lifecycle (SDLC) is the path code takes from planning through building, testing, review and release.
+> 🔎 Added context: The software development lifecycle ([SDLC](/concepts/software-engineering/sdlc.md)) is the path code takes from planning through building, testing, review and release.
 
 ## Setting: Commerce and server-driven UI
 Mark Khuzam, a senior software engineer at Netflix, presented this at QCon San Francisco 2026. Commerce runs much of its user interface as server-driven UI, an approach Netflix has discussed at QCon before. A single screen-composition service behind the API gateway builds screens for iOS, Android, web and TV.
@@ -187,3 +188,4 @@ The last rule carries the most weight in the article's own practice. Changes are
 - [graph-rag](/concepts/ai-ml/graph-rag.md)
 - [model-context-protocol](/concepts/ai-ml/model-context-protocol.md)
 - [Context engineering](/concepts/ai-ml/context-engineering.md)
+- [Software development life cycle (SDLC)](/concepts/software-engineering/sdlc.md)

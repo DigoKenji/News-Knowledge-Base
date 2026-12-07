@@ -27,6 +27,7 @@ concepts:
 - caching
 - identity-access-management
 - encryption
+- time-travel
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -105,7 +106,7 @@ With 700 tenants generating CDC events at the same time, Iceberg's snapshot isol
 > 🔎 Added context: Snapshot isolation means each reader sees one consistent table version, and each commit becomes visible all at once.
 
 ### Time travel and snapshot comparison
-For the 34 complex gold tables, Iceberg's snapshot metadata identifies deltas without manual watermarking. The system compares consecutive snapshots to find exactly which rows changed, then writes only those deltas to Amazon Redshift. The heading names time travel, but the body's use is snapshot comparison.
+For the 34 complex gold tables, Iceberg's snapshot metadata identifies deltas without manual watermarking. The system compares consecutive snapshots to find exactly which rows changed, then writes only those deltas to Amazon Redshift. The heading names [time travel](/concepts/data/time-travel.md), but the body's use is snapshot comparison.
 
 ### Schema evolution without pipeline disruption
 As Aderant onboards new data sources and clients customize their schemas, Iceberg handles column additions and type changes without full table rebuilds. The article presents this as keeping the pipeline running through schema change, and gives no figures for it.
@@ -266,3 +267,4 @@ This is your interpretation, not the author's: the two-path gold split is a reus
 - [Caching](/concepts/backend-systems/caching.md)
 - [Identity and access management (IAM)](/concepts/security/identity-access-management.md)
 - [Encryption](/concepts/security/encryption.md)
+- [Time travel](/concepts/data/time-travel.md)

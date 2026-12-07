@@ -27,6 +27,7 @@ concepts:
 - caching
 - identity-access-management
 - encryption
+- time-travel
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -268,3 +269,4 @@ Esta é a sua interpretação, não a do autor: a divisão em dois caminhos na g
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
 - [Gestão de identidades e acessos (IAM)](/pt-br/concepts/security/identity-access-management.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Viagem no tempo](/pt-br/concepts/data/time-travel.md)

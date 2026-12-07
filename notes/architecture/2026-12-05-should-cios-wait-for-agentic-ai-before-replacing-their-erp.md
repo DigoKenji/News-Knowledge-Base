@@ -26,6 +26,7 @@ subdomain: application-architecture
 concepts:
 - data-governance-quality
 - human-in-the-loop
+- attack-surface
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -59,7 +60,7 @@ The author accepts that pausing "feels cautious and fiscally sound." The argumen
 The size of that exposure depends on where the architecture stands today. If the company runs an antiquated on-premises ERP with lapsed vendor support, or a platform whose maintenance deadlines are approaching, then waiting becomes "a bet that nothing breaks before you move." The author says the bet exposes the company on two fronts: security and people.
 
 ### Security exposure of a legacy footprint
-The author writes that "we are in an agentic world where cybersecurity events are climbing," and that running on a legacy footprint "simply leaves your perimeter vulnerable longer." The longer the old system stays in service, the longer the known weaknesses of that system remain part of the attack surface.
+The author writes that "we are in an agentic world where cybersecurity events are climbing," and that running on a legacy footprint "simply leaves your perimeter vulnerable longer." The longer the old system stays in service, the longer the known weaknesses of that system remain part of the [attack surface](/concepts/security/attack-surface.md).
 
 ### Key-person risk in the workforce
 Older environments, the author says, "often depend on a few key people who customized the system themselves decades ago and are the only ones who can support it." That workforce is retiring. When those people leave, the institutional knowledge leaves with them, which "turn[s] basic system stability into an ongoing liability."
@@ -201,3 +202,4 @@ Your interpretation, not the author's: in your work on staff-level architecture,
 ## Concepts
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
+- [Attack surface](/concepts/security/attack-surface.md)

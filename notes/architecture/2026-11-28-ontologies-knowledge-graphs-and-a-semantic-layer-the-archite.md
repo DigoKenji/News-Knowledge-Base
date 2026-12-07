@@ -36,6 +36,7 @@ concepts:
 - ontology
 - machine-learning
 - hallucination
+- semantic-layer
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -216,7 +217,7 @@ GraphRAG is "a technique", not an architecture, and techniques without structure
 
 "The model is the last step, not the first." The specific framework (LangGraph, LlamaIndex or a custom loop) "matters less than the pattern": something must enforce the semantic contract between user intent and the structured domain before the model generates. Most teams skip that step, and the author says that is where correctness is lost.
 
-The article's topics are listed as: Ontologies · Semantic Layer · AI · [Machine Learning](/concepts/ai-ml/machine-learning.md) · Langgraph.
+The article's topics are listed as: Ontologies · [Semantic Layer](/concepts/data/semantic-layer.md) · AI · [Machine Learning](/concepts/ai-ml/machine-learning.md) · Langgraph.
 
 ## 🧠 Mental models
 ### Meaning, truth and language
@@ -282,3 +283,4 @@ This is your interpretation, not the author's. In an architect's work, this patt
 - [Ontology](/concepts/data/ontology.md)
 - [Machine learning](/concepts/ai-ml/machine-learning.md)
 - [Hallucination](/concepts/ai-ml/hallucination.md)
+- [Semantic layer](/concepts/data/semantic-layer.md)

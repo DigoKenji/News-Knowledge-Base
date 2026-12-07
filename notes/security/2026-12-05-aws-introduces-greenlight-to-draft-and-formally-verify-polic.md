@@ -34,6 +34,7 @@ concepts:
 - human-in-the-loop
 - ai-security
 - automated-reasoning
+- idempotency
 selected_by: theme
 content: open
 complete: 'yes'
@@ -99,7 +100,7 @@ A lookup-first rule requires that an order lookup happen before a refund, within
 ### Duplicate-action gap
 Each rule can pass its own check while the set still misses a case. The $500 cap limits the amount but does not stop the same order from being refunded twice.
 
-> 🔎 Added context: Refunding the same order twice is an idempotency concern, the property that repeating an operation has the same effect as doing it once. The article does not use that term.
+> 🔎 Added context: Refunding the same order twice is an [idempotency](/concepts/backend-systems/idempotency.md) concern, the property that repeating an operation has the same effect as doing it once. The article does not use that term.
 
 ## Doubts from outside AWS
 André Platzer, a professor at Karlsruhe Institute of Technology, made a similar point in IEEE Spectrum saying:
@@ -167,3 +168,4 @@ In architecture work this sits in agent governance: where tool-access rules live
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
 - [AI security and adversarial machine learning](/concepts/security/ai-security.md)
 - [Automated reasoning](/concepts/software-engineering/automated-reasoning.md)
+- [Idempotency](/concepts/backend-systems/idempotency.md)

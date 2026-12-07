@@ -34,6 +34,7 @@ concepts:
 - identity-access-management
 - version-control-code-review
 - blast-radius
+- semantic-layer
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -761,3 +762,4 @@ Publicado em 18 de novembro de 2026.
 - [Gestão de identidade e acesso (IAM)](/pt-br/concepts/security/identity-access-management.md)
 - [Controle de versão e revisão de código](/pt-br/concepts/software-engineering/version-control-code-review.md)
 - [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md)
+- [Camada semântica](/pt-br/concepts/data/semantic-layer.md)

@@ -26,6 +26,7 @@ concepts:
 - llm-as-a-judge
 - multi-agent-orchestration
 - observability
+- abstention
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d81ffbfd4cd7380001ea9
@@ -119,7 +120,7 @@ The protocol ranking is about failure modes, not only totals. Under macro abstra
 
 ## 💡 Key Insights
 - Native-view accuracy overstates verifier reliability. A full-view verdict changes for roughly 20-31% of cases, depending on the boundary.
-- Abstention is a separate failure mode. Evidence-seeking protocols mostly lose coverage under macro abstraction rather than giving wrong answers.
+- [Abstention](/concepts/ai-ml/abstention.md) is a separate failure mode. Evidence-seeking protocols mostly lose coverage under macro abstraction rather than giving wrong answers.
 - Most failures are recoverable. Exact provenance recovers 85.5% overall, while lossy provenance recovers much less (APB Gemini: 42.8% vs 80.0%), so evidence access is the bottleneck more than verifier capability.
 - Extra deliberation does not help here. V-DELIBERATIVE has the highest VTFR, at 49.3% and 50.2% under macro and delegation.
 
@@ -151,3 +152,4 @@ The main text has no limitations section. Appendix G states that only three cont
 
 ## 🔗 Concepts
 - [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md)
+- [Abstention](/concepts/ai-ml/abstention.md)
