@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-08](/digests/daily/2026-12-08.md) — AI/ML theme day: AWS Local Zones as a PII firewall for generative AI, distributional guarantees and sealed decision manifests for probabilistic AI, hallucination severity in LLM summaries. 3 notes, 3 draft concepts
 - [2026-12-06](/digests/daily/2026-12-06.md) — Software engineering theme day: AI sovereignty decided layer by layer, scoring AI test automation beyond pass rate, how Ramp builds with AI. 3 notes, 0 draft concepts
 - [2026-12-05](/digests/daily/2026-12-05.md) — Security theme day: whether to pause an ERP replacement for agentic AI, AWS Greenlight's formally verified agent policies, AI-assisted cryptanalysis of AEGIS-128L. 3 notes, 2 draft concepts
 - [2026-12-04](/digests/daily/2026-12-04.md) — Cloud theme day: control when AI agents delegate, Vercel CDN cache bypass rules for frameworks, USC AIHub shared GenAI infrastructure on four H100s. 3 notes, 2 draft concepts

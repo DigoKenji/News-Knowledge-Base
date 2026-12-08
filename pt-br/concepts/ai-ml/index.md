@@ -93,6 +93,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Verificador](/pt-br/concepts/ai-ml/verifier.md)
 - [Cobertura de respostas](/pt-br/concepts/ai-ml/answer-coverage.md) — **rascunho**
 - [Abstenção](/pt-br/concepts/ai-ml/abstention.md) — **rascunho**
+- [Garantia distribucional](/pt-br/concepts/ai-ml/distributional-guarantee.md) — **rascunho**
+- ↗ [Concordância entre anotadores](/pt-br/concepts/data/inter-annotator-agreement.md) — origem: Dados e Ciência de Dados
 
 ## MLOps
 

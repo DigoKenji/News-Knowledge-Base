@@ -11,6 +11,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Ameaça, vulnerabilidade e risco](/pt-br/concepts/security/threat-vulnerability-risk.md) — core
 - [Privacidade diferencial](/pt-br/concepts/security/differential-privacy.md) — **rascunho**
 - [Distinguidor](/pt-br/concepts/security/distinguisher.md) — **rascunho**
+- [Pseudonimização](/pt-br/concepts/security/pseudonymization.md) — **rascunho**
 
 ## Identidade e acesso
 

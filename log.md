@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-08
+- **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick: AWS Architecture on the Istanbul Bridge Pattern, a Local Zone that tokenizes PII before Bedrock in Frankfurt; 2 ai-ml theme picks: InfoQ on distributional guarantees and sealed decision manifests for probabilistic AI, and arXiv 2612.11636 on rating hallucination severity), 3 draft concepts (pseudonymization, distributional-guarantee, inter-annotator-agreement), 2 foundation candidates, digest /digests/daily/2026-12-08.md. Inbox empty; 1 Fetched Medium row waits (the course listicle, skipped again); PC queue at 6, no refill. 264 candidates in the 7-day lookback; no broken sources.
+
 ## 2026-12-07
 - **Review:** Monday review, digest /digests/review/2026-12-07.md: 22 notes last week (architecture lane 6/6, no empty theme slots, 4 Medium deep dives), recall questions on 2 architecture notes from 28 and 29 Nov. No new articles.
 - **Review:** Certification checklist /reviews/2026-12-07-certification.md with 11 draft concepts from the daily runs of 1–6 Dec, waiting for Kenji.

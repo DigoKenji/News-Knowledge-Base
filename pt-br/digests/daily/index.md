@@ -1,5 +1,6 @@
 # Resumos diários
 
+- [2026-12-08](/pt-br/digests/daily/2026-12-08.md) — Dia temático de IA/ML: Local Zones da AWS como firewall de PII para IA generativa, garantias distribucionais e manifestos de decisão selados para IA probabilística, gravidade de alucinações em resumos de LLMs. 3 notas, 3 conceitos em rascunho
 - [2026-12-06](/pt-br/digests/daily/2026-12-06.md) — Dia temático de engenharia de software: a soberania da IA decidida camada por camada, pontuação da automação de testes com IA além da taxa de aprovação e como a Ramp constrói com IA. 3 notas, 0 conceitos em rascunho
 - [2026-12-05](/pt-br/digests/daily/2026-12-05.md) — Dia temático de segurança: se vale pausar uma substituição de ERP por IA agêntica, as políticas de agentes formalmente verificadas do AWS Greenlight e a criptoanálise assistida por IA do AEGIS-128L. 3 notas, 2 conceitos em rascunho
 - [2026-12-04](/pt-br/digests/daily/2026-12-04.md) — Dia temático de cloud: controle quando agentes de IA delegam, regras de bypass de cache da CDN da Vercel para frameworks, infraestrutura de GenAI compartilhada da USC AIHub com quatro H100. 3 notas, 2 conceitos em rascunho

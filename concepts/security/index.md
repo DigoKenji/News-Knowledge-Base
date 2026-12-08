@@ -11,6 +11,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Threat, vulnerability and risk](/concepts/security/threat-vulnerability-risk.md) — core
 - [Differential privacy](/concepts/security/differential-privacy.md) — **draft**
 - [Distinguisher](/concepts/security/distinguisher.md) — **draft**
+- [Pseudonymization](/concepts/security/pseudonymization.md) — **draft**
 
 ## Identity and access
 
