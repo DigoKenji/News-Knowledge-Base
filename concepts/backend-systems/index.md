@@ -25,6 +25,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - [Retry storm](/concepts/backend-systems/retry-storm.md)
 - [Silent failure](/concepts/backend-systems/silent-failure.md)
 - [Circuit breaker](/concepts/backend-systems/circuit-breaker.md) — **draft**
+- [Admission control](/concepts/backend-systems/admission-control.md) — **draft**
+- [Load shedding](/concepts/backend-systems/load-shedding.md) — **draft**
 - ↗ [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md) — home: Cloud & Infrastructure
 - ↗ [SLO error budget](/concepts/cloud-infra/slo-error-budget.md) — home: Cloud & Infrastructure
 

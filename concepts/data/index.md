@@ -37,3 +37,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Knowledge graph](/concepts/data/knowledge-graph.md)
 - [Ontology](/concepts/data/ontology.md) — **draft**
 - [Inter-annotator agreement](/concepts/data/inter-annotator-agreement.md) — **draft**
+- [RDF triple](/concepts/data/rdf-triple.md) — **draft**

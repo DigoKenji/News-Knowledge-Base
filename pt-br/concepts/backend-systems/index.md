@@ -25,6 +25,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Tempestade de retentativas](/pt-br/concepts/backend-systems/retry-storm.md)
 - [Falha silenciosa](/pt-br/concepts/backend-systems/silent-failure.md)
 - [Circuit breaker](/pt-br/concepts/backend-systems/circuit-breaker.md) — **draft**
+- [Controle de admissão](/pt-br/concepts/backend-systems/admission-control.md) — **rascunho**
+- [Load shedding](/pt-br/concepts/backend-systems/load-shedding.md) — **rascunho**
 - ↗ [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md) — origem: Nuvem e Infraestrutura
 - ↗ [Orçamento de erros de SLO](/pt-br/concepts/cloud-infra/slo-error-budget.md) — origem: Nuvem e Infraestrutura
 

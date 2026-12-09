@@ -1,5 +1,6 @@
 # Notes — Data & Data Science
 
+- [Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale](/notes/data/2026-12-09-ontology-driven-observability-building-an-end-to-end-knowled.md) — Observability investigations slow down because systems never agree on entities, so a shared, typed knowledge graph makes root cause analysis queryable.
 - [Large CSV imports in Datasette (Datasette Advent Day 1)](/notes/data/2026-12-03-large-csv-imports-in-datasette-datasette-advent-day-1.md) — Datasette 1.0a46 lets users import CSV or TSV files of any size in the browser, streamed and sent in batches.
 - [Incremental rewind with Spark Declarative Pipelines](/notes/data/2026-12-03-incremental-rewind-with-spark-declarative-pipelines.md) — Databricks argues that rewinding an entire declarative pipeline, tables and streaming state together, beats restoring tables and running ad hoc backfills.
 - [QCon San Francisco 2026: Automating Spark Upgrades with Codex Agents at OpenAI](/notes/data/2026-11-26-qcon-san-francisco-2026-automating-spark-upgrades-with-codex.md) — Agents create the most value in open-ended platform operations when deterministic systems provide the guarantees and guardrails.

@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-09
+- **Creation:** Daily run (theme day: backend-systems): 5 notes (1 architecture-lane pick from the PC run: MIT SMR Brasil on five capabilities for AI maturity; 2 backend theme picks: Databricks on fair, adaptive admission control for multi-tenant systems, and AWS Architecture on retiring a Kafka consumer loop with MSK and Lambda (extraction lost code blocks, `complete: no`); 2 Medium deep dives from the PC run: Netflix ontology-driven observability, Google's SDLC guide on vibe coding), 5 draft concepts (admission-control, load-shedding, shadow-ai, vibe-coding, rdf-triple), 3 foundation candidates, digest /digests/daily/2026-12-09.md. Inbox empty; 4 Fetched Medium rows wait (course listicle skipped again); PC queue refilled 2 → 5 from the backlog (cursor 17 → 20). 223 candidates in the lookback; arXiv API feed failed to parse today.
+
 ## 2026-12-08
 - **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick: AWS Architecture on the Istanbul Bridge Pattern, a Local Zone that tokenizes PII before Bedrock in Frankfurt; 2 ai-ml theme picks: InfoQ on distributional guarantees and sealed decision manifests for probabilistic AI, and arXiv 2612.11636 on rating hallucination severity), 3 draft concepts (pseudonymization, distributional-guarantee, inter-annotator-agreement), 2 foundation candidates, digest /digests/daily/2026-12-08.md. Inbox empty; 1 Fetched Medium row waits (the course listicle, skipped again); PC queue at 6, no refill. 264 candidates in the 7-day lookback; no broken sources.
 

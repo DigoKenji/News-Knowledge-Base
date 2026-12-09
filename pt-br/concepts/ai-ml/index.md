@@ -106,3 +106,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Drift de conceito](/pt-br/concepts/ai-ml/concept-drift.md)
 - [Drift de dados](/pt-br/concepts/ai-ml/data-drift.md)
 - [Humano no loop](/pt-br/concepts/ai-ml/human-in-the-loop.md) — **rascunho**
+- [Shadow AI](/pt-br/concepts/ai-ml/shadow-ai.md) — **rascunho**

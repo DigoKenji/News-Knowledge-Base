@@ -1,5 +1,6 @@
 # Notas — Prática de Engenharia de Software
 
+- [O novo guia de SDLC do Google mostra por que o vibe coding não basta para a engenharia de IA de verdade](/pt-br/notes/software-engineering/2026-12-09-googles-new-sdlc-guide-reveals-why-vibe-coding-isnt-enough-f.md) — Vibe coding e engenharia agêntica usam a mesma IA; verificação e estrutura decidem se o software gerado é confiável.
 - [Como a Ramp constrói com IA](/pt-br/notes/software-engineering/2026-12-06-how-ramp-builds-with-ai.md) — A Ramp executa a IA como um sistema de engenharia econômica, direcionando modelos e capacidade por custo, enquanto agentes e humanos compartilham a revisão de código e a responsabilidade.
 - [Além da taxa de aprovação: avaliando a automação de testes com IA por confiabilidade, percepção e intenção](/pt-br/notes/software-engineering/2026-12-06-beyond-pass-rate-scoring-ai-test-automation-on-reliability-p.md) — Uma única taxa de aprovação esconde se as ferramentas de teste com IA acertaram o tempo, a percepção ou a intenção; por isso, pontue as dimensões e os falsos aprovados separadamente.
 - [Parei de fazer anotações. O Claude Code agora mantém meu segundo cérebro.](/pt-br/notes/software-engineering/2026-12-02-i-stopped-taking-notes-claude-code-now-maintains-my-second-b.md) — O esquema, e não as anotações, é o que torna um segundo cérebro mantido pelo Claude confiável.

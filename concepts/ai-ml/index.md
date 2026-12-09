@@ -106,3 +106,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Concept drift](/concepts/ai-ml/concept-drift.md)
 - [Data drift](/concepts/ai-ml/data-drift.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md) — **draft**
+- [Shadow AI](/concepts/ai-ml/shadow-ai.md) — **draft**

@@ -109,3 +109,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - model swappability — first seen in [Sovereign AI: Strategic control across your stack](/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md)
 - data residency — first seen in [The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI](/notes/architecture/2026-12-08-the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewal.md)
 - reference architecture — first seen in [The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI](/notes/architecture/2026-12-08-the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewal.md)
+- AI governance — first seen in [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md)
+- AI maturity — first seen in [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md)
+- return on investment (ROI) — first seen in [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md)

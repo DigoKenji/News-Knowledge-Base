@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [Cinco capacidades para sua empresa amadurecer em IA](/pt-br/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md) — Mostra que a maturidade em IA exige cinco capacidades interligadas, da estratégia e governança a dados, infraestrutura e valor mensurado, e não apenas a adoção de ferramentas.
 - [O Istanbul Bridge Pattern: Local Zones da AWS como firewall de PII para IA generativa](/pt-br/notes/architecture/2026-12-08-the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewal.md) — Dados regulados podem usar modelos do Bedrock se a PII for detectada e tokenizada primeiro dentro de uma Local Zone no país.
 - [IA soberana: controle estratégico em toda a sua stack](/pt-br/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md) — IA soberana não é possuir toda a stack, mas decidir, camada por camada, onde o controle deve permanecer em suas mãos.
 - [Os CIOs devem esperar pela IA agêntica antes de substituir seu ERP?](/pt-br/notes/architecture/2026-12-05-should-cios-wait-for-agentic-ai-before-replacing-their-erp.md) — Esperar pela maturidade da IA antes de substituir o ERP é uma escolha cara; invista agora nas bases de dados, processos e pessoas e, depois, modernize em fases.

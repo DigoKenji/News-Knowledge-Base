@@ -37,3 +37,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Grafo de conhecimento](/pt-br/concepts/data/knowledge-graph.md)
 - [Ontologia](/pt-br/concepts/data/ontology.md) — **rascunho**
 - [Concordância entre anotadores](/pt-br/concepts/data/inter-annotator-agreement.md) — **rascunho**
+- [Tripla RDF](/pt-br/concepts/data/rdf-triple.md) — **rascunho**

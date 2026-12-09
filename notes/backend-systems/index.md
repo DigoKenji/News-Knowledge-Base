@@ -1,5 +1,7 @@
 # Notes — Backend & Systems Engineering
 
+- [Retire your Kafka consumer loop with Amazon MSK and AWS Lambda](/notes/backend-systems/2026-12-09-retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lamb.md) — Moving a hand-built Kafka consumer to MSK and Lambda removes transport machinery, but idempotency, ordering and no-op logic stay yours.
+- [Fair and adaptive admission control for multi-tenant systems](/notes/backend-systems/2026-12-09-fair-and-adaptive-admission-control-for-multi-tenant-systems.md) — Process-local adaptive admission control with tenant-fair queueing keeps shared services healthy and confines overload to the offending tenant.
 - [The Spaces Public Beta is Now Live](/notes/backend-systems/2026-12-02-the-spaces-public-beta-is-now-live.md) — AT Protocol spaces let apps share data with any chosen group instead of the whole public internet, and the public beta is live.
 - [How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training](/notes/backend-systems/2026-12-02-how-pinterest-built-llm-powered-search-in-20-languages-with.md) — Pinterest distilled an LLM relevance judge into a fast student model, and online testing improved live search ranking quality.
 - [How OpenAI’s Performance Factory keeps ChatGPT fast](/notes/backend-systems/2026-11-25-how-openais-performance-factory-keeps-chatgpt-fast.md) — OpenAI's Performance Factory uses Codex agents in task workflows to investigate, fix and verify performance regressions, with adversarial review and human sign-off.

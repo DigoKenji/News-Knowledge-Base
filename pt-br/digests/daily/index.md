@@ -1,5 +1,6 @@
 # Resumos diários
 
+- [2026-12-09](/pt-br/digests/daily/2026-12-09.md) — Dia temático de backend e sistemas: cinco capacidades para amadurecer em IA (MIT SMR Brasil), controle de admissão justo e adaptativo da Databricks, consumidores Kafka no MSK e Lambda, e deep dives do Medium sobre a observabilidade orientada por ontologia da Netflix e o guia de SDLC do Google sobre vibe coding. 5 notas, 5 conceitos em rascunho
 - [2026-12-08](/pt-br/digests/daily/2026-12-08.md) — Dia temático de IA/ML: Local Zones da AWS como firewall de PII para IA generativa, garantias distribucionais e manifestos de decisão selados para IA probabilística, gravidade de alucinações em resumos de LLMs. 3 notas, 3 conceitos em rascunho
 - [2026-12-06](/pt-br/digests/daily/2026-12-06.md) — Dia temático de engenharia de software: a soberania da IA decidida camada por camada, pontuação da automação de testes com IA além da taxa de aprovação e como a Ramp constrói com IA. 3 notas, 0 conceitos em rascunho
 - [2026-12-05](/pt-br/digests/daily/2026-12-05.md) — Dia temático de segurança: se vale pausar uma substituição de ERP por IA agêntica, as políticas de agentes formalmente verificadas do AWS Greenlight e a criptoanálise assistida por IA do AEGIS-128L. 3 notas, 2 conceitos em rascunho

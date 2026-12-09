@@ -40,3 +40,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 
 - [Desenvolvimento orientado a especificação](/pt-br/concepts/software-engineering/spec-driven-development.md) — **rascunho**
 - [Imposto de verificação](/pt-br/concepts/software-engineering/verification-tax.md)
+- [Vibe coding](/pt-br/concepts/software-engineering/vibe-coding.md) — **rascunho**

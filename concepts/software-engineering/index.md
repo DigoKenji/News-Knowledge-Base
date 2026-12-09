@@ -40,3 +40,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 
 - [Spec-driven development](/concepts/software-engineering/spec-driven-development.md) — **draft**
 - [Verification tax](/concepts/software-engineering/verification-tax.md)
+- [Vibe coding](/concepts/software-engineering/vibe-coding.md) — **draft**
