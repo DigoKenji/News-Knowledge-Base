@@ -10,6 +10,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Transaction and ACID](/concepts/data/transactions-acid.md) — core · **draft**
 - [Transaction isolation levels](/concepts/data/isolation-levels.md) — core · **draft**
 - [Storage engines: LSM-trees and B-trees](/concepts/data/storage-engines-lsm-btree.md) — **draft**
+- [Content-addressed storage](/concepts/data/content-addressed-storage.md) — **draft**
+- [Optimistic concurrency](/concepts/data/optimistic-concurrency.md) — **draft**
 
 ## Data engineering
 
@@ -38,3 +40,6 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Ontology](/concepts/data/ontology.md) — **draft**
 - [Inter-annotator agreement](/concepts/data/inter-annotator-agreement.md) — **draft**
 - [RDF triple](/concepts/data/rdf-triple.md) — **draft**
+- [Ghost ads](/concepts/data/ghost-ads.md) — **draft**
+- [Multiple testing](/concepts/data/multiple-testing.md) — **draft**
+- [Stratified analysis](/concepts/data/stratified-analysis.md) — **draft**

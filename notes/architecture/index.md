@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md) — Technology investment only pays off when companies develop people who can connect tools, data and models to real business decisions.
 - [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md) — Shows that AI maturity needs five interlocking capabilities, from strategy and governance to data, infrastructure and measured value, not just tool adoption.
 - [The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI](/notes/architecture/2026-12-08-the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewal.md) — Regulated data can use Bedrock models if PII is detected and tokenized inside an in-country Local Zone first.
 - [Sovereign AI: Strategic control across your stack](/notes/architecture/2026-12-06-sovereign-ai-strategic-control-across-your-stack.md) — Sovereign AI is not owning the whole stack but deciding, layer by layer, where control must stay in your hands.

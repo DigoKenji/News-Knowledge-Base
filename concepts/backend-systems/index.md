@@ -12,6 +12,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - [Deterministic simulation testing](/concepts/backend-systems/deterministic-simulation-testing.md)
 - [Linearizability](/concepts/backend-systems/linearizability.md)
 - ↗ [Control plane](/concepts/cloud-infra/control-plane.md) — home: Cloud & Infrastructure
+- ↗ [Content-addressed storage](/concepts/data/content-addressed-storage.md) — home: Data & Data Science
+- ↗ [Optimistic concurrency](/concepts/data/optimistic-concurrency.md) — home: Data & Data Science
 
 ## Reliability and resilience
 

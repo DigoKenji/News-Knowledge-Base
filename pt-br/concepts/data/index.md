@@ -10,6 +10,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Transação e ACID](/pt-br/concepts/data/transactions-acid.md) — core · **rascunho**
 - [Níveis de isolamento de transações](/pt-br/concepts/data/isolation-levels.md) — core · **rascunho**
 - [Motores de armazenamento: LSM-trees e B-trees](/pt-br/concepts/data/storage-engines-lsm-btree.md) — **rascunho**
+- [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md) — **rascunho**
+- [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md) — **rascunho**
 
 ## Engenharia de dados
 
@@ -38,3 +40,6 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Ontologia](/pt-br/concepts/data/ontology.md) — **rascunho**
 - [Concordância entre anotadores](/pt-br/concepts/data/inter-annotator-agreement.md) — **rascunho**
 - [Tripla RDF](/pt-br/concepts/data/rdf-triple.md) — **rascunho**
+- [Ghost ads](/pt-br/concepts/data/ghost-ads.md) — **rascunho**
+- [Comparações múltiplas (multiple testing)](/pt-br/concepts/data/multiple-testing.md) — **rascunho**
+- [Análise estratificada](/pt-br/concepts/data/stratified-analysis.md) — **rascunho**

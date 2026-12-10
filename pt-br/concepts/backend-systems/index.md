@@ -12,6 +12,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Teste de simulação determinística](/pt-br/concepts/backend-systems/deterministic-simulation-testing.md)
 - [Linearizabilidade](/pt-br/concepts/backend-systems/linearizability.md)
 - ↗ [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md) — origem: Nuvem e Infraestrutura
+- ↗ [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md) — origem: Dados e Ciência de Dados
+- ↗ [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md) — origem: Dados e Ciência de Dados
 
 ## Confiabilidade e resiliência
 

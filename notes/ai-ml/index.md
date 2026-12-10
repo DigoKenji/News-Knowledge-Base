@@ -1,5 +1,6 @@
 # Notes — AI/ML Engineering
 
+- [MCP 2.0: The BIGGEST MCP Upgrade Yet Just Dropped](/notes/ai-ml/2026-12-10-mcp-2-0-the-biggest-mcp-upgrade-yet-just-dropped.md) — MCP has gained server-shipped skills, background tasks and user elicitation, making servers more capable and safer for agents.
 - [Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity](/notes/ai-ml/2026-12-08-many-benign-errors-are-better-than-a-few-severe-ones-evaluat.md) — Hallucinations in LLM summaries vary in severity; severity-aware evaluation reverses model rankings, and LLM judges miss plausible errors.
 - [Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests](/notes/ai-ml/2026-12-08-dependable-decisions-from-probabilistic-components-distribut.md) — Dependable AI decisions need a deterministic control structure, versioned context, distributional guarantees and sealed manifests, not a deterministic model.
 - [Forget Harness Agent. Recursive Agent Harness² 10x Better](/notes/ai-ml/2026-12-03-forget-harness-agent-recursive-agent-harness-10x-better.md) — Harness² improves an agent's execution environment by testing edits against execution traces and learning which fixes transfer across tasks.

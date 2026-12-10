@@ -1,5 +1,7 @@
 # Notes — Data & Data Science
 
+- [To Catch an Uplift: Measuring the Impact of Ads on Netflix](/notes/data/2026-12-10-to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix.md) — Netflix's ghost ads run experiments that compare exposed viewers to the viewers who would have seen the ad, measuring real ad impact.
+- [Multiplicity Amnesia and Paralysis in LLM Data Agents](/notes/data/2026-12-10-multiplicity-amnesia-and-paralysis-in-llm-data-agents.md) — Unassisted LLM data agents report noise in most null sessions; stratified statistics with a procedural prompt remove most of it.
 - [Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale](/notes/data/2026-12-09-ontology-driven-observability-building-an-end-to-end-knowled.md) — Observability investigations slow down because systems never agree on entities, so a shared, typed knowledge graph makes root cause analysis queryable.
 - [Large CSV imports in Datasette (Datasette Advent Day 1)](/notes/data/2026-12-03-large-csv-imports-in-datasette-datasette-advent-day-1.md) — Datasette 1.0a46 lets users import CSV or TSV files of any size in the browser, streamed and sent in batches.
 - [Incremental rewind with Spark Declarative Pipelines](/notes/data/2026-12-03-incremental-rewind-with-spark-declarative-pipelines.md) — Databricks argues that rewinding an entire declarative pipeline, tables and streaming state together, beats restoring tables and running ad hoc backfills.

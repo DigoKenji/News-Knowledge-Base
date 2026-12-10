@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-10](/digests/daily/2026-12-10.md) — Data theme day: building people who can use technology investment (MIT SMR Brasil), multiplicity amnesia and paralysis in LLM data agents (arXiv), Netflix's ghost-ads uplift measurement, plus Medium deep dives on Git's server-side successors for AI agents and MCP 2.0. 5 notes, 5 draft concepts
 - [2026-12-09](/digests/daily/2026-12-09.md) — Backend & systems theme day: five capabilities for AI maturity (MIT SMR Brasil), Databricks fair adaptive admission control, Kafka consumers on MSK and Lambda, plus Medium deep dives on Netflix's ontology-driven observability and Google's SDLC guide on vibe coding. 5 notes, 5 draft concepts
 - [2026-12-08](/digests/daily/2026-12-08.md) — AI/ML theme day: AWS Local Zones as a PII firewall for generative AI, distributional guarantees and sealed decision manifests for probabilistic AI, hallucination severity in LLM summaries. 3 notes, 3 draft concepts
 - [2026-12-06](/digests/daily/2026-12-06.md) — Software engineering theme day: AI sovereignty decided layer by layer, scoring AI test automation beyond pass rate, how Ramp builds with AI. 3 notes, 0 draft concepts

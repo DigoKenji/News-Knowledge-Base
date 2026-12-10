@@ -112,3 +112,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - AI governance — first seen in [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md)
 - AI maturity — first seen in [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md)
 - return on investment (ROI) — first seen in [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md)
+- quant professional — first seen in [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md)
+- ambidextrous professional — first seen in [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md)
+- knowledge reuse — first seen in [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md)
