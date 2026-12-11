@@ -10,6 +10,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md) — core · **rascunho**
 - [Modelos de serviço (IaaS, PaaS, SaaS)](/pt-br/concepts/cloud-infra/cloud-service-models.md) — core · **rascunho**
 - [Well-Architected Framework](/pt-br/concepts/cloud-infra/well-architected.md)
+- [Bare metal](/pt-br/concepts/cloud-infra/bare-metal.md) — **rascunho**
 - ↗ [Modelo de responsabilidade compartilhada](/pt-br/concepts/security/shared-responsibility-model.md) — origem: Cibersegurança
 
 ## Contêineres e orquestração
@@ -21,6 +22,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 ## Automação de infraestrutura
 
 - [Infraestrutura como código](/pt-br/concepts/cloud-infra/infrastructure-as-code.md) — core · **rascunho**
+- [Política como código](/pt-br/concepts/cloud-infra/policy-as-code.md) — **rascunho**
 - ↗ [DevOps](/pt-br/concepts/software-engineering/devops.md) — origem: Práticas de Engenharia de Software
 
 ## Observabilidade e SRE

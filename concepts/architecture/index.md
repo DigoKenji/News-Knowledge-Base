@@ -35,3 +35,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 - [Architecture diagrams and diagram-driven design](/concepts/architecture/architecture-diagrams.md) — **draft**
 - [ATAM tradeoff analysis](/concepts/architecture/atam.md)
 - [The architect elevator (the architect's role)](/concepts/architecture/architect-elevator.md) — **draft**
+- [Architecture as code](/concepts/architecture/architecture-as-code.md) — **draft**
+
+## Architecture governance
+
+- ↗ [Policy as code](/concepts/cloud-infra/policy-as-code.md) — home: Cloud & Infrastructure

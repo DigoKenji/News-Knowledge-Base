@@ -10,6 +10,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/cloud
 - [Serverless](/concepts/cloud-infra/serverless.md) — core · **draft**
 - [Service models (IaaS, PaaS, SaaS)](/concepts/cloud-infra/cloud-service-models.md) — core · **draft**
 - [Well-Architected Framework](/concepts/cloud-infra/well-architected.md)
+- [Bare metal](/concepts/cloud-infra/bare-metal.md) — **draft**
 - ↗ [Shared responsibility model](/concepts/security/shared-responsibility-model.md) — home: Cybersecurity
 
 ## Containers and orchestration
@@ -21,6 +22,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/cloud
 ## Infrastructure automation
 
 - [Infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md) — core · **draft**
+- [Policy as code](/concepts/cloud-infra/policy-as-code.md) — **draft**
 - ↗ [DevOps](/concepts/software-engineering/devops.md) — home: Software Engineering Practice
 
 ## Observability and SRE

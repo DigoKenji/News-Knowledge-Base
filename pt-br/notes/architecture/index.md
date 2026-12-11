@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [Arquitetura como código para a era da IA agêntica: lições do FINOS CALM](/pt-br/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md) — Diagramas de arquitetura ficam desatualizados, então o CALM trata a arquitetura como JSON validado no CI, permitindo que agentes de código e revisores verifiquem mudanças contra controles.
 - [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/pt-br/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md) — O investimento em tecnologia só dá retorno quando as empresas desenvolvem pessoas capazes de conectar ferramentas, dados e modelos a decisões de negócio reais.
 - [Cinco capacidades para sua empresa amadurecer em IA](/pt-br/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md) — Mostra que a maturidade em IA exige cinco capacidades interligadas, da estratégia e governança a dados, infraestrutura e valor mensurado, e não apenas a adoção de ferramentas.
 - [O Istanbul Bridge Pattern: Local Zones da AWS como firewall de PII para IA generativa](/pt-br/notes/architecture/2026-12-08-the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewal.md) — Dados regulados podem usar modelos do Bedrock se a PII for detectada e tokenizada primeiro dentro de uma Local Zone no país.

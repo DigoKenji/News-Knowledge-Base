@@ -1,5 +1,7 @@
 # Notes — Cloud & Infrastructure
 
+- [Building a bare-metal cloud provider with 48 people: Railway](/notes/cloud-infra/2026-12-11-building-a-bare-metal-cloud-provider-with-48-people-railway.md) — A team of 48 built a bare-metal cloud because, by the founder's math, each server pays back in about 2.5 months.
+- [How much water and electricity does AI use?](/notes/cloud-infra/2026-12-11-how-much-water-and-electricity-does-ai-use.md) — Measured per query, ChatGPT and Codex use small amounts of water and electricity, but figures vary widely by query, scope and site.
 - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](/notes/cloud-infra/2026-12-04-usc-aihub-design-and-empirical-characterization-of-shared-ge.md) — Four H100s can serve a university's shared AI for chat, APIs and RAG, but agents cost far more time and first-token latency rises with concurrency.
 - [Vercel CDN adds cache bypass rules for frameworks](/notes/cloud-infra/2026-12-04-vercel-cdn-adds-cache-bypass-rules-for-frameworks.md) — Vercel lets frameworks emit declarative cache-bypass rules, and Next.js uses them to bypass only when bot-facing metadata is missing.
 - [AWS Lambda Doubles Its Timeout to 30 Minutes after Eight Years at 15](/notes/cloud-infra/2026-11-27-aws-lambda-doubles-its-timeout-to-30-minutes-after-eight-yea.md) — AWS doubled Lambda's timeout to 30 minutes, but queues, streams and concurrency limits must be checked before the new value is safe.

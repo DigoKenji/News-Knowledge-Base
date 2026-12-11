@@ -35,3 +35,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Diagramas de arquitetura e design guiado por diagramas](/pt-br/concepts/architecture/architecture-diagrams.md) — **rascunho**
 - [Análise de trade-offs ATAM](/pt-br/concepts/architecture/atam.md)
 - [O elevador do arquiteto (o papel do arquiteto)](/pt-br/concepts/architecture/architect-elevator.md) — **rascunho**
+- [Arquitetura como código](/pt-br/concepts/architecture/architecture-as-code.md) — **rascunho**
+
+## Governança de arquitetura
+
+- ↗ [Política como código](/pt-br/concepts/cloud-infra/policy-as-code.md) — origem: Nuvem e Infraestrutura

@@ -115,3 +115,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - quant professional — first seen in [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md)
 - ambidextrous professional — first seen in [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md)
 - knowledge reuse — first seen in [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md)
+- architecture governance — first seen in [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md)
+- architecture as code — first seen in [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md)
+- security control — first seen in [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md)
