@@ -20,6 +20,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [OAuth 2.0](/pt-br/concepts/security/oauth2.md)
 - [OpenID Connect](/pt-br/concepts/security/oidc.md)
 - [Arquitetura zero-trust](/pt-br/concepts/security/zero-trust-architecture.md)
+- [Identidade de agente](/pt-br/concepts/security/agent-identity.md) — **rascunho**
 
 ## Segurança de aplicações e software
 
@@ -39,6 +40,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Execução em Sandbox](/pt-br/concepts/security/sandboxed-execution.md)
 - [Marca d'água textual](/pt-br/concepts/security/text-watermarking.md) — **draft**
 - [Inferência de pertencimento](/pt-br/concepts/security/membership-inference.md) — **rascunho**
+- [Guarda de chamadas de ferramenta](/pt-br/concepts/security/tool-call-guard.md) — **rascunho**
 - ↗ [Raciocínio automatizado](/pt-br/concepts/software-engineering/automated-reasoning.md) — origem: Práticas de Engenharia de Software
 
 ## Segurança em nuvem

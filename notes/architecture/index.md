@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [What an early digital platform can still teach enterprise architects about transformation](/notes/architecture/2026-12-12-what-an-early-digital-platform-can-still-teach-enterprise-ar.md) — Voluntary partner networks need a standard interface, local operational control, routine guidance and low-cost entry; the evidence shows only design intent.
 - [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md) — Architecture diagrams rot, so CALM treats architecture as JSON validated in CI, letting coding agents and reviewers check changes against controls.
 - [O investimento em tecnologia precisa encontrar quem saiba usá-lo](/notes/architecture/2026-12-10-o-investimento-em-tecnologia-precisa-encontrar-quem-saiba-us.md) — Technology investment only pays off when companies develop people who can connect tools, data and models to real business decisions.
 - [Cinco capacidades para sua empresa amadurecer em IA](/notes/architecture/2026-12-09-cinco-capacidades-para-sua-empresa-amadurecer-em-ia.md) — Shows that AI maturity needs five interlocking capabilities, from strategy and governance to data, infrastructure and measured value, not just tool adoption.

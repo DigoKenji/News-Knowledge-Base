@@ -20,6 +20,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [OAuth 2.0](/concepts/security/oauth2.md)
 - [OpenID Connect](/concepts/security/oidc.md)
 - [Zero-trust architecture](/concepts/security/zero-trust-architecture.md)
+- [Agent identity](/concepts/security/agent-identity.md) — **draft**
 
 ## Application and software security
 
@@ -39,6 +40,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Sandboxed Execution](/concepts/security/sandboxed-execution.md)
 - [Text watermarking](/concepts/security/text-watermarking.md) — **draft**
 - [Membership inference](/concepts/security/membership-inference.md) — **draft**
+- [Tool-call guard](/concepts/security/tool-call-guard.md) — **draft**
 - ↗ [Automated reasoning](/concepts/software-engineering/automated-reasoning.md) — home: Software Engineering Practice
 
 ## Cloud security

@@ -2,6 +2,10 @@
 
 Grouped by subdomain, following the taxonomy on the [domain page](/domains/architecture.md) (SWEBOK v4 (Software Architecture knowledge area) and TOGAF 9.2 (enterprise architecture domains and scopes)). **core** marks core vocabulary; ↗ marks a concept whose home is another theme.
 
+## Business architecture
+
+- [Platform ecosystem](/concepts/architecture/platform-ecosystem.md) — **draft**
+
 ## Data architecture
 
 - ↗ [Data governance and data quality](/concepts/data/data-governance-quality.md) — home: Data & Data Science

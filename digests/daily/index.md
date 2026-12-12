@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-12](/digests/daily/2026-12-12.md) — Security theme day: lessons from an early digital platform for enterprise architects (Architecture & Governance), why AI agent permission models fail (CIO.com), decision models as tool-call guards for agents (Latent Space). 3 notes, 4 draft concepts
 - [2026-12-11](/digests/daily/2026-12-11.md) — Cloud & infrastructure theme day: architecture as code with FINOS CALM (InfoQ), AI's water and electricity use per query (OpenAI), Railway's bare-metal cloud built by 48 people (Pragmatic Engineer). 3 notes, 3 draft concepts
 - [2026-12-10](/digests/daily/2026-12-10.md) — Data theme day: building people who can use technology investment (MIT SMR Brasil), multiplicity amnesia and paralysis in LLM data agents (arXiv), Netflix's ghost-ads uplift measurement, plus Medium deep dives on Git's server-side successors for AI agents and MCP 2.0. 5 notes, 5 draft concepts
 - [2026-12-09](/digests/daily/2026-12-09.md) — Backend & systems theme day: five capabilities for AI maturity (MIT SMR Brasil), Databricks fair adaptive admission control, Kafka consumers on MSK and Lambda, plus Medium deep dives on Netflix's ontology-driven observability and Google's SDLC guide on vibe coding. 5 notes, 5 draft concepts

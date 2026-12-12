@@ -2,6 +2,10 @@
 
 Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/domains/architecture.md). **core** marca o vocabulário central; ↗ marca um conceito cuja origem é outro tema.
 
+## Arquitetura de negócios
+
+- [Ecossistema de plataforma](/pt-br/concepts/architecture/platform-ecosystem.md) — **rascunho**
+
 ## Arquitetura de dados
 
 - ↗ [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md) — origem: Dados e Ciência de Dados

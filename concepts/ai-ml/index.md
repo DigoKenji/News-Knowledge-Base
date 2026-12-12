@@ -83,6 +83,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - ↗ [Sandboxed Execution](/concepts/security/sandboxed-execution.md) — home: Cybersecurity
 - [Turn detection](/concepts/ai-ml/turn-detection.md) — **draft**
 - [LLM wiki](/concepts/ai-ml/llm-wiki.md) — **draft**
+- ↗ [Agent identity](/concepts/security/agent-identity.md) — home: Cybersecurity
+- ↗ [Tool-call guard](/concepts/security/tool-call-guard.md) — home: Cybersecurity
 
 ## Evaluation
 
@@ -94,6 +96,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Answer coverage](/concepts/ai-ml/answer-coverage.md) — **draft**
 - [Abstention](/concepts/ai-ml/abstention.md) — **draft**
 - [Distributional guarantee](/concepts/ai-ml/distributional-guarantee.md) — **draft**
+- [Decision threshold](/concepts/ai-ml/decision-threshold.md) — **draft**
 - ↗ [Inter-annotator agreement](/concepts/data/inter-annotator-agreement.md) — home: Data & Data Science
 
 ## MLOps

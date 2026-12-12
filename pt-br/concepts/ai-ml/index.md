@@ -83,6 +83,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Execução em Sandbox](/pt-br/concepts/security/sandboxed-execution.md) — origem: Cibersegurança
 - [Detecção de turno](/pt-br/concepts/ai-ml/turn-detection.md) — **rascunho**
 - [Wiki de LLM](/pt-br/concepts/ai-ml/llm-wiki.md) — **rascunho**
+- ↗ [Identidade de agente](/pt-br/concepts/security/agent-identity.md) — origem: Cibersegurança
+- ↗ [Guarda de chamadas de ferramenta](/pt-br/concepts/security/tool-call-guard.md) — origem: Cibersegurança
 
 ## Avaliação
 
@@ -94,6 +96,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Cobertura de respostas](/pt-br/concepts/ai-ml/answer-coverage.md) — **rascunho**
 - [Abstenção](/pt-br/concepts/ai-ml/abstention.md) — **rascunho**
 - [Garantia distribucional](/pt-br/concepts/ai-ml/distributional-guarantee.md) — **rascunho**
+- [Limiar de decisão](/pt-br/concepts/ai-ml/decision-threshold.md) — **rascunho**
 - ↗ [Concordância entre anotadores](/pt-br/concepts/data/inter-annotator-agreement.md) — origem: Dados e Ciência de Dados
 
 ## MLOps

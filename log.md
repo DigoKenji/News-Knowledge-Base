@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-12
+- **Creation:** Daily run (theme day: security): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine on what an early digital platform for a beauty-service network teaches enterprise architects; 2 security theme picks: CIO.com on AI agent permission models rebuilt twice, and Latent Space comparing decision models that guard agent tool calls), 4 draft concepts (platform-ecosystem, agent-identity, tool-call-guard, decision-threshold), 3 foundation candidates, digest /digests/daily/2026-12-12.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (course listicle score 1, GPT-6 Astra hype headline score 2); PC queue at 5, no refill (cursor stays 20). 294 candidates in the lookback; no broken sources (Google DeepMind RSS parses again).
+
 ## 2026-12-11
 - **Creation:** Daily run (theme day: cloud-infra): 3 notes (1 architecture-lane pick: InfoQ on architecture as code with FINOS CALM; 2 cloud-infra theme picks: OpenAI on measured water and electricity per ChatGPT/Codex query, and The Pragmatic Engineer on Railway building a bare-metal cloud with 48 people), 3 draft concepts (architecture-as-code, policy-as-code, bare-metal), 3 foundation candidates, digest /digests/daily/2026-12-11.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (course listicle score 2, GPT-6 Astra hype headline score 1); the Thursday PC run fetched nothing (5 rows still Queued for PC), no refill (cursor stays 20). 289 candidates in the lookback; Google DeepMind RSS not well-formed today.
 

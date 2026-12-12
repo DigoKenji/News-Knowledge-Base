@@ -118,3 +118,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - architecture governance — first seen in [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md)
 - architecture as code — first seen in [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md)
 - security control — first seen in [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md)
+- platform ecosystem — first seen in [What an early digital platform can still teach enterprise architects about transformation](/notes/architecture/2026-12-12-what-an-early-digital-platform-can-still-teach-enterprise-ar.md)
+- service ecosystem — first seen in [What an early digital platform can still teach enterprise architects about transformation](/notes/architecture/2026-12-12-what-an-early-digital-platform-can-still-teach-enterprise-ar.md)
+- enabling governance — first seen in [What an early digital platform can still teach enterprise architects about transformation](/notes/architecture/2026-12-12-what-an-early-digital-platform-can-still-teach-enterprise-ar.md)
