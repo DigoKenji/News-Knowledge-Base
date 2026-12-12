@@ -32,7 +32,7 @@ B: A nota chama de guarda de chamadas de ferramenta: uma checagem em tempo de ex
 
 A: Por onde o atacante entra?
 
-B: Pelos resultados das ferramentas. Isso é injeção indireta de prompt: instruções escondidas num conteúdo que o agente lê, e que o modelo segue como se o usuário tivesse escrito. A autora descreve como enfiar texto no passo dois.
+B: Pelos resultados das ferramentas. Isso é injeção indireta de prompt: instruções escondidas num conteúdo que o agente lê, e que o modelo segue como se o usuário tivesse escrito. O texto descreve como enfiar texto no passo dois.
 
 A: E o que diferencia um modelo de decisão de um modelo de chat?
 
