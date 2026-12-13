@@ -10,6 +10,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Engenharia de software](/pt-br/concepts/software-engineering/software-engineering.md) — core · **rascunho**
 - ↗ [Atributos de qualidade e trade-offs](/pt-br/concepts/architecture/quality-attributes.md) — origem: Arquitetura
 - ↗ [Desenvolvimento seguro de software (SSDLC)](/pt-br/concepts/security/secure-software-development.md) — origem: Cibersegurança
+- [Fábrica de software](/pt-br/concepts/software-engineering/software-factory.md) — **rascunho**
 
 ## Design e manutenção
 
@@ -26,6 +27,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Raciocínio automatizado](/pt-br/concepts/software-engineering/automated-reasoning.md) — **rascunho**
 - ↗ [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md) — origem: Engenharia de Backend e Sistemas
 - ↗ [Teste de simulação determinística](/pt-br/concepts/backend-systems/deterministic-simulation-testing.md) — origem: Engenharia de Backend e Sistemas
+- [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md) — **rascunho**
 
 ## Entrega e operação
 

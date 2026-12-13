@@ -1,5 +1,7 @@
 # Notes — Software Engineering Practice
 
+- [When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing](/notes/software-engineering/2026-12-13-when-the-fix-becomes-the-failure-part-1-aging-systems-ai-gen.md) — Change velocity outrunning verification capacity is the central systems risk, more than aging systems alone.
+- [What’s a “software factory” anyway?](/notes/software-engineering/2026-12-13-whats-a-software-factory-anyway.md) — The author argues the 2026 'software factory' wave is mostly better developer tooling, after a long history of failed factories.
 - [Who knew Git would one day be replaced](/notes/software-engineering/2026-12-10-who-knew-git-would-one-day-be-replaced.md) — Git's distributed design assumed human pace; AI agents at scale need heavy state moved to servers, with clients fetching on demand.
 - [Google’s New SDLC Guide Reveals Why Vibe Coding Isn’t Enough for Real AI Engineering](/notes/software-engineering/2026-12-09-googles-new-sdlc-guide-reveals-why-vibe-coding-isnt-enough-f.md) — Vibe coding and agentic engineering use the same AI; verification and structure decide whether generated software is reliable.
 - [How Ramp builds with AI](/notes/software-engineering/2026-12-06-how-ramp-builds-with-ai.md) — Ramp runs AI as an economic engineering system, routing models and capacity for cost while agents and humans share code review and accountability.

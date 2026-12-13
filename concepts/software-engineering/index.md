@@ -10,6 +10,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Software engineering](/concepts/software-engineering/software-engineering.md) — core · **draft**
 - ↗ [Quality attributes and trade-offs](/concepts/architecture/quality-attributes.md) — home: Architecture
 - ↗ [Secure software development (SSDLC)](/concepts/security/secure-software-development.md) — home: Cybersecurity
+- [Software factory](/concepts/software-engineering/software-factory.md) — **draft**
 
 ## Design and maintenance
 
@@ -26,6 +27,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Automated reasoning](/concepts/software-engineering/automated-reasoning.md) — **draft**
 - ↗ [Chaos engineering](/concepts/backend-systems/chaos-engineering.md) — home: Backend & Systems Engineering
 - ↗ [Deterministic simulation testing](/concepts/backend-systems/deterministic-simulation-testing.md) — home: Backend & Systems Engineering
+- [Latent defect](/concepts/software-engineering/latent-defect.md) — **draft**
 
 ## Delivery and operations
 

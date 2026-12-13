@@ -2,6 +2,10 @@
 
 Grouped by subdomain, following the taxonomy on the [domain page](/domains/architecture.md) (SWEBOK v4 (Software Architecture knowledge area) and TOGAF 9.2 (enterprise architecture domains and scopes)). **core** marks core vocabulary; ↗ marks a concept whose home is another theme.
 
+## Enterprise architecture
+
+- [Application portfolio](/concepts/architecture/application-portfolio.md) — **draft**
+
 ## Business architecture
 
 - [Platform ecosystem](/concepts/architecture/platform-ecosystem.md) — **draft**

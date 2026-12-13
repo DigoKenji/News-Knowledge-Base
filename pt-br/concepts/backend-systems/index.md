@@ -31,6 +31,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Load shedding](/pt-br/concepts/backend-systems/load-shedding.md) — **rascunho**
 - ↗ [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md) — origem: Nuvem e Infraestrutura
 - ↗ [Orçamento de erros de SLO](/pt-br/concepts/cloud-infra/slo-error-budget.md) — origem: Nuvem e Infraestrutura
+- ↗ [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md) — origem: Práticas de Engenharia de Software
 
 ## Desempenho e escalabilidade
 

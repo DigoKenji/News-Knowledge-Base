@@ -85,6 +85,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [LLM wiki](/concepts/ai-ml/llm-wiki.md) — **draft**
 - ↗ [Agent identity](/concepts/security/agent-identity.md) — home: Cybersecurity
 - ↗ [Tool-call guard](/concepts/security/tool-call-guard.md) — home: Cybersecurity
+- [Ralph loop](/concepts/ai-ml/ralph-loop.md) — **draft**
 
 ## Evaluation
 

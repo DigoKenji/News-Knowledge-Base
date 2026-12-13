@@ -2,6 +2,10 @@
 
 Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/domains/architecture.md). **core** marca o vocabulário central; ↗ marca um conceito cuja origem é outro tema.
 
+## Arquitetura corporativa
+
+- [Portfólio de aplicações](/pt-br/concepts/architecture/application-portfolio.md) — **rascunho**
+
 ## Arquitetura de negócios
 
 - [Ecossistema de plataforma](/pt-br/concepts/architecture/platform-ecosystem.md) — **rascunho**

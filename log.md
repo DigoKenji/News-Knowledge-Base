@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-13
+- **Creation:** Daily run (theme day: software-engineering): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine, a book extract by Lisa Woodall on how legacy IT complexity takes root beyond the architecture diagram; 2 software-engineering theme picks: The Pragmatic Engineer on what a "software factory" is (paywalled preview, `complete: no`), and CIO.com (Howard Rubin) on aging systems, AI-generated code and the forgotten discipline of software testing), 4 draft concepts (application-portfolio, software-factory, ralph-loop, latent-defect), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-13.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (course listicle and GPT-6 Astra headline, both score 1); PC queue at 5, no refill (cursor stays 20). 278 candidates in the lookback; no broken sources.
+
 ## 2026-12-12
 - **Creation:** Daily run (theme day: security): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine on what an early digital platform for a beauty-service network teaches enterprise architects; 2 security theme picks: CIO.com on AI agent permission models rebuilt twice, and Latent Space comparing decision models that guard agent tool calls), 4 draft concepts (platform-ecosystem, agent-identity, tool-call-guard, decision-threshold), 3 foundation candidates, digest /digests/daily/2026-12-12.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (course listicle score 1, GPT-6 Astra hype headline score 2); PC queue at 5, no refill (cursor stays 20). 294 candidates in the lookback; no broken sources (Google DeepMind RSS parses again).
 

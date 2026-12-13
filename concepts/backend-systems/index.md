@@ -31,6 +31,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - [Load shedding](/concepts/backend-systems/load-shedding.md) — **draft**
 - ↗ [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md) — home: Cloud & Infrastructure
 - ↗ [SLO error budget](/concepts/cloud-infra/slo-error-budget.md) — home: Cloud & Infrastructure
+- ↗ [Latent defect](/concepts/software-engineering/latent-defect.md) — home: Software Engineering Practice
 
 ## Performance and scalability
 
