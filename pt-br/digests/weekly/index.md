@@ -1,5 +1,6 @@
 # Resumos semanais
 
+- [2026-W50](/pt-br/digests/weekly/2026-W50.md) — 7–13 dez: componentes probabilísticos dentro de limites determinísticos, verificação como gargalo, arquitetura como modelo que máquinas conseguem ler. 22 notas
 - [2026-W49](/pt-br/digests/weekly/2026-W49.md) — 30 nov–6 dez: controle aplicado fora do modelo, significado e memória compartilhados para agentes, resultados verdes verificados contra evidências. 22 notas
 - [2026-W48](/pt-br/digests/weekly/2026-W48.md) — 23–29 nov: limites de agentes em produção aplicados em código, conhecimento autoritativo para agentes, verificar o verificador. 35 notas
 - [2026-W47](/pt-br/digests/weekly/2026-W47.md) — 16–22 nov: decisões tipadas e baratas na frente de LLMs, regras em código de harness, modernização orientada a capacidades. 97 notas
