@@ -8,7 +8,7 @@ description: How this OKF bundle is organized.
 
 This repo is an **[Open Knowledge Format](https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf) v0.2 bundle**. Start at [`index.md`](index.md); changes are in [`log.md`](log.md).
 
-Kenji's study knowledge base and the source of truth for Project_News. The agents in [`News-Automation`](https://github.com/DigoKenji/News-Automation) fill it; Kenji reviews it. It holds no code.
+Kenji's study knowledge base and the source of truth for Project_News. The agents in [`News-Automation`](https://github.com/DigoKenji/News-Automation) fill it; Kenji reviews it. It holds no code, except `.github/`: one workflow that turns the Portuguese audio scripts into MP3s with Gemini and attaches them to the monthly `audio-YYYY-MM` pre-release, where Hermes downloads them (its narrator is a copy of News-Automation's).
 
 | Path | What |
 |---|---|

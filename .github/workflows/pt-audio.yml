@@ -1,0 +1,55 @@
+# Portuguese audio with Gemini (News-Automation ADR-0014, amendment 6).
+# The Gemini key lives only here, as the GEMINI_API_KEY Actions secret. Hermes never sees it: it downloads the MP3s
+# from the monthly pre-release "audio-YYYY-MM" and sends them. .github/narrator/narrate.py is a copy of
+# News-Automation's hermes/skills/okf-narrator/scripts/narrate.py and must stay identical to it.
+name: Áudio em português (Gemini)
+
+on:
+  push:
+    branches: [main]
+    paths: ["pt-br/audio/**"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Dia dos roteiros (AAAA-MM-DD). Vazio: hoje e ontem"
+        required: false
+        default: ""
+      force:
+        description: "Refazer os MP3 que já existem"
+        type: boolean
+        default: false
+      batch:
+        description: "Usar o lote (metade do preço, pode levar horas). Desligado: resposta em minutos, preço cheio"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write  # create the pre-release and attach the MP3s
+
+concurrency:
+  group: pt-audio
+  cancel-in-progress: false
+
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg and edge-tts
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          python3 -m pip install --quiet edge-tts
+      - name: Make the Portuguese MP3s and attach them to the release
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_FORCE: ${{ inputs.force }}
+          INPUT_BATCH: ${{ inputs.batch }}
+        run: |
+          args=(--okf . --publish-release)
+          if [ -n "${INPUT_DATE:-}" ]; then args+=(--date "$INPUT_DATE"); fi
+          if [ "${INPUT_FORCE:-false}" = "true" ]; then args+=(--force); fi
+          if [ "${INPUT_BATCH:-true}" = "false" ]; then export NARRATOR_GEMINI_BATCH=no; fi
+          python3 .github/narrator/narrate.py "${args[@]}"
