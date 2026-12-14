@@ -21,6 +21,7 @@ domain: backend-systems
 concepts:
 - control-plane
 - caching
+- consensus
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -67,7 +68,7 @@ LinkedIn's deployment uses a five-node Raft-based control plane spread across av
 
 ### Raft-based control plane
 The control plane holds the metadata that tells reducers where their data is, so losing it would stall jobs. A Raft-based design keeps that metadata replicated across several nodes and elects one leader to coordinate changes. The five nodes here are spread across availability zones, so a single zone failure does not remove the quorum. Apache Ratis is the library that supplies the replication, election and failover behavior.
-> 🔎 Added context: Raft is a consensus algorithm that keeps a replicated log across several nodes and elects one leader to order writes. Apache Ratis is an open-source Java implementation of Raft.
+> 🔎 Added context: Raft is a [consensus](/concepts/backend-systems/consensus.md) algorithm that keeps a replicated log across several nodes and elects one leader to order writes. Apache Ratis is an open-source Java implementation of Raft.
 
 ### Network-aware replication and host health
 Network-aware replication places copies of shuffle data with the network topology in mind. Integration with the host health platform lets Celeborn avoid workers that are about to go down for maintenance or that are degraded. The article describes this as a way to protect jobs during infrastructure disruptions, which is where the 20-fold reduction in task failures comes from.
@@ -121,3 +122,4 @@ A unified computation uses one code path for both nearline (recent) and historic
 ## 🔗 Concepts
 - [Control plane](/concepts/cloud-infra/control-plane.md)
 - [Caching](/concepts/backend-systems/caching.md)
+- [Consensus](/concepts/backend-systems/consensus.md)

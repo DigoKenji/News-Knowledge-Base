@@ -58,6 +58,7 @@ concepts:
 - quality-attributes
 - data-governance-quality
 - pseudonymization
+- reverse-proxy
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -118,7 +119,7 @@ Networking note: the Local Zone has no NAT Gateway, so the private subnet uses a
 ### Application Load Balancer and the in-zone edge
 An ALB is a Layer 7 load balancer that routes HTTP requests to backend targets. Here it is the one door into the system, and it terminates TLS so the encrypted session ends in Türkiye. The author's choice matters because it sets where client traffic is decrypted, not just how it is routed.
 
-> ❌ **Anti-pattern — CloudFront in front of the ALB:** a global edge service placed in front of the Local Zone ALB. **Why people do it:** it is the default way to add caching, DDoS absorption and a global front door. **Consequence:** an edge location can sit outside Türkiye and terminate TLS there, so client data leaves the country before it reaches the zone. **Fix:** keep the ALB as the only entry point and, for extra protection, add a reverse proxy or WAF appliance inside the Local Zone.
+> ❌ **Anti-pattern — CloudFront in front of the ALB:** a global edge service placed in front of the Local Zone ALB. **Why people do it:** it is the default way to add caching, DDoS absorption and a global front door. **Consequence:** an edge location can sit outside Türkiye and terminate TLS there, so client data leaves the country before it reaches the zone. **Fix:** keep the ALB as the only entry point and, for extra protection, add a [reverse proxy](/concepts/backend-systems/reverse-proxy.md) or WAF appliance inside the Local Zone.
 
 ### OpenID Connect and M2M tokens
 OIDC is an identity layer over OAuth 2.0 that lets an application verify who the user is through a signed ID token. The same identity provider issues short-lived M2M tokens so one service can call another without a stored secret. The article stresses that every detection service checks the token and its scope on each call.
@@ -379,3 +380,4 @@ This is your interpretation, not the author's. Where residency rules meet manage
 - [Quality attributes and trade-offs](/concepts/architecture/quality-attributes.md)
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Pseudonymization](/concepts/security/pseudonymization.md)
+- [Reverse Proxy](/concepts/backend-systems/reverse-proxy.md)

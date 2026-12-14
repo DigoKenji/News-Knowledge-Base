@@ -29,6 +29,7 @@ concepts:
 - speculative-decoding
 - fine-tuning
 - caching
+- bare-metal
 selected_by: discovery
 content: open
 complete: 'no'
@@ -220,3 +221,4 @@ Sua interpretação, não a do autor: o caminho de três etapas do artigo se enc
 - [Decodificação especulativa](/pt-br/concepts/ai-ml/speculative-decoding.md)
 - [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Bare metal](/pt-br/concepts/cloud-infra/bare-metal.md)

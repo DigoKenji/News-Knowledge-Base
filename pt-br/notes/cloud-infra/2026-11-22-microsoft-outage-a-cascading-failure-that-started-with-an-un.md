@@ -28,6 +28,7 @@ concepts:
 - cascading-failure
 - chaos-engineering
 - scalability
+- latent-defect
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -138,3 +139,4 @@ Esta é a sua interpretação, não a do autor. No trabalho de um arquiteto, as 
 - [Falha em cascata](/pt-br/concepts/backend-systems/cascading-failure.md)
 - [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md)
 - [Escalabilidade (vertical e horizontal)](/pt-br/concepts/backend-systems/scalability.md)
+- [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md)

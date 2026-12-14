@@ -33,6 +33,7 @@ concepts:
 - ai-gateway
 - blast-radius
 - encryption
+- agent-identity
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -366,3 +367,4 @@ Purnang Borah escreveu o artigo, e Rafał Gancarz consta como revisor. A página
 - [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
 - [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Identidade de agente](/pt-br/concepts/security/agent-identity.md)

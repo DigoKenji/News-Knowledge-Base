@@ -20,7 +20,8 @@ source_type: blog
 published: '2026-11-17'
 domain: data
 subdomain: databases
-concepts: []
+concepts:
+- consensus
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -79,7 +80,7 @@ The compute layer runs standard Postgres and keeps hot pages in a local cache. I
 ### Safekeepers
 Safekeepers replicate the WAL. A transaction is committed once a quorum of safekeepers acknowledges its record. A Paxos-based protocol handles leader election and failover.
 
-> 🔎 Added context: Paxos is a consensus protocol that lets a group of nodes agree on one value even when some nodes fail. WAL is the write-ahead log, the ordered record of changes that Postgres writes before applying them.
+> 🔎 Added context: Paxos is a [consensus](/concepts/backend-systems/consensus.md) protocol that lets a group of nodes agree on one value even when some nodes fail. WAL is the write-ahead log, the ordered record of changes that Postgres writes before applying them.
 
 ### Pageservers
 Pageservers turn WAL into pages. They build an LSM tree on local NVMe and persist materialized history to object storage asynchronously.
@@ -168,3 +169,4 @@ This is your interpretation, not the author's. For an architect deciding whether
 - Write-ahead logging in PostgreSQL — the background for WAL records, LSNs and replay.
 - Log-structured merge trees — the write path behind pageserver storage.
 - Paxos and quorum commit — the consensus behind safekeeper failover.
+- [Consensus](/concepts/backend-systems/consensus.md)

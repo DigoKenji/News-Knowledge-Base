@@ -21,6 +21,7 @@ domain: backend-systems
 concepts:
 - control-plane
 - caching
+- consensus
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -123,3 +124,4 @@ Uma computação unificada usa um único caminho de código tanto para dados nea
 ## 🔗 Conceitos
 - [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Consenso](/pt-br/concepts/backend-systems/consensus.md)

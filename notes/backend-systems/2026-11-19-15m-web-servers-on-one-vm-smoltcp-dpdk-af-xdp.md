@@ -18,7 +18,8 @@ source: Hacker News (100+ pts)
 source_type: blog
 published: '2026-11-19'
 domain: backend-systems
-concepts: []
+concepts:
+- vibe-coding
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -33,7 +34,7 @@ The author opens with a joke: if every one of the 8 billion people had a web ser
 
 ## Web server
 
-The author chooses to learn from first principles "instead of vibe coding it all". He starts from the few syscalls behind a web server and writes them in C so that every call is explicit. He says any HTTP library ultimately comes down to these calls, with the caveat "well, yes, but actually no", meaning the simplification is only approximate.
+The author chooses to learn from first principles "instead of [vibe coding](/concepts/software-engineering/vibe-coding.md) it all". He starts from the few syscalls behind a web server and writes them in C so that every call is explicit. He says any HTTP library ultimately comes down to these calls, with the caveat "well, yes, but actually no", meaning the simplification is only approximate.
 
 > ❌ **Anti-pattern — vibe coding the infrastructure:** Generating networking code from prompts and running it without knowing what the calls do. **Why people do it:** The answers are fluent, and in the author's words it is "too easy to accept its answers without thinking critically". **Consequence:** Limits such as port exhaustion and out-of-memory errors appear only once the code runs at scale. **Fix:** Learn the few syscalls and test each assumption on the real system, as the article does.
 
@@ -409,3 +410,4 @@ The author's conclusion is that moving the network stack to userland gives full 
 - Userland Linux scheduler in Rust — the author's earlier piece on a specialised userland scheduler with minimal RAM per task (title only).
 - smoltcp, rust-dpdk-net and xsk-rs — the Rust TCP/IP stack and the DPDK and AF_XDP crates named in the article.
 - Miniweb, gVisor, Seastar, lwIP and F-Stack — the alternative network stacks and runtimes the author lists.
+- [Vibe coding](/concepts/software-engineering/vibe-coding.md)

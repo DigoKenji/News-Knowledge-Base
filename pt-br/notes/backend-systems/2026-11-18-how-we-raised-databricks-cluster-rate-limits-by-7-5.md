@@ -25,6 +25,7 @@ subdomain: system-design
 concepts:
 - retry-storm
 - adaptive-concurrency-limit
+- admission-control
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -242,3 +243,4 @@ Esta é a sua interpretação, não a do autor. Para um Staff Architect, a ideia
 
 ## Conceitos
 [Tempestade de retentativas](/pt-br/concepts/backend-systems/retry-storm.md) · [Limite de concorrência adaptativo](/pt-br/concepts/backend-systems/adaptive-concurrency-limit.md)
+- [Controle de admissão](/pt-br/concepts/backend-systems/admission-control.md)

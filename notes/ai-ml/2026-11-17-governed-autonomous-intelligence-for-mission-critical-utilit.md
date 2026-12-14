@@ -33,6 +33,7 @@ concepts:
 - ai-gateway
 - blast-radius
 - encryption
+- agent-identity
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -128,7 +129,7 @@ AgentCore Gateway is where each agent-tool request is allowed or denied. It work
 AgentCore Evaluations supports continuous and on-demand evaluation of agent behavior, used in the lifecycle controls described later.
 
 ### Equivalent Services on Other Platforms
-The pattern needs a managed agent runtime, a retrieval layer, and a policy-enforcing tool gateway that agents cannot bypass. On Microsoft Azure, Microsoft Foundry Agent Service provides the runtime, Microsoft Entra supplies agent identities, Azure AI Search handles retrieval, and Azure API Management serves as the tool gateway and [AI gateway](/concepts/ai-ml/ai-gateway.md) for model and MCP traffic. Some of these governance features are still in preview. On Google Cloud, the Gemini Enterprise Agent Platform provides Agent Runtime and Agent Identity, with Agent Gateway as the tool gateway, enforcing IAM access policies and Model Armor screening for prompt injection.
+The pattern needs a managed agent runtime, a retrieval layer, and a policy-enforcing tool gateway that agents cannot bypass. On Microsoft Azure, Microsoft Foundry Agent Service provides the runtime, Microsoft Entra supplies agent identities, Azure AI Search handles retrieval, and Azure API Management serves as the tool gateway and [AI gateway](/concepts/ai-ml/ai-gateway.md) for model and MCP traffic. Some of these governance features are still in preview. On Google Cloud, the Gemini Enterprise Agent Platform provides Agent Runtime and [Agent Identity](/concepts/security/agent-identity.md), with Agent Gateway as the tool gateway, enforcing IAM access policies and Model Armor screening for prompt injection.
 
 ### End-to-End Responsibilities
 The boundary that matters sits between the agentic layer and the tool gateway. Everything above it reasons, and nothing above it can act. The author's table of the governed pipeline:
@@ -364,3 +365,4 @@ Purnang Borah wrote the article, and Rafał Gancarz is listed as reviewer. The e
 - [AI gateway](/concepts/ai-ml/ai-gateway.md)
 - [Blast radius](/concepts/software-engineering/blast-radius.md)
 - [Encryption](/concepts/security/encryption.md)
+- [Agent identity](/concepts/security/agent-identity.md)

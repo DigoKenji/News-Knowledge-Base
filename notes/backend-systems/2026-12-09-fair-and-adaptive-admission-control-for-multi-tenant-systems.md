@@ -34,6 +34,8 @@ concepts:
 - availability-reliability
 - admission-control
 - load-shedding
+- ai-gateway
+- microservices
 selected_by: theme
 content: open
 complete: 'yes'
@@ -44,7 +46,7 @@ notion_url: https://app.notion.com/p/431baf74172d815ca47afcf3a2866576
 Shared multi-tenant services need a local, zero-configuration admission controller that adapts concurrency to each process's real-time health and enforces tenant fairness under overload, because predefined rate limits cannot see process health or the real cost of each request.
 
 ## 🧭 Why the author wrote it
-Databricks runs hundreds of microservices for thousands of tenants on shared infrastructure, so one tenant's traffic surge or resource-intensive operation can degrade service for everyone else. Distributed rate limiting already provides the first line of defense, and the article argues a second, in-process layer is needed. If that layer works, non-offending tenants keep high availability and low latency during an overload.
+Databricks runs hundreds of [microservices](/concepts/architecture/microservices.md) for thousands of tenants on shared infrastructure, so one tenant's traffic surge or resource-intensive operation can degrade service for everyone else. Distributed rate limiting already provides the first line of defense, and the article argues a second, in-process layer is needed. If that layer works, non-offending tenants keep high availability and low latency during an overload.
 
 ## The isolation problem in shared infrastructure
 This opening section frames the stakes, names distributed rate limiting as the existing baseline, and introduces Adaptive Admission Control (AAC) as its complement. The authors call tenant isolation "a fundamental engineering challenge" for the platform.
@@ -56,7 +58,7 @@ Tenant isolation means that one customer's load does not degrade the service tha
 Distributed rate limiting caps how much traffic a caller may send, with the counting shared across many machines. The article describes it as "an essential first line of defense" that protects both ingress and service-to-service traffic and establishes baseline tenant isolation. Its limit, according to the authors, is that predefined rate limits "cannot respond directly to real-time process health or fully account for requests with substantially different execution costs and resource requirements." Even when every tenant stays inside its rate limit, a spike from one tenant or a degraded replica can still overload a server. That is why the article treats it as necessary but not sufficient.
 
 ### Adaptive Admission Control (AAC)
-AAC is the article's second layer: a safeguard that runs inside each process and decides how much work that process should accept right now. The authors describe it as "a zero-configuration safeguard that monitors process health, dynamically adjusts local concurrency, and preserves tenant fairness under overload." It is integrated into the unified RPC framework and is on by default for JVM services, including those powering Model Serving, AI Gateway and Genie. The team has also extended it to Rust, Go and Python services, such as those powering AI Functions.
+AAC is the article's second layer: a safeguard that runs inside each process and decides how much work that process should accept right now. The authors describe it as "a zero-configuration safeguard that monitors process health, dynamically adjusts local concurrency, and preserves tenant fairness under overload." It is integrated into the unified RPC framework and is on by default for JVM services, including those powering Model Serving, [AI Gateway](/concepts/ai-ml/ai-gateway.md) and Genie. The team has also extended it to Rust, Go and Python services, such as those powering AI Functions.
 
 ## Why shared-platform overload happens
 The article lists the workloads this platform carries: SQL analytics, streaming pipelines, batch processing, and AI model training and inference. All of them run on a large multi-tenant platform where many services and infrastructure components are shared across customers. This section explains why overload is hard to contain in that setting.
@@ -281,3 +283,5 @@ This is your interpretation, not the author's. The article is a worked case of a
 - [Availability and reliability](/concepts/backend-systems/availability-reliability.md)
 - [Admission control](/concepts/backend-systems/admission-control.md)
 - [Load shedding](/concepts/backend-systems/load-shedding.md)
+- [AI gateway](/concepts/ai-ml/ai-gateway.md)
+- [Microservices](/concepts/architecture/microservices.md)

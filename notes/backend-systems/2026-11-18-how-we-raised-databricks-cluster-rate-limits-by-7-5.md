@@ -25,6 +25,7 @@ subdomain: system-design
 concepts:
 - retry-storm
 - adaptive-concurrency-limit
+- admission-control
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -226,7 +227,7 @@ The initial rollout analysis reported 7.5× higher default cluster-creation requ
 - The fixed API limit stays as a final guardrail, and the reported rollout showed 7.5× higher defaults with more than 99.99% fewer rate-limit errors in scope.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. For a Staff Architect, the transferable idea is the split between admission control at the boundary you promise customers and internal control over how much accepted work runs at once. The question it raises: which of your services has a fixed limit that was tuned on healthy days, and what does that limit do during a dependency brownout?
+This is your interpretation, not the author's. For a Staff Architect, the transferable idea is the split between [admission control](/concepts/backend-systems/admission-control.md) at the boundary you promise customers and internal control over how much accepted work runs at once. The question it raises: which of your services has a fixed limit that was tuned on healthy days, and what does that limit do during a dependency brownout?
 
 ## 📚 Reading plan
 ### From the article
@@ -240,3 +241,4 @@ This is your interpretation, not the author's. For a Staff Architect, the transf
 
 ## Concepts
 [Retry storm](/concepts/backend-systems/retry-storm.md) · [Adaptive concurrency limit](/concepts/backend-systems/adaptive-concurrency-limit.md)
+- [Admission control](/concepts/backend-systems/admission-control.md)

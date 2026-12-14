@@ -37,6 +37,7 @@ concepts:
 - architecture-options
 - economies-of-speed
 - cloud-computing
+- platform-ecosystem
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -51,7 +52,7 @@ foundation_candidates:
 Generative AI is not yet a mature platform, so firms should invest in what they learn, the complementary assets they own and the capabilities they build, because those keep their value whichever architecture eventually wins.
 
 ## 🧭 Why the author wrote it
-Kevin J. Boudreau starts from the fast commercial growth of generative AI, which already looks like the early stage of a platform ecosystem. He argues that the real promise of AI is to become a general-purpose technology, like electricity, that transforms organizations and whole economies, and that the structures needed for that are still far from built. If the thesis is right, firms cannot wait for the architecture to settle; they need to act now on investments that stay useful under several possible outcomes.
+Kevin J. Boudreau starts from the fast commercial growth of generative AI, which already looks like the early stage of a [platform ecosystem](/concepts/architecture/platform-ecosystem.md). He argues that the real promise of AI is to become a general-purpose technology, like electricity, that transforms organizations and whole economies, and that the structures needed for that are still far from built. If the thesis is right, firms cannot wait for the architecture to settle; they need to act now on investments that stay useful under several possible outcomes.
 
 ## Opening: AI looks like a platform race
 
@@ -243,3 +244,4 @@ The article cites no links.
 - [architecture-options](/concepts/architecture/architecture-options.md)
 - [economies-of-speed](/concepts/software-engineering/economies-of-speed.md)
 - [cloud-computing](/concepts/cloud-infra/cloud-computing.md)
+- [Platform ecosystem](/concepts/architecture/platform-ecosystem.md)

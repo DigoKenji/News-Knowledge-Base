@@ -29,6 +29,7 @@ concepts:
 - speculative-decoding
 - fine-tuning
 - caching
+- bare-metal
 selected_by: discovery
 content: open
 complete: 'no'
@@ -43,7 +44,7 @@ Moving from frontier-lab APIs to open-weight models served by inference provider
 Companies with large LLM bills are moving to open models to cut AI spend. The article cites Uber cutting per-token costs by 50%, Pinterest by 90% and AT&T by 56%. The author argues that inference engineering is becoming a skill software engineers should understand, and maps the vendor options, the reasons to switch, and the operational problems that come with them. If the thesis holds, the choice is no longer "frontier API or nothing" but a graded decision about model, provider and deployment.
 
 ## Opening: two ways to move to open models
-The article's introduction names two routes. The first is "bare metal": with time and money, you buy a few dozen NVIDIA GPUs and run them yourself. The article's example is Revolut, which runs 56 separate B200 units to serve its inference needs. Setup is a lot of work, but once it runs, operational cost is as low as it gets.
+The article's introduction names two routes. The first is "[bare metal](/concepts/cloud-infra/bare-metal.md)": with time and money, you buy a few dozen NVIDIA GPUs and run them yourself. The article's example is Revolut, which runs 56 separate B200 units to serve its inference needs. Setup is a lot of work, but once it runs, operational cost is as low as it gets.
 
 The second route is an inference provider. Most companies contract with a provider that operates large GPU fleets and makes it easy to onboard and start using open models quickly. The article then lists the challenges of this route: tail latencies, cache hit rates, rate limits and more. It frames these as the core of "inference engineering", a set of practices the author believes software engineers should learn.
 
@@ -218,3 +219,4 @@ Your interpretation, not the author's: the article's three-stage path maps well 
 - [Speculative decoding](/concepts/ai-ml/speculative-decoding.md)
 - [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
 - [Caching](/concepts/backend-systems/caching.md)
+- [Bare metal](/concepts/cloud-infra/bare-metal.md)

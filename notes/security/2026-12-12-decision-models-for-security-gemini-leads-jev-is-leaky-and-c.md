@@ -44,6 +44,7 @@ concepts:
 - prompt-engineering
 - tool-call-guard
 - decision-threshold
+- adr
 selected_by: theme
 content: open
 complete: 'yes'
@@ -211,7 +212,7 @@ Attackers plant text alongside calls to deceive the model, and how the model rea
 - Benchmark a guard by splitting threshold errors, recording confident wrong answers, repeating identical calls, and running with and without adversarial text.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. In architecture terms this is a placement and policy decision: a guard that never sees tool results is cheaper to run but leaves the open door the article describes, while one that does see them has to treat those results as untrusted input. The threshold is an operating policy that someone must own, so it may belong in an architecture decision record alongside its test data. Which error does your target system accept, a false block or a missed attack, and who signs that decision off?
+This is your interpretation, not the author's. In architecture terms this is a placement and policy decision: a guard that never sees tool results is cheaper to run but leaves the open door the article describes, while one that does see them has to treat those results as untrusted input. The threshold is an operating policy that someone must own, so it may belong in an [architecture decision record](/concepts/architecture/adr.md) alongside its test data. Which error does your target system accept, a false block or a missed attack, and who signs that decision off?
 
 ## 📚 Reading plan
 ### From the article
@@ -243,3 +244,4 @@ This is your interpretation, not the author's. In architecture terms this is a p
 - [Prompt engineering](/concepts/ai-ml/prompt-engineering.md)
 - [Tool-call guard](/concepts/security/tool-call-guard.md)
 - [Decision threshold](/concepts/ai-ml/decision-threshold.md)
+- [Architecture decision record](/concepts/architecture/adr.md)

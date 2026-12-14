@@ -25,6 +25,7 @@ concepts:
 - technical-debt
 - encryption
 - vulnerability-management
+- vibe-coding
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -46,7 +47,7 @@ The article starts from a long-standing preference for buying SaaS over building
 Enterprise software has always raised the question of whether to build an application internally or buy it from a provider. The answer has often favored buying, because commercial software, particularly software as a service (SaaS), provides mature capabilities, ongoing enhancements and technical support. Building custom applications typically requires significant investment in developers, infrastructure, testing, security and maintenance.
 
 ### Vibe coding
-Vibe coding is the article's name for building software with AI from natural-language instructions. Employees with limited programming experience can describe what an application should do and receive a working solution, while professional developers can use AI to generate code, build interfaces and automate testing. The author asks whether, if AI makes development faster and cheaper, enterprises should reconsider how much they spend on SaaS. The answer is yes, with a qualification: AI reduces the cost of creating software but has not eliminated the cost of owning it.
+[Vibe coding](/concepts/software-engineering/vibe-coding.md) is the article's name for building software with AI from natural-language instructions. Employees with limited programming experience can describe what an application should do and receive a working solution, while professional developers can use AI to generate code, build interfaces and automate testing. The author asks whether, if AI makes development faster and cheaper, enterprises should reconsider how much they spend on SaaS. The answer is yes, with a qualification: AI reduces the cost of creating software but has not eliminated the cost of owning it.
 
 ## AI is changing the economics of software development
 ### Why organizations adopted SaaS
@@ -179,3 +180,4 @@ In an architect's work, this applies when a departmental SaaS tool comes up for 
 - [Technical debt](/concepts/software-engineering/technical-debt.md)
 - [Encryption](/concepts/security/encryption.md)
 - [Vulnerability management](/concepts/security/vulnerability-management.md)
+- [Vibe coding](/concepts/software-engineering/vibe-coding.md)

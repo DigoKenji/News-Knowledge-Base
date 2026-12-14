@@ -47,6 +47,9 @@ concepts:
 - infrastructure-as-code
 - architecture-as-code
 - policy-as-code
+- caching
+- encryption
+- security-controls
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -58,7 +61,7 @@ notion_url: https://app.notion.com/p/433baf74172d8171a154d15c31c57c8c
 ---
 
 ## 🎯 Core thesis
-Architecture written as versioned, machine-validated code (here FINOS CALM JSON checked by `calm validate`) can enforce organizational patterns and security controls that hand-drawn diagrams cannot, and it gives both human reviewers and AI coding agents an accurate map of system boundaries.
+Architecture written as versioned, machine-validated code (here FINOS CALM JSON checked by `calm validate`) can enforce organizational patterns and [security controls](/concepts/security/security-controls.md) that hand-drawn diagrams cannot, and it gives both human reviewers and AI coding agents an accurate map of system boundaries.
 
 ## 🧭 Why the author wrote it
 Regulated enterprises approve new services through diagrams that start to rot right after deployment, and AI coding agents now write services faster than reviewers can audit their architectural impact. If architecture is code that a pipeline can check, the review moves from an after-the-fact meeting to an automated gate that runs before a pull request opens.
@@ -75,7 +78,7 @@ The article opens with five summary points:
 The section starts from a regulated-enterprise routine: before a team deploys a payment engine, a customer onboarding workflow or a risk service, architects draw boxes and arrows so that cybersecurity reviewers, data privacy officers and architecture review boards can check that sensitive data is encrypted and that approved platform services are used. The argument then runs through the four ways this breaks down.
 
 ### Architecture diagrams as the source of truth
-The author says the diagram "starts rotting the day after approval". Once a system runs in production, engineers add caching layers, connect new downstream services or swap authentication flows in source code and infrastructure templates, while the approved drawing stays unchanged in a wiki. Within months, a new team member, an on-call engineer during an outage or a regulatory auditor has to ignore the diagrams and reverse-engineer the system from code, commit history and institutional memory.
+The author says the diagram "starts rotting the day after approval". Once a system runs in production, engineers add [caching](/concepts/backend-systems/caching.md) layers, connect new downstream services or swap authentication flows in source code and infrastructure templates, while the approved drawing stays unchanged in a wiki. Within months, a new team member, an on-call engineer during an outage or a regulatory auditor has to ignore the diagrams and reverse-engineer the system from code, commit history and institutional memory.
 
 > ❌ **Anti-pattern — Diagram as source of truth:** Treating an approved drawing as the description of the running system, and updating it by hand, if at all. **Why people do it:** Diagrams are quick to draw, easy to review in a meeting and familiar to governance boards. **Consequence:** The drawing and production diverge within months, and every later reader must rebuild the real architecture from code. **Fix:** Make the architecture a versioned file that lives next to the code and is validated on every change.
 
@@ -226,7 +229,7 @@ An engineer asks an AI coding agent to add a PostgreSQL ledger database behind t
 - No `controls` key appears, so this file breaks the pattern's rule even though the wiring looks reasonable.
 
 ### Running calm validate before the pull request
-The agent runs `calm validate -p patterns/payment-service.pattern.json -a architectures/payment-service.architecture.json -f pretty`. The article says the missing encryption rule is caught immediately, without a human reviewer finding it in the code. The output is trimmed of absolute paths and code frames.
+The agent runs `calm validate -p patterns/payment-service.pattern.json -a architectures/payment-service.architecture.json -f pretty`. The article says the missing [encryption](/concepts/security/encryption.md) rule is caught immediately, without a human reviewer finding it in the code. The output is trimmed of absolute paths and code frames.
 
 ```text
 Summary
@@ -449,3 +452,6 @@ Where a regulated bank approves services through review boards, this approach tu
 - [Infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md)
 - [Architecture as code](/concepts/architecture/architecture-as-code.md)
 - [Policy as code](/concepts/cloud-infra/policy-as-code.md)
+- [Caching](/concepts/backend-systems/caching.md)
+- [Encryption](/concepts/security/encryption.md)
+- [Security controls](/concepts/security/security-controls.md)

@@ -46,6 +46,9 @@ concepts:
 - infrastructure-as-code
 - architecture-as-code
 - policy-as-code
+- caching
+- encryption
+- security-controls
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -450,3 +453,6 @@ Quando um banco regulado aprova serviços por meio de comitês de revisão, essa
 - [Infraestrutura como código](/pt-br/concepts/cloud-infra/infrastructure-as-code.md)
 - [Arquitetura como código](/pt-br/concepts/architecture/architecture-as-code.md)
 - [Política como código](/pt-br/concepts/cloud-infra/policy-as-code.md)
+- [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Controles de segurança](/pt-br/concepts/security/security-controls.md)

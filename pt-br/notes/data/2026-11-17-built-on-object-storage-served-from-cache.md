@@ -20,7 +20,8 @@ source_type: blog
 published: '2026-11-17'
 domain: data
 subdomain: databases
-concepts: []
+concepts:
+- consensus
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -170,3 +171,4 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto que decide se 
 - Write-ahead logging no PostgreSQL — o pano de fundo para registros do WAL, LSNs e replay.
 - Log-structured merge trees — o caminho de escrita por trás do armazenamento dos pageservers.
 - Paxos e commit por quórum — o consenso por trás do failover dos safekeepers.
+- [Consenso](/pt-br/concepts/backend-systems/consensus.md)

@@ -46,6 +46,7 @@ concepts:
 - performance-regression
 - rdf-triple
 - etl-elt-pipeline
+- load-shedding
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -62,7 +63,7 @@ The article starts from a regression that makes the home screen take about 1.5 s
 When Jake Paul and Mike Tyson fought in November 2024, the delivery reached roughly 65 million concurrent streams. On an ordinary day the infrastructure takes in more than 2 billion requests and handles upwards of 38 million real-time logging events every second. At that size, no single team holds the whole picture and no single dashboard shows it. The authors describe finding a cause as searching for a needle in a haystack, in a dark jungle, blindfolded, and the article is about that search.
 
 ## The Four hours before a fix
-The example is a regression in which the home screen, a list of lists of movies, starts taking about 1.5 seconds longer to render. An alert fires, and the team must find the cause and the fix. The suspects can sit anywhere: a client app regression from a new version deployment or an A/B test rollout, load shedding in the infrastructure, or a GraphQL query returning bad data because a service rolled out six hops downstream. Answering "what caused the issue?" needs insight from across the system, which means combing through layers of data carefully.
+The example is a regression in which the home screen, a list of lists of movies, starts taking about 1.5 seconds longer to render. An alert fires, and the team must find the cause and the fix. The suspects can sit anywhere: a client app regression from a new version deployment or an A/B test rollout, [load shedding](/concepts/backend-systems/load-shedding.md) in the infrastructure, or a GraphQL query returning bad data because a service rolled out six hops downstream. Answering "what caused the issue?" needs insight from across the system, which means combing through layers of data carefully.
 
 ### Cross-system root cause analysis
 Root cause analysis traces a symptom back through the components that could have produced it. Here the symptom is visible in one place, while the cause may sit several dependencies away and in a different tool. The article's point is that the difficulty is navigation rather than computation: each hop requires knowing who owns a component, what shipped recently, and how components are wired together. Most of the four hours went into that navigation, so it is the part worth automating.
@@ -305,3 +306,4 @@ This is your interpretation, not the author's. For a Staff architect working in 
 - [Performance regression](/concepts/software-engineering/performance-regression.md)
 - [RDF triple](/concepts/data/rdf-triple.md)
 - [ETL / ELT and data pipeline](/concepts/data/etl-elt-pipeline.md)
+- [Load shedding](/concepts/backend-systems/load-shedding.md)

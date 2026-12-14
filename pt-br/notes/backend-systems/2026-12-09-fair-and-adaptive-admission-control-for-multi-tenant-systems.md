@@ -33,6 +33,8 @@ concepts:
 - availability-reliability
 - admission-control
 - load-shedding
+- ai-gateway
+- microservices
 selected_by: theme
 content: open
 complete: 'yes'
@@ -282,3 +284,5 @@ Esta é a sua interpretação, não a do autor. O artigo é um caso concreto de 
 - [Disponibilidade e confiabilidade](/pt-br/concepts/backend-systems/availability-reliability.md)
 - [Controle de admissão](/pt-br/concepts/backend-systems/admission-control.md)
 - [Load shedding](/pt-br/concepts/backend-systems/load-shedding.md)
+- [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
+- [Microservices](/pt-br/concepts/architecture/microservices.md)

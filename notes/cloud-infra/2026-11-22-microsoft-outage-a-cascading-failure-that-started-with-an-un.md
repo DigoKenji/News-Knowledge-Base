@@ -28,6 +28,7 @@ concepts:
 - cascading-failure
 - chaos-engineering
 - scalability
+- latent-defect
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -35,7 +36,7 @@ notion_url: https://app.notion.com/p/420baf74172d81f6a8ffc4c76b517759
 ---
 
 ## 🎯 Core thesis
-A latent defect that stayed dormant for months, a test environment that did not match production, and extra load from unrelated failures combined into a cascading Microsoft outage.
+A [latent defect](/concepts/software-engineering/latent-defect.md) that stayed dormant for months, a test environment that did not match production, and extra load from unrelated failures combined into a cascading Microsoft outage.
 
 ## 🧭 Why the author wrote it
 The article starts from a roughly day-long global outage of many Microsoft services and Microsoft's preliminary post-incident report. If the thesis is right, the outage was not a single bad change but a chain of conditions that each looked acceptable on their own, so fixing one link would not guarantee safety.
@@ -136,3 +137,4 @@ This is your interpretation, not the author's. In an architect's work, the lesso
 - [Cascading failure](/concepts/backend-systems/cascading-failure.md)
 - [Chaos engineering](/concepts/backend-systems/chaos-engineering.md)
 - [Scalability (vertical and horizontal)](/concepts/backend-systems/scalability.md)
+- [Latent defect](/concepts/software-engineering/latent-defect.md)

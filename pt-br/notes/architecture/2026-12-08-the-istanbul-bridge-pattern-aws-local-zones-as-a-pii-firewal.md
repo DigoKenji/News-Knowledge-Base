@@ -58,6 +58,7 @@ concepts:
 - quality-attributes
 - data-governance-quality
 - pseudonymization
+- reverse-proxy
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -381,3 +382,4 @@ Esta é a sua interpretação, não a do autor. Onde as regras de residência en
 - [Atributos de qualidade e trade-offs](/pt-br/concepts/architecture/quality-attributes.md)
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Pseudonimização](/pt-br/concepts/security/pseudonymization.md)
+- [Proxy Reverso](/pt-br/concepts/backend-systems/reverse-proxy.md)

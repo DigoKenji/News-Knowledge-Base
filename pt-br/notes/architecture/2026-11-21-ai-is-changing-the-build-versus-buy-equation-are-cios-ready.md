@@ -25,6 +25,7 @@ concepts:
 - technical-debt
 - encryption
 - vulnerability-management
+- vibe-coding
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -182,3 +183,4 @@ Na atividade de um arquiteto, isso se aplica quando uma ferramenta SaaS departam
 - [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 - [Gestão de vulnerabilidades](/pt-br/concepts/security/vulnerability-management.md)
+- [Vibe coding](/pt-br/concepts/software-engineering/vibe-coding.md)

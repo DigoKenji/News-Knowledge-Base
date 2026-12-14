@@ -1,5 +1,12 @@
 # Log
 
+## 2026-12-14
+- **Review:** Monday review, digest /digests/review/2026-12-14.md: 22 notes last week (architecture lane 6/6, no empty theme slots, 4 Medium deep dives), recall questions on 2 notes from 20 and 24 Nov. No new articles. Telegram and Notion sent.
+- **Review:** Certification checklist /reviews/2026-12-14-certification.md with 24 draft concepts from the daily runs of 8–13 Dec, waiting for Kenji.
+- **Update:** Concept links: 15 notes named a known concept without linking it; 18 links added (first mention, `concepts:` frontmatter and Concepts list), frontmatter and list mirrored to pt-br. Mentions only in headings or reading lists, HMAC "tokenization", and "verifier"/"calibration"/"artificial intelligence" in another sense were skipped.
+- **Update:** Re-expanded /notes/backend-systems/2026-12-09-retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lamb.md with its 10 code blocks (the extractor had dropped them), now `complete: yes`, EN + pt-br and index lines. The Notion deep-dive page keeps the earlier version. The re-expansion proposed event-source-mapping and poison-record as new concepts; not drafted (the review does not create concepts).
+- **Check:** The Pragmatic Engineer and ByteByteGo notes are still paywalled previews; left `complete: no`.
+
 ## 2026-12-13
 - **Creation:** Daily run (theme day: software-engineering): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine, a book extract by Lisa Woodall on how legacy IT complexity takes root beyond the architecture diagram; 2 software-engineering theme picks: The Pragmatic Engineer on what a "software factory" is (paywalled preview, `complete: no`), and CIO.com (Howard Rubin) on aging systems, AI-generated code and the forgotten discipline of software testing), 4 draft concepts (application-portfolio, software-factory, ralph-loop, latent-defect), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-13.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (course listicle and GPT-6 Astra headline, both score 1); PC queue at 5, no refill (cursor stays 20). 278 candidates in the lookback; no broken sources.
 

@@ -28,6 +28,7 @@ concepts:
 - scalability
 - encryption
 - time-travel
+- optimistic-concurrency
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -91,7 +92,7 @@ Lambda and Firehose process the stream in near real time. Lambda parses each CDC
 The Lambda function is the only engine-specific piece of the pipeline. It passes each row through and adds the destination table and operation that Firehose needs to route it. Firehose uses that metadata to insert, update or delete the row in the right Iceberg table. Because the function parses one engine's record format, you rewrite it whenever you change CDC engines. The template runs it on Python 3.14.
 
 ### ACID transactions and optimistic concurrency control
-Firehose commits each write as an ACID transaction, meaning atomic, consistent, isolated and durable, using optimistic concurrency control. Table metadata updates automatically with each commit. This is why readers see whole batches or nothing. The article does not describe conflict handling beyond this, so do not assume concurrent writers are safe without checking.
+Firehose commits each write as an ACID transaction, meaning atomic, consistent, isolated and durable, using [optimistic concurrency](/concepts/data/optimistic-concurrency.md) control. Table metadata updates automatically with each commit. This is why readers see whole batches or nothing. The article does not describe conflict handling beyond this, so do not assume concurrent writers are safe without checking.
 
 ### Merge-on-read
 Firehose applies CDC operations with merge-on-read. An UPDATE is written as a delete file plus a new data file, and a DELETE is written as a delete file. The query engine merges these at read time to resolve the current row state. The mode requires the Iceberg table to be format-version 2 and a unique key, which the template sets on the delivery stream.
@@ -288,3 +289,4 @@ This is the pattern for a near-real-time reference-data feed into a multi-engine
 - [Scalability (vertical and horizontal)](/concepts/backend-systems/scalability.md)
 - [Encryption](/concepts/security/encryption.md)
 - [Time travel](/concepts/data/time-travel.md)
+- [Optimistic concurrency](/concepts/data/optimistic-concurrency.md)

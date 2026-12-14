@@ -43,6 +43,7 @@ concepts:
 - prompt-engineering
 - tool-call-guard
 - decision-threshold
+- adr
 selected_by: theme
 content: open
 complete: 'yes'
@@ -244,3 +245,4 @@ Esta é a sua interpretação, não a do autor. Em termos de arquitetura, trata-
 - [Engenharia de prompt](/pt-br/concepts/ai-ml/prompt-engineering.md)
 - [Guarda de chamadas de ferramentas](/pt-br/concepts/security/tool-call-guard.md)
 - [Limiar de decisão](/pt-br/concepts/ai-ml/decision-threshold.md)
+- [Registro de decisão de arquitetura](/pt-br/concepts/architecture/adr.md)

@@ -45,6 +45,7 @@ concepts:
 - performance-regression
 - rdf-triple
 - etl-elt-pipeline
+- load-shedding
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -306,3 +307,4 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto Staff que trab
 - [Regressão de desempenho](/pt-br/concepts/software-engineering/performance-regression.md)
 - [Tripla RDF](/pt-br/concepts/data/rdf-triple.md)
 - [ETL / ELT e pipeline de dados](/pt-br/concepts/data/etl-elt-pipeline.md)
+- [Load shedding](/pt-br/concepts/backend-systems/load-shedding.md)

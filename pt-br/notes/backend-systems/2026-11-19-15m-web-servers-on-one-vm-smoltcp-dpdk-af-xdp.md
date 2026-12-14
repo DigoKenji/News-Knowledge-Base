@@ -18,7 +18,8 @@ source: Hacker News (100+ pts)
 source_type: blog
 published: '2026-11-19'
 domain: backend-systems
-concepts: []
+concepts:
+- vibe-coding
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -411,3 +412,4 @@ A conclusão do autor é que levar a pilha de rede para o userland dá controle 
 - Userland Linux scheduler in Rust — texto anterior do autor sobre um escalonador especializado em userland com RAM mínima por tarefa (só o título).
 - smoltcp, rust-dpdk-net e xsk-rs — a pilha TCP/IP em Rust e os crates DPDK e AF_XDP citados no artigo.
 - Miniweb, gVisor, Seastar, lwIP e F-Stack — as pilhas de rede e runtimes alternativos que o autor lista.
+- [Vibe coding](/pt-br/concepts/software-engineering/vibe-coding.md)

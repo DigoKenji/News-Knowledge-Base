@@ -36,6 +36,7 @@ concepts:
 - architecture-options
 - economies-of-speed
 - cloud-computing
+- platform-ecosystem
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -245,3 +246,4 @@ O artigo não cita links.
 - [architecture-options](/pt-br/concepts/architecture/architecture-options.md)
 - [economies-of-speed](/pt-br/concepts/software-engineering/economies-of-speed.md)
 - [cloud-computing](/pt-br/concepts/cloud-infra/cloud-computing.md)
+- [Ecossistema de plataforma](/pt-br/concepts/architecture/platform-ecosystem.md)

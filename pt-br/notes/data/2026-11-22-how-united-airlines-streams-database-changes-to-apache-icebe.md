@@ -27,6 +27,7 @@ concepts:
 - scalability
 - encryption
 - time-travel
+- optimistic-concurrency
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -289,3 +290,4 @@ Este é o padrão para um feed de dados de referência quase em tempo real em um
 - [Escalabilidade (vertical e horizontal)](/pt-br/concepts/backend-systems/scalability.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 - [Viagem no tempo](/pt-br/concepts/data/time-travel.md)
+- [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md)
