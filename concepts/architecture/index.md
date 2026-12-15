@@ -5,6 +5,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 ## Enterprise architecture
 
 - [Application portfolio](/concepts/architecture/application-portfolio.md) — **draft**
+- [AI resilience](/concepts/architecture/ai-resilience.md) — **draft**
+- ↗ [Concentration risk](/concepts/security/concentration-risk.md) — home: Cybersecurity
 
 ## Business architecture
 

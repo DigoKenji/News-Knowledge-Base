@@ -5,6 +5,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 ## Arquitetura corporativa
 
 - [Portfólio de aplicações](/pt-br/concepts/architecture/application-portfolio.md) — **rascunho**
+- [Resiliência de IA](/pt-br/concepts/architecture/ai-resilience.md) — **rascunho**
+- ↗ [Risco de concentração](/pt-br/concepts/security/concentration-risk.md) — origem: Cibersegurança
 
 ## Arquitetura de negócios
 

@@ -98,6 +98,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Abstenção](/pt-br/concepts/ai-ml/abstention.md) — **rascunho**
 - [Garantia distribucional](/pt-br/concepts/ai-ml/distributional-guarantee.md) — **rascunho**
 - [Limiar de decisão](/pt-br/concepts/ai-ml/decision-threshold.md) — **rascunho**
+- [pass@k e pass^k](/pt-br/concepts/ai-ml/pass-k-reliability.md) — **rascunho**
+- [Reward hacking](/pt-br/concepts/ai-ml/reward-hacking.md) — **rascunho**
 - ↗ [Concordância entre anotadores](/pt-br/concepts/data/inter-annotator-agreement.md) — origem: Dados e Ciência de Dados
 
 ## MLOps

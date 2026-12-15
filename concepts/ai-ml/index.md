@@ -98,6 +98,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Abstention](/concepts/ai-ml/abstention.md) — **draft**
 - [Distributional guarantee](/concepts/ai-ml/distributional-guarantee.md) — **draft**
 - [Decision threshold](/concepts/ai-ml/decision-threshold.md) — **draft**
+- [pass@k and pass^k](/concepts/ai-ml/pass-k-reliability.md) — **draft**
+- [Reward hacking](/concepts/ai-ml/reward-hacking.md) — **draft**
 - ↗ [Inter-annotator agreement](/concepts/data/inter-annotator-agreement.md) — home: Data & Data Science
 
 ## MLOps

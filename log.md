@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-15
+- **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine, Christian Siegers (KPMG) on why making AI more resilient does not make the organisation more resilient; 2 ai-ml theme picks: Eugene Yan's NeurIPS 2026 evals keynote on what aggregated scores hide, and arXiv 2612.22756 on dependency-driven active tool discovery for LLM agents), 4 draft concepts (ai-resilience, concentration-risk, pass-k-reliability, reward-hacking), 2 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-15.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 286 discovery candidates in the lookback; no broken sources.
+
 ## 2026-12-14
 - **Review:** Monday review, digest /digests/review/2026-12-14.md: 22 notes last week (architecture lane 6/6, no empty theme slots, 4 Medium deep dives), recall questions on 2 notes from 20 and 24 Nov. No new articles. Telegram and Notion sent.
 - **Review:** Certification checklist /reviews/2026-12-14-certification.md with 24 draft concepts from the daily runs of 8–13 Dec, waiting for Kenji.

@@ -58,3 +58,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Security controls](/concepts/security/security-controls.md) — **draft**
 - [Security risk management and business impact analysis](/concepts/security/security-risk-management.md) — **draft**
 - [Social engineering and phishing](/concepts/security/social-engineering.md) — **draft**
+- [Concentration risk](/concepts/security/concentration-risk.md) — **draft**

@@ -58,3 +58,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Controles de segurança](/pt-br/concepts/security/security-controls.md) — **rascunho**
 - [Gestão de riscos de segurança e análise de impacto no negócio](/pt-br/concepts/security/security-risk-management.md) — **rascunho**
 - [Engenharia social e phishing](/pt-br/concepts/security/social-engineering.md) — **rascunho**
+- [Risco de concentração](/pt-br/concepts/security/concentration-risk.md) — **rascunho**

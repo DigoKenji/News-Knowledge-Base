@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Why making AI more resilient does not necessarily make the organisation more resilient](/notes/architecture/2026-12-15-why-making-ai-more-resilient-does-not-necessarily-make-the-o.md) — AI resilience concerns whether the organisation can keep delivering outcomes when it cannot trust its AI, not just whether the AI keeps working.
 - [Beyond the Architecture Diagram: Understanding How Legacy IT Complexity Takes Root](/notes/architecture/2026-12-13-beyond-the-architecture-diagram-understanding-how-legacy-it.md) — Legacy IT complexity grows from past choices made under their own pressures, so mapping must explain how the estate took shape.
 - [What an early digital platform can still teach enterprise architects about transformation](/notes/architecture/2026-12-12-what-an-early-digital-platform-can-still-teach-enterprise-ar.md) — Voluntary partner networks need a standard interface, local operational control, routine guidance and low-cost entry; the evidence shows only design intent.
 - [Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](/notes/architecture/2026-12-11-architecture-as-code-for-the-agentic-ai-era-lessons-from-fin.md) — Architecture diagrams rot, so CALM treats architecture as JSON validated in CI, letting coding agents and reviewers check changes against controls.
