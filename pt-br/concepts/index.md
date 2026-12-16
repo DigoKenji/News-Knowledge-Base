@@ -6,7 +6,7 @@ Os conceitos são agrupados por tema, uma pasta por domínio (como em `notes/`).
 
 | Tema | Conceitos | Núcleo | Rascunhos |
 |---|---|---|---|
-| [Engenharia de IA/ML](/pt-br/concepts/ai-ml/index.md) | 73 | 12 | 28 |
+| [Engenharia de IA/ML](/pt-br/concepts/ai-ml/index.md) | 74 | 12 | 29 |
 | [Engenharia de Backend e Sistemas](/pt-br/concepts/backend-systems/index.md) | 34 | 11 | 16 |
 | [Nuvem e Infraestrutura](/pt-br/concepts/cloud-infra/index.md) | 14 | 9 | 11 |
 | [Cibersegurança](/pt-br/concepts/security/index.md) | 36 | 10 | 16 |

@@ -1,5 +1,7 @@
 # Notes — Backend & Systems Engineering
 
+- [The Full Spectrum Of Data Consistency Models](/notes/backend-systems/2026-12-16-the-full-spectrum-of-data-consistency-models.md) — Consistency models are per-operation contracts for what replicated data may show, so guarantees must be chosen by consequence and verified along the whole path.
+- [What we learned from scaling Git to 40 million repos in 3 months](/notes/backend-systems/2026-12-16-what-we-learned-from-scaling-git-to-40-million-repos-in-3-mo.md) — Giving every Git repository its own Durable Object lets Cloudflare scale Artifacts to 40 million repos, not one monorepo.
 - [Retire your Kafka consumer loop with Amazon MSK and AWS Lambda](/notes/backend-systems/2026-12-09-retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lamb.md) — Managed Kafka triggers remove consumer plumbing, but idempotency, ordering and no-op detection remain your responsibility.
 - [Fair and adaptive admission control for multi-tenant systems](/notes/backend-systems/2026-12-09-fair-and-adaptive-admission-control-for-multi-tenant-systems.md) — Process-local adaptive admission control with tenant-fair queueing keeps shared services healthy and confines overload to the offending tenant.
 - [The Spaces Public Beta is Now Live](/notes/backend-systems/2026-12-02-the-spaces-public-beta-is-now-live.md) — AT Protocol spaces let apps share data with any chosen group instead of the whole public internet, and the public beta is live.

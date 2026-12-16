@@ -106,6 +106,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 
 - [Feature store](/pt-br/concepts/ai-ml/feature-store.md)
 - [MLOps e LLMOps](/pt-br/concepts/ai-ml/mlops-llmops.md) — **rascunho**
+- [Model serving](/pt-br/concepts/ai-ml/model-serving.md) — **rascunho**
 
 ## Governança de ML
 

@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-16
+- **Creation:** Daily run (theme day: backend-systems): 3 notes (1 architecture-lane pick: Netflix Tech Blog on moving model inference out of the JVM into one Triton-based service with the Open Inference Protocol, filed under software-architecture; 2 backend-systems theme picks: ByteByteGo on the full spectrum of data consistency models, and Cloudflare on scaling Git to 40 million repos with one Durable Object per repo), 1 draft concept (model-serving; causal-consistency and session-guarantees mapped to consistency-models), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-16.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 293 discovery candidates in the lookback; no broken sources.
+
 ## 2026-12-15
 - **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine, Christian Siegers (KPMG) on why making AI more resilient does not make the organisation more resilient; 2 ai-ml theme picks: Eugene Yan's NeurIPS 2026 evals keynote on what aggregated scores hide, and arXiv 2612.22756 on dependency-driven active tool discovery for LLM agents), 4 draft concepts (ai-resilience, concentration-risk, pass-k-reliability, reward-hacking), 2 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-15.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 286 discovery candidates in the lookback; no broken sources.
 

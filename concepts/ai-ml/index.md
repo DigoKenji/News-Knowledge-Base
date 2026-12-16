@@ -106,6 +106,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 
 - [Feature store](/concepts/ai-ml/feature-store.md)
 - [MLOps and LLMOps](/concepts/ai-ml/mlops-llmops.md) — **draft**
+- [Model serving](/concepts/ai-ml/model-serving.md) — **draft**
 
 ## ML governance
 

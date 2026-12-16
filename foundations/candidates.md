@@ -126,3 +126,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - tacit knowledge — first seen in [Beyond the Architecture Diagram: Understanding How Legacy IT Complexity Takes Root](/notes/architecture/2026-12-13-beyond-the-architecture-diagram-understanding-how-legacy-it.md)
 - business continuity — first seen in [Why making AI more resilient does not necessarily make the organisation more resilient](/notes/architecture/2026-12-15-why-making-ai-more-resilient-does-not-necessarily-make-the-o.md)
 - concentration risk — first seen in [Why making AI more resilient does not necessarily make the organisation more resilient](/notes/architecture/2026-12-15-why-making-ai-more-resilient-does-not-necessarily-make-the-o.md)
+- model serving — first seen in [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
+- inference engine — first seen in [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
+- control plane — first seen in [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)

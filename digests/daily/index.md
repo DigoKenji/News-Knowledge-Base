@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-16](/digests/daily/2026-12-16.md) — Backend theme day: how Netflix moved model inference into one standard shared service (Netflix Tech Blog), choosing data consistency models per operation (ByteByteGo), Cloudflare scaling Git to 40 million repos with one Durable Object each (Cloudflare). 3 notes, 1 draft concept
 - [2026-12-15](/digests/daily/2026-12-15.md) — AI/ML theme day: why making AI resilient does not make the organisation resilient (Architecture & Governance), Eugene Yan's NeurIPS keynote on what aggregated eval scores hide, dependency-driven active tool discovery for LLM agents (arXiv). 3 notes, 4 draft concepts
 - [2026-12-13](/digests/daily/2026-12-13.md) — Software engineering theme day: how legacy IT complexity takes root (Architecture & Governance), what a 'software factory' really is (Pragmatic Engineer), aging systems, AI-generated code and the lost discipline of testing (CIO.com). 3 notes, 4 draft concepts
 - [2026-12-12](/digests/daily/2026-12-12.md) — Security theme day: lessons from an early digital platform for enterprise architects (Architecture & Governance), why AI agent permission models fail (CIO.com), decision models as tool-call guards for agents (Latent Space). 3 notes, 4 draft concepts
