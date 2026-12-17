@@ -46,6 +46,7 @@ foundation_candidates:
 - domain model
 - bounded context
 - context map
+notion_url: https://app.notion.com/p/439baf74172d810e8c5cea873740754d
 ---
 
 ## 🎯 Core thesis

@@ -35,6 +35,7 @@ content: open
 complete: 'yes'
 lang: pt-br
 translation_of: /notes/data/2026-12-17-from-batch-to-streaming-reusing-a-migration-methodology-at-m.md
+notion_url: https://app.notion.com/p/439baf74172d81f791e1cdf8fe1fe83b
 ---
 
 ## 🎯 Tese central

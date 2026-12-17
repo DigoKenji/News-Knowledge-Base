@@ -39,6 +39,7 @@ concepts:
 selected_by: theme
 content: open
 complete: 'yes'
+notion_url: https://app.notion.com/p/439baf74172d814b8c1ac00ebf5e43db
 ---
 
 ## 🎯 Core thesis

@@ -47,6 +47,7 @@ foundation_candidates:
 - context map
 lang: pt-br
 translation_of: /notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md
+notion_url: https://app.notion.com/p/439baf74172d810e8c5cea873740754d
 ---
 
 ## 🎯 Tese central

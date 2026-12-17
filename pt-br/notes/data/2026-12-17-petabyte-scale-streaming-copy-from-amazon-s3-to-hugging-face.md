@@ -41,6 +41,7 @@ content: open
 complete: 'yes'
 lang: pt-br
 translation_of: /notes/data/2026-12-17-petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face.md
+notion_url: https://app.notion.com/p/439baf74172d814b8c1ac00ebf5e43db
 ---
 
 ## 🎯 Tese central

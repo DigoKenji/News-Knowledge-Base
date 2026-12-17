@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-17
+- **Creation:** Daily run (theme day: data): 3 notes (1 architecture-lane pick: ByteByteGo on domain-driven design demystified, filed under software-architecture; 2 data theme picks: Meta Engineering on reusing a migration methodology to move ads pipelines from batch to streaming, and Hugging Face on petabyte-scale streaming copy from S3 to Hugging Face Buckets), 3 draft concepts (aggregate, object-storage, dry-run; ubiquitous-language mapped to domain-driven-design, event-time-cutover to strangler-fig, reverse-shadow to shadow-testing), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-17.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 310 discovery candidates in the lookback; Google DeepMind RSS malformed, TDS article pages 403 (TDS picks swapped).
+
 ## 2026-12-16
 - **Creation:** Daily run (theme day: backend-systems): 3 notes (1 architecture-lane pick: Netflix Tech Blog on moving model inference out of the JVM into one Triton-based service with the Open Inference Protocol, filed under software-architecture; 2 backend-systems theme picks: ByteByteGo on the full spectrum of data consistency models, and Cloudflare on scaling Git to 40 million repos with one Durable Object per repo), 1 draft concept (model-serving; causal-consistency and session-guarantees mapped to consistency-models), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-16.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 293 discovery candidates in the lookback; no broken sources.
 
