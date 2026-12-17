@@ -129,3 +129,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - model serving — first seen in [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
 - inference engine — first seen in [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
 - control plane — first seen in [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
+- domain model — first seen in [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
+- bounded context — first seen in [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
+- context map — first seen in [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)

@@ -18,6 +18,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md) — core · **rascunho**
 - ↗ [Domain-driven design (DDD)](/pt-br/concepts/architecture/domain-driven-design.md) — origem: Arquitetura
 - [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md) — **rascunho**
+- [Agregado](/pt-br/concepts/software-engineering/aggregate.md) — **rascunho**
 
 ## Testes
 
@@ -37,6 +38,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Deploy canary / blue-green](/pt-br/concepts/software-engineering/canary-deploy.md)
 - [Economias de velocidade](/pt-br/concepts/software-engineering/economies-of-speed.md) — **rascunho**
 - ↗ [Infraestrutura como código](/pt-br/concepts/cloud-infra/infrastructure-as-code.md) — origem: Nuvem e Infraestrutura
+- [Simulação (dry run)](/pt-br/concepts/software-engineering/dry-run.md) — **rascunho**
 
 ## Experiência do desenvolvedor
 

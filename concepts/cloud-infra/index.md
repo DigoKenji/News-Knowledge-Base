@@ -12,6 +12,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/cloud
 - [Well-Architected Framework](/concepts/cloud-infra/well-architected.md)
 - [Bare metal](/concepts/cloud-infra/bare-metal.md) — **draft**
 - ↗ [Shared responsibility model](/concepts/security/shared-responsibility-model.md) — home: Cybersecurity
+- [Object storage](/concepts/cloud-infra/object-storage.md) — **draft**
 
 ## Containers and orchestration
 

@@ -122,3 +122,6 @@ Lista inicial a partir do programa do MBA (2026-11-18). As execuções diárias 
 - model serving — visto pela primeira vez em [Inferência no Model Serving da Netflix: do ML clássico aos LLMs](/pt-br/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
 - motor de inferência (inference engine) — visto pela primeira vez em [Inferência no Model Serving da Netflix: do ML clássico aos LLMs](/pt-br/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
 - plano de controle (control plane) — visto pela primeira vez em [Inferência no Model Serving da Netflix: do ML clássico aos LLMs](/pt-br/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md)
+- modelo de domínio (domain model) — visto pela primeira vez em [Domain-Driven Design (DDD) desmistificado](/pt-br/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
+- contexto delimitado (bounded context) — visto pela primeira vez em [Domain-Driven Design (DDD) desmistificado](/pt-br/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
+- mapa de contextos (context map) — visto pela primeira vez em [Domain-Driven Design (DDD) desmistificado](/pt-br/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)

@@ -18,6 +18,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Technical debt](/concepts/software-engineering/technical-debt.md) — core · **draft**
 - ↗ [Domain-driven design (DDD)](/concepts/architecture/domain-driven-design.md) — home: Architecture
 - [Blast radius](/concepts/software-engineering/blast-radius.md) — **draft**
+- [Aggregate](/concepts/software-engineering/aggregate.md) — **draft**
 
 ## Testing
 
@@ -37,6 +38,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Canary / blue-green deploy](/concepts/software-engineering/canary-deploy.md)
 - [Economies of speed](/concepts/software-engineering/economies-of-speed.md) — **draft**
 - ↗ [Infrastructure as code](/concepts/cloud-infra/infrastructure-as-code.md) — home: Cloud & Infrastructure
+- [Dry run](/concepts/software-engineering/dry-run.md) — **draft**
 
 ## Developer experience
 

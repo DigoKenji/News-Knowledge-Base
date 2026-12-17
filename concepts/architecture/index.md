@@ -37,6 +37,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 - ↗ [Requirements and quality attributes](/concepts/software-engineering/software-requirements.md) — home: Software Engineering Practice
 - ↗ [Saga pattern](/concepts/backend-systems/saga-pattern.md) — home: Backend & Systems Engineering
 - ↗ [Well-Architected Framework](/concepts/cloud-infra/well-architected.md) — home: Cloud & Infrastructure
+- ↗ [Aggregate](/concepts/software-engineering/aggregate.md) — home: Software Engineering Practice
 
 ## Architecture practice
 

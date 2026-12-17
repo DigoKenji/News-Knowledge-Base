@@ -26,6 +26,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 
 - [Data warehouse, data lake e lakehouse](/pt-br/concepts/data/data-warehouse-lake-lakehouse.md) — core · **rascunho**
 - [Camada semântica](/pt-br/concepts/data/semantic-layer.md) — **rascunho**
+- ↗ [Armazenamento de objetos](/pt-br/concepts/cloud-infra/object-storage.md) — origem: Nuvem e Infraestrutura
 
 ## Governança de dados
 

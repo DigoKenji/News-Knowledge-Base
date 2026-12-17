@@ -26,6 +26,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 
 - [Data warehouse, data lake and lakehouse](/concepts/data/data-warehouse-lake-lakehouse.md) — core · **draft**
 - [Semantic layer](/concepts/data/semantic-layer.md) — **draft**
+- ↗ [Object storage](/concepts/cloud-infra/object-storage.md) — home: Cloud & Infrastructure
 
 ## Data governance
 

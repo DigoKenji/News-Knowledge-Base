@@ -1,5 +1,7 @@
 # Notes — Data & Data Science
 
+- [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](/notes/data/2026-12-17-from-batch-to-streaming-reusing-a-migration-methodology-at-m.md) — Meta reused a batch migration playbook for streaming ads pipelines, but cutover, correctness checks and rollback needed time-aware redesign.
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](/notes/data/2026-12-17-petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face.md) — Copying petabyte-scale S3 data works best with many parallel cloud copier jobs, bounded by bytes and file registration.
 - [To Catch an Uplift: Measuring the Impact of Ads on Netflix](/notes/data/2026-12-10-to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix.md) — Netflix's ghost ads run experiments that compare exposed viewers to the viewers who would have seen the ad, measuring real ad impact.
 - [Multiplicity Amnesia and Paralysis in LLM Data Agents](/notes/data/2026-12-10-multiplicity-amnesia-and-paralysis-in-llm-data-agents.md) — Unassisted LLM data agents report noise in most null sessions; stratified statistics with a procedural prompt remove most of it.
 - [Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale](/notes/data/2026-12-09-ontology-driven-observability-building-an-end-to-end-knowled.md) — Observability investigations slow down because systems never agree on entities, so a shared, typed knowledge graph makes root cause analysis queryable.
