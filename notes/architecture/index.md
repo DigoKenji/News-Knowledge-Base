@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [How we built a composable clinical data layer at Merck & Co., Inc.](/notes/architecture/2026-12-18-how-we-built-a-composable-clinical-data-layer-at-merck-co-in.md) — Composable clinical data layers separate reusable capabilities from specifications, letting Merck automate SDTM datasets and database lock.
 - [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md) — DDD keeps software aligned with business meaning by modeling bounded contexts, aggregates and shared language rather than schemas or frameworks.
 - [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md) — Netflix moved model inference into a dedicated, standards-based service so every model type shares one inference path.
 - [Why making AI more resilient does not necessarily make the organisation more resilient](/notes/architecture/2026-12-15-why-making-ai-more-resilient-does-not-necessarily-make-the-o.md) — AI resilience concerns whether the organisation can keep delivering outcomes when it cannot trust its AI, not just whether the AI keeps working.

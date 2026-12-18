@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-18
+- **Creation:** Daily run (theme day: cloud-infra): 3 notes (1 architecture-lane pick: AWS Architecture Blog on Merck's composable clinical data layer, filed under software-architecture; 2 cloud-infra theme picks: Vercel on patching the Linux kernel for 99% faster build cache initialization, and AWS Architecture Blog on Meltwater moving its Elasticsearch warm tier to Graviton4), 2 draft concepts (composable-architecture, tiered-storage; task-token-callback mapped to durable-execution), 0 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-18.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20); the Thursday 2026-12-17 PC run fetched nothing. 308 discovery candidates in the lookback; no broken sources (Google DeepMind RSS parses again).
+
 ## 2026-12-17
 - **Creation:** Daily run (theme day: data): 3 notes (1 architecture-lane pick: ByteByteGo on domain-driven design demystified, filed under software-architecture; 2 data theme picks: Meta Engineering on reusing a migration methodology to move ads pipelines from batch to streaming, and Hugging Face on petabyte-scale streaming copy from S3 to Hugging Face Buckets), 3 draft concepts (aggregate, object-storage, dry-run; ubiquitous-language mapped to domain-driven-design, event-time-cutover to strangler-fig, reverse-shadow to shadow-testing), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-17.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 310 discovery candidates in the lookback; Google DeepMind RSS malformed, TDS article pages 403 (TDS picks swapped).
 

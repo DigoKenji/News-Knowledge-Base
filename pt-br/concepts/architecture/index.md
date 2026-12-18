@@ -38,6 +38,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Padrão Saga](/pt-br/concepts/backend-systems/saga-pattern.md) — origem: Engenharia de Backend e Sistemas
 - ↗ [Well-Architected Framework](/pt-br/concepts/cloud-infra/well-architected.md) — origem: Nuvem e Infraestrutura
 - ↗ [Agregado](/pt-br/concepts/software-engineering/aggregate.md) — origem: Práticas de Engenharia de Software
+- [Arquitetura composável](/pt-br/concepts/architecture/composable-architecture.md) — **rascunho**
 
 ## Prática de arquitetura
 

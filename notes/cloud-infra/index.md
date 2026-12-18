@@ -1,5 +1,7 @@
 # Notes — Cloud & Infrastructure
 
+- [How Meltwater boosted Elasticsearch performance with AWS Graviton4](/notes/cloud-infra/2026-12-18-how-meltwater-boosted-elasticsearch-performance-with-aws-gra.md) — Meltwater moved its Elasticsearch warm tier from I3en to Graviton4 I8ge instances, cutting nodes 13 percent with zero code changes.
+- [Patching the Linux kernel for 99% faster build cache initialization](/notes/cloud-infra/2026-12-18-patching-the-linux-kernel-for-99-faster-build-cache-initiali.md) — A routine Linux kernel upgrade slowed Vercel's build-cache mounts, and a narrow flush fix restored speed and went upstream.
 - [Building a bare-metal cloud provider with 48 people: Railway](/notes/cloud-infra/2026-12-11-building-a-bare-metal-cloud-provider-with-48-people-railway.md) — A team of 48 built a bare-metal cloud because, by the founder's math, each server pays back in about 2.5 months.
 - [How much water and electricity does AI use?](/notes/cloud-infra/2026-12-11-how-much-water-and-electricity-does-ai-use.md) — Measured per query, ChatGPT and Codex use small amounts of water and electricity, but figures vary widely by query, scope and site.
 - [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](/notes/cloud-infra/2026-12-04-usc-aihub-design-and-empirical-characterization-of-shared-ge.md) — Four H100s can serve a university's shared AI for chat, APIs and RAG, but agents cost far more time and first-token latency rises with concurrency.

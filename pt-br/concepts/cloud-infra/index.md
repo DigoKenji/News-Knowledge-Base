@@ -13,6 +13,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Bare metal](/pt-br/concepts/cloud-infra/bare-metal.md) — **rascunho**
 - ↗ [Modelo de responsabilidade compartilhada](/pt-br/concepts/security/shared-responsibility-model.md) — origem: Cibersegurança
 - [Armazenamento de objetos](/pt-br/concepts/cloud-infra/object-storage.md) — **rascunho**
+- [Armazenamento em camadas](/pt-br/concepts/cloud-infra/tiered-storage.md) — **rascunho**
 
 ## Contêineres e orquestração
 

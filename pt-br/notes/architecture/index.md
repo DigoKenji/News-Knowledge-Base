@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [Como construímos uma camada de dados clínicos componível na Merck & Co., Inc.](/pt-br/notes/architecture/2026-12-18-how-we-built-a-composable-clinical-data-layer-at-merck-co-in.md) — Camadas de dados clínicos componíveis separam capacidades reutilizáveis de especificações, permitindo que a Merck automatize datasets SDTM e database lock.
 - [Domain-Driven Design (DDD) desmistificado](/pt-br/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md) — DDD mantém o software alinhado ao significado de negócio ao modelar Bounded Contexts, Aggregates e linguagem compartilhada, e não schemas ou frameworks.
 - [Inferência no Model Serving da Netflix: do ML clássico aos LLMs](/pt-br/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md) — A Netflix passou a executar a inferência de modelos em um serviço dedicado e baseado em padrões, para que todos os tipos de modelo compartilhem um único caminho de inferência.
 - [Por que tornar a IA mais resiliente não necessariamente torna a organização mais resiliente](/pt-br/notes/architecture/2026-12-15-why-making-ai-more-resilient-does-not-necessarily-make-the-o.md) — A resiliência de IA diz respeito a saber se a organização consegue continuar entregando resultados quando não pode confiar na sua IA, e não apenas se a IA continua funcionando.
