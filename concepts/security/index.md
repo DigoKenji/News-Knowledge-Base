@@ -12,6 +12,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Differential privacy](/concepts/security/differential-privacy.md) — **draft**
 - [Distinguisher](/concepts/security/distinguisher.md) — **draft**
 - [Pseudonymization](/concepts/security/pseudonymization.md) — **draft**
+- [Cryptographic agility](/concepts/security/cryptographic-agility.md) — **draft**
+- [Post-quantum cryptography](/concepts/security/post-quantum-cryptography.md) — **draft**
 
 ## Identity and access
 
@@ -21,6 +23,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [OpenID Connect](/concepts/security/oidc.md)
 - [Zero-trust architecture](/concepts/security/zero-trust-architecture.md)
 - [Agent identity](/concepts/security/agent-identity.md) — **draft**
+- [Capability binding](/concepts/security/capability-binding.md) — **draft**
+- [Credential-injecting egress proxy](/concepts/security/credential-injecting-egress-proxy.md) — **draft**
 
 ## Application and software security
 
@@ -31,6 +35,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Remote attestation](/concepts/security/remote-attestation.md)
 - [Supply-chain attack](/concepts/security/supply-chain-attack.md)
 - [Threat modeling](/concepts/security/threat-modeling.md)
+- [Exploit primitive](/concepts/security/exploit-primitive.md) — **draft**
 
 ## AI security
 

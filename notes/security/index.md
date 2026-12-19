@@ -1,5 +1,7 @@
 # Notes — Cybersecurity
 
+- [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](/notes/security/2026-12-19-you-cant-leak-an-oidc-token-your-worker-never-sees-oidc-bind.md) — Cloudflare Workers bindings can authenticate to AWS, Google Cloud, Anthropic and OpenAI so Worker code never sees OIDC tokens or provider credentials.
+- [Dynamic Weird Machine Programming](/notes/security/2026-12-19-dynamic-weird-machine-programming.md) — OpenAI shows a model adapting an exploit at runtime made an NGINX HTTP/2 bug reliably exploitable, so exploitability ratings should be revised.
 - [Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](/notes/security/2026-12-12-decision-models-for-security-gemini-leads-jev-is-leaky-and-c.md) — Decision models can guard agent tool calls cheaply, but threshold errors and repeat stability decide which one fits your workload.
 - [Why your AI agent permission model might fail, and how we rebuilt ours twice](/notes/security/2026-12-12-why-your-ai-agent-permission-model-might-fail-and-how-we-reb.md) — Agents acting for a person should inherit that person's access, with guardrails enforced in harness code, while scheduled jobs need their own identities.
 - [Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L](/notes/security/2026-12-05-using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l.md) — Varying where input bytes sit, not only how many, lets AI-assisted cryptanalysis push deeper into AEGIS-128L while the full cipher stays unbroken.

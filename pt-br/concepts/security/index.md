@@ -12,6 +12,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Privacidade diferencial](/pt-br/concepts/security/differential-privacy.md) — **rascunho**
 - [Distinguidor](/pt-br/concepts/security/distinguisher.md) — **rascunho**
 - [Pseudonimização](/pt-br/concepts/security/pseudonymization.md) — **rascunho**
+- [Agilidade criptográfica](/pt-br/concepts/security/cryptographic-agility.md) — **rascunho**
+- [Criptografia pós-quântica](/pt-br/concepts/security/post-quantum-cryptography.md) — **rascunho**
 
 ## Identidade e acesso
 
@@ -21,6 +23,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [OpenID Connect](/pt-br/concepts/security/oidc.md)
 - [Arquitetura zero-trust](/pt-br/concepts/security/zero-trust-architecture.md)
 - [Identidade de agente](/pt-br/concepts/security/agent-identity.md) — **rascunho**
+- [Vínculo de capacidade](/pt-br/concepts/security/capability-binding.md) — **rascunho**
+- [Proxy de saída que injeta credenciais](/pt-br/concepts/security/credential-injecting-egress-proxy.md) — **rascunho**
 
 ## Segurança de aplicações e software
 
@@ -31,6 +35,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Atestação remota](/pt-br/concepts/security/remote-attestation.md)
 - [Ataque à cadeia de suprimentos](/pt-br/concepts/security/supply-chain-attack.md)
 - [Modelagem de ameaças](/pt-br/concepts/security/threat-modeling.md)
+- [Primitiva de exploit](/pt-br/concepts/security/exploit-primitive.md) — **rascunho**
 
 ## Segurança de IA
 

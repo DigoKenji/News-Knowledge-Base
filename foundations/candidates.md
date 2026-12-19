@@ -132,3 +132,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - domain model — first seen in [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
 - bounded context — first seen in [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
 - context map — first seen in [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md)
+- cryptographic agility — first seen in [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md)
+- post-quantum cryptography — first seen in [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md)
+- harvest now decrypt later — first seen in [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md)

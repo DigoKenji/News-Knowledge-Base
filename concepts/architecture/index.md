@@ -17,6 +17,10 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 - ↗ [Data governance and data quality](/concepts/data/data-governance-quality.md) — home: Data & Data Science
 - ↗ [Data model (relational, document, graph)](/concepts/data/data-model.md) — home: Data & Data Science
 
+## Technology architecture
+
+- ↗ [Cryptographic agility](/concepts/security/cryptographic-agility.md) — home: Cybersecurity
+
 ## Software architecture
 
 - [API and API design](/concepts/architecture/api-design.md) — core · **draft**

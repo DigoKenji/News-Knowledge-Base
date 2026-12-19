@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md) — Enterprise architects should design for cryptographic agility, so replacing encryption algorithms does not require redesigning dependent systems.
 - [How we built a composable clinical data layer at Merck & Co., Inc.](/notes/architecture/2026-12-18-how-we-built-a-composable-clinical-data-layer-at-merck-co-in.md) — Composable clinical data layers separate reusable capabilities from specifications, letting Merck automate SDTM datasets and database lock.
 - [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md) — DDD keeps software aligned with business meaning by modeling bounded contexts, aggregates and shared language rather than schemas or frameworks.
 - [Inference in Netflix’s Model Serving: From Classical ML to LLMs](/notes/architecture/2026-12-16-inference-in-netflixs-model-serving-from-classical-ml-to-llm.md) — Netflix moved model inference into a dedicated, standards-based service so every model type shares one inference path.

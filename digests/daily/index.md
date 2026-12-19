@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-19](/digests/daily/2026-12-19.md) — Security theme day: why enterprise architects should prioritize cryptographic agility (Architecture & Governance), dynamic weird machine programming against an NGINX HTTP/2 bug (OpenAI), OIDC bindings that keep tokens out of Worker code (Cloudflare). 3 notes, 5 draft concepts
 - [2026-12-18](/digests/daily/2026-12-18.md) — Cloud theme day: a composable clinical data layer at Merck (AWS Architecture), patching the Linux kernel for 99% faster build cache initialization (Vercel), Meltwater moving Elasticsearch to Graviton4 (AWS Architecture). 3 notes, 2 draft concepts
 - [2026-12-17](/digests/daily/2026-12-17.md) — Data theme day: domain-driven design demystified (ByteByteGo), reusing a migration methodology to move Meta's ads pipelines from batch to streaming (Meta Engineering), petabyte-scale streaming copy from S3 to Hugging Face Buckets (Hugging Face). 3 notes, 3 draft concepts
 - [2026-12-16](/digests/daily/2026-12-16.md) — Backend theme day: how Netflix moved model inference into one standard shared service (Netflix Tech Blog), choosing data consistency models per operation (ByteByteGo), Cloudflare scaling Git to 40 million repos with one Durable Object each (Cloudflare). 3 notes, 1 draft concept
