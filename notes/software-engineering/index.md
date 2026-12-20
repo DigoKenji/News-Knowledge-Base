@@ -1,5 +1,7 @@
 # Notes — Software Engineering Practice
 
+- [Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay](/notes/software-engineering/2026-12-20-rust-anything-automates-incremental-rust-migrations-using-be.md) — Recording a legacy app's real behaviour and gating deployment on exact replay parity makes agent-driven Rust migrations safe.
+- [How Meesho lets AI clear low-risk pull requests](/notes/software-engineering/2026-12-20-how-meesho-lets-ai-clear-low-risk-pull-requests.md) — AI code review earns trust by verifying its own findings against code and by routing higher-risk changes to humans.
 - [When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing](/notes/software-engineering/2026-12-13-when-the-fix-becomes-the-failure-part-1-aging-systems-ai-gen.md) — Change velocity outrunning verification capacity is the central systems risk, more than aging systems alone.
 - [What’s a “software factory” anyway?](/notes/software-engineering/2026-12-13-whats-a-software-factory-anyway.md) — The author argues the 2026 'software factory' wave is mostly better developer tooling, after a long history of failed factories.
 - [Who knew Git would one day be replaced](/notes/software-engineering/2026-12-10-who-knew-git-would-one-day-be-replaced.md) — Git's distributed design assumed human pace; AI agents at scale need heavy state moved to servers, with clients fetching on demand.

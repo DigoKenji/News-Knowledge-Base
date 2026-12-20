@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Before connecting AI to ERP systems, answer these 5 questions](/notes/architecture/2026-12-20-before-connecting-ai-to-erp-systems-answer-these-5-questions.md) — Connecting AI to an ERP creates value only with a clear business case, a competitive edge and ready processes and data.
 - [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md) — Enterprise architects should design for cryptographic agility, so replacing encryption algorithms does not require redesigning dependent systems.
 - [How we built a composable clinical data layer at Merck & Co., Inc.](/notes/architecture/2026-12-18-how-we-built-a-composable-clinical-data-layer-at-merck-co-in.md) — Composable clinical data layers separate reusable capabilities from specifications, letting Merck automate SDTM datasets and database lock.
 - [Domain-Driven Design (DDD) Demystified](/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md) — DDD keeps software aligned with business meaning by modeling bounded contexts, aggregates and shared language rather than schemas or frameworks.

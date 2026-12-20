@@ -19,6 +19,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - ↗ [Domain-driven design (DDD)](/concepts/architecture/domain-driven-design.md) — home: Architecture
 - [Blast radius](/concepts/software-engineering/blast-radius.md) — **draft**
 - [Aggregate](/concepts/software-engineering/aggregate.md) — **draft**
+- [Foreign function interface (FFI)](/concepts/software-engineering/ffi.md) — **draft**
 
 ## Testing
 
@@ -29,6 +30,8 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - ↗ [Chaos engineering](/concepts/backend-systems/chaos-engineering.md) — home: Backend & Systems Engineering
 - ↗ [Deterministic simulation testing](/concepts/backend-systems/deterministic-simulation-testing.md) — home: Backend & Systems Engineering
 - [Latent defect](/concepts/software-engineering/latent-defect.md) — **draft**
+- [Tautological test](/concepts/software-engineering/tautological-test.md) — **draft**
+- [Differential testing](/concepts/software-engineering/differential-testing.md) — **draft**
 
 ## Delivery and operations
 

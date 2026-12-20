@@ -19,6 +19,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Domain-driven design (DDD)](/pt-br/concepts/architecture/domain-driven-design.md) — origem: Arquitetura
 - [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md) — **rascunho**
 - [Agregado](/pt-br/concepts/software-engineering/aggregate.md) — **rascunho**
+- [Interface de função estrangeira (FFI)](/pt-br/concepts/software-engineering/ffi.md) — **rascunho**
 
 ## Testes
 
@@ -29,6 +30,8 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md) — origem: Engenharia de Backend e Sistemas
 - ↗ [Teste de simulação determinística](/pt-br/concepts/backend-systems/deterministic-simulation-testing.md) — origem: Engenharia de Backend e Sistemas
 - [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md) — **rascunho**
+- [Teste tautológico](/pt-br/concepts/software-engineering/tautological-test.md) — **rascunho**
+- [Teste diferencial](/pt-br/concepts/software-engineering/differential-testing.md) — **rascunho**
 
 ## Entrega e operação
 

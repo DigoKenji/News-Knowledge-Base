@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-20
+- **Creation:** Daily run (theme day: software-engineering): 3 notes (1 architecture-lane pick: CIO.com on five questions to answer before connecting AI to ERP systems, filed under application-architecture; 2 software-engineering theme picks: OpenAI on how Meesho lets AI clear low-risk pull requests, and InfoQ on Rust Anything automating incremental Rust migrations with behavioral recording and replay), 3 draft concepts (tautological-test, differential-testing, ffi; native-ai-capabilities and erp-modernization not proposed), 2 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-20.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (low score); PC queue at 5, no refill (cursor stays 20). 311 discovery candidates in the lookback; CIO.com vendor post (Equinix CMO) dropped; no broken feeds.
+
 ## 2026-12-19
 - **Creation:** Daily run (theme day: security): 3 notes (1 architecture-lane pick: Architecture & Governance Magazine on why enterprise architects should prioritize cryptographic agility, filed under technology-architecture; 2 security theme picks: OpenAI on dynamic weird machine programming against an NGINX HTTP/2 bug, and Cloudflare on OIDC bindings that keep tokens out of Worker code), 5 draft concepts (cryptographic-agility, post-quantum-cryptography, exploit-primitive, capability-binding, credential-injecting-egress-proxy), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-19.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 323 discovery candidates in the lookback; TDS article page 403 (architecture pick swapped), no broken feeds.
 

@@ -11,5 +11,5 @@ Os conceitos são agrupados por tema, uma pasta por domínio (como em `notes/`).
 | [Nuvem e Infraestrutura](/pt-br/concepts/cloud-infra/index.md) | 16 | 9 | 13 |
 | [Cibersegurança](/pt-br/concepts/security/index.md) | 41 | 10 | 21 |
 | [Dados e Ciência de Dados](/pt-br/concepts/data/index.md) | 25 | 10 | 22 |
-| [Práticas de Engenharia de Software](/pt-br/concepts/software-engineering/index.md) | 23 | 10 | 21 |
+| [Práticas de Engenharia de Software](/pt-br/concepts/software-engineering/index.md) | 26 | 10 | 24 |
 | [Arquitetura](/pt-br/concepts/architecture/index.md) | 21 | 8 | 16 |

@@ -1,5 +1,6 @@
 # Notas — Arquitetura
 
+- [Antes de conectar a IA a sistemas ERP, responda estas 5 perguntas](/pt-br/notes/architecture/2026-12-20-before-connecting-ai-to-erp-systems-answer-these-5-questions.md) — Conectar IA a um ERP só gera valor com um caso de negócio claro, uma vantagem competitiva e processos e dados prontos.
 - [Especialistas defendem que arquitetos corporativos priorizem a agilidade criptográfica](/pt-br/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md) — Arquitetos corporativos devem projetar para agilidade criptográfica, para que substituir algoritmos de criptografia não exija redesenhar os sistemas dependentes.
 - [Como construímos uma camada de dados clínicos componível na Merck & Co., Inc.](/pt-br/notes/architecture/2026-12-18-how-we-built-a-composable-clinical-data-layer-at-merck-co-in.md) — Camadas de dados clínicos componíveis separam capacidades reutilizáveis de especificações, permitindo que a Merck automatize datasets SDTM e database lock.
 - [Domain-Driven Design (DDD) desmistificado](/pt-br/notes/architecture/2026-12-17-domain-driven-design-ddd-demystified.md) — DDD mantém o software alinhado ao significado de negócio ao modelar Bounded Contexts, Aggregates e linguagem compartilhada, e não schemas ou frameworks.

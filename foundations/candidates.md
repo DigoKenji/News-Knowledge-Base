@@ -135,3 +135,5 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - cryptographic agility — first seen in [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md)
 - post-quantum cryptography — first seen in [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md)
 - harvest now decrypt later — first seen in [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md)
+- Robotic process automation (RPA) — first seen in [Before connecting AI to ERP systems, answer these 5 questions](/notes/architecture/2026-12-20-before-connecting-ai-to-erp-systems-answer-these-5-questions.md)
+- Process maturity — first seen in [Before connecting AI to ERP systems, answer these 5 questions](/notes/architecture/2026-12-20-before-connecting-ai-to-erp-systems-answer-these-5-questions.md)
