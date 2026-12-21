@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-21
+- **Review:** Monday review, digest /digests/review/2026-12-21.md: 18 notes last week (architecture lane 6/6, no empty theme slots, 0 Medium deep dives: both PC runs came back empty), recall questions on 2 of your saves from 3 and 9 Dec. No new articles. Telegram and Notion sent.
+- **Review:** Certification checklist /reviews/2026-12-21-certification.md with 18 draft concepts from the daily runs of 15–20 Dec, waiting for Kenji.
+- **Update:** Concept links: 14 notes named a known concept without linking it (dry run 3, model serving 3, object storage 3, reward hacking, event sourcing, blast radius, embedding, Model Context Protocol); 14 links added (first mention, `concepts:` frontmatter and Concepts list), frontmatter and list mirrored to pt-br. Generic "aggregate", product-name "Model Serving", metaphorical "control plane", headings/reading lists and "verifier"/"calibration"/"tokenization"/"artificial intelligence" in another sense were skipped.
+- **Review:** `complete: no` notes rechecked: the two Pragmatic Engineer notes and ByteByteGo's *The Invisible Systems* are still paywalled previews; no re-expansion.
+
 ## 2026-12-20
 - **Creation:** Daily run (theme day: software-engineering): 3 notes (1 architecture-lane pick: CIO.com on five questions to answer before connecting AI to ERP systems, filed under application-architecture; 2 software-engineering theme picks: OpenAI on how Meesho lets AI clear low-risk pull requests, and InfoQ on Rust Anything automating incremental Rust migrations with behavioral recording and replay), 3 draft concepts (tautological-test, differential-testing, ffi; native-ai-capabilities and erp-modernization not proposed), 2 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-20.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (low score); PC queue at 5, no refill (cursor stays 20). 311 discovery candidates in the lookback; CIO.com vendor post (Equinix CMO) dropped; no broken feeds.
 

@@ -31,6 +31,7 @@ concepts:
 - consistency-models
 - data-governance-quality
 - strangler-fig
+- dry-run
 selected_by: theme
 content: open
 complete: 'yes'
@@ -137,7 +138,7 @@ The article illustrates the rule with two mail carriers splitting a route by pos
 
 > ❌ **Anti-pattern — cutting over on the wall clock:** switching over at a fixed clock time, so the boundary moves whenever one pipeline lags. **Why people do it:** the wall clock is the simplest shared reference, and it is the one that batch cutovers use. **Consequence:** a lagging pipeline can write results on the wrong side of the handover, so results can be missing or duplicated. **Fix:** define the cutover in event time, so the division between pipelines does not depend on processing lag.
 
-After the cutover, the original keeps running in the background as a dry run. It still processes every event, keeps its state current, and logs exactly what it would have written, but it no longer writes to the store that ranking models read. Switching back then needs no rebuilding, because the original is fully up to date. The team can also keep comparing the new pipeline against the original's log after cutover. Because every write records which pipeline made it, gaps and overlaps can be checked afterward.
+After the cutover, the original keeps running in the background as a [dry run](/concepts/software-engineering/dry-run.md). It still processes every event, keeps its state current, and logs exactly what it would have written, but it no longer writes to the store that ranking models read. Switching back then needs no rebuilding, because the original is fully up to date. The team can also keep comparing the new pipeline against the original's log after cutover. Because every write records which pipeline made it, gaps and overlaps can be checked afterward.
 
 > ❌ **Anti-pattern — stopping the original at cutover:** shutting the original pipeline down or letting it stop processing once the new one takes over. **Why people do it:** a retired system is the default end state of a migration. **Consequence:** when a problem appears, the original has stopped writing and the live stream has moved on without it, so rollback requires rebuilding. **Fix:** keep the original processing and logging as a dry run until the final cleanup step.
 
@@ -242,3 +243,4 @@ The article credits a joint effort across Meta's feature engineering, stream pro
 - [Consistency models](/concepts/backend-systems/consistency-models.md)
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Strangler fig migration](/concepts/architecture/strangler-fig.md)
+- [Dry run](/concepts/software-engineering/dry-run.md)

@@ -39,6 +39,7 @@ concepts:
 - transactions-acid
 - data-model
 - aggregate
+- event-sourcing
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -261,7 +262,7 @@ The article notes that DDD looks elegant on a whiteboard, but once deadlines, le
 DDD is not a layered architecture and not a microservices template. It is a modeling discipline for reasoning about complexity where business rules are critical. Teams often reach for it like a new design pattern, which produces models full of terminology but no real meaning. The article lists three symptoms:
 - "We created aggregates for everything" (even when no business invariants existed).
 - "We split into microservices because DDD says Bounded Contexts = microservices."
-- "We implemented event sourcing and CQRS because it's part of DDD, right?"
+- "We implemented [event sourcing](/concepts/backend-systems/event-sourcing.md) and CQRS because it's part of DDD, right?"
 
 The article's rule is that "DDD doesn't prescribe infrastructure. It starts with understanding the domain deeply. Everything else flows from that."
 
@@ -395,3 +396,4 @@ This is your interpretation, not the author's. In an architect's work, bounded c
 - [Transaction and ACID](/concepts/data/transactions-acid.md)
 - [Data model (relational, document, graph)](/concepts/data/data-model.md)
 - [Aggregate](/concepts/software-engineering/aggregate.md)
+- [Event sourcing](/concepts/backend-systems/event-sourcing.md)

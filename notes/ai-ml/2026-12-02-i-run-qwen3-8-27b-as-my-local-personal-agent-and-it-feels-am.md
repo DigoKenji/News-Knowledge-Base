@@ -42,6 +42,7 @@ concepts:
 - large-language-model
 - local-inference
 - linear-attention
+- model-serving
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -75,7 +76,7 @@ The author is not running a datacenter. He runs a Mac Studio with an Apple M4 Ma
 > 🔎 Added context: On a separate-VRAM card, the model weights have to fit in the card's own memory, which is usually much smaller than system RAM. A shared pool removes that split.
 
 ### Ollama
-The stack is a short list: Ollama for local model serving (Qwen3.8–27B, quantized), Letta as the personal-agent harness, optional MLX builds for Apple-native runtimes, and human approval on anything that writes files or runs shell commands. The author stresses what is missing: no vLLM cluster, no Kubernetes and no orchestration. The setup is "a model on the machine, and an agent layer that remembers who I am".
+The stack is a short list: Ollama for local [model serving](/concepts/ai-ml/model-serving.md) (Qwen3.8–27B, quantized), Letta as the personal-agent harness, optional MLX builds for Apple-native runtimes, and human approval on anything that writes files or runs shell commands. The author stresses what is missing: no vLLM cluster, no Kubernetes and no orchestration. The setup is "a model on the machine, and an agent layer that remembers who I am".
 
 > 🔎 Added context: Ollama is an open-source tool that downloads and serves local models behind a simple API, so other tools can call them.
 
@@ -219,3 +220,4 @@ This is your interpretation, not the author's. For an architect, the useful part
 - [Large language model and foundation model](/concepts/ai-ml/large-language-model.md)
 - [Local inference](/concepts/ai-ml/local-inference.md)
 - [Linear attention](/concepts/ai-ml/linear-attention.md)
+- [Model serving](/concepts/ai-ml/model-serving.md)

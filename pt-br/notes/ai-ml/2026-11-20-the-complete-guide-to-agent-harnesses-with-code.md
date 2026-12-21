@@ -28,6 +28,7 @@ concepts:
 - ai-agent
 - fine-tuning
 - distillation
+- dry-run
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -393,3 +394,4 @@ Seu trabalho de arquitetura enfrenta a mesma lacuna entre regras declaradas e re
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
 - [Destilação](/pt-br/concepts/ai-ml/distillation.md)
+- [Simulação (dry run)](/pt-br/concepts/software-engineering/dry-run.md)

@@ -28,6 +28,7 @@ concepts:
 - identity-access-management
 - encryption
 - time-travel
+- object-storage
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -66,7 +67,7 @@ A medallion architecture organizes data into bronze, silver and gold layers, and
 > 🔎 Added context: The bronze, silver and gold names are conventional labels; the article describes what each layer holds rather than defining the term.
 
 ### Apache Iceberg tables on Amazon S3
-> 🔎 Added context: Apache Iceberg is an open table format whose metadata records which data files make up each table version, which enables commits and snapshots over files in object storage.
+> 🔎 Added context: Apache Iceberg is an open table format whose metadata records which data files make up each table version, which enables commits and snapshots over files in [object storage](/concepts/cloud-infra/object-storage.md).
 
 The article uses Iceberg for all three layers, so one format governs ingestion, transformation and gold aggregates. Amazon S3 holds the data, and the AWS Glue Data Catalog registers table metadata across the layers.
 
@@ -268,3 +269,4 @@ This is your interpretation, not the author's: the two-path gold split is a reus
 - [Identity and access management (IAM)](/concepts/security/identity-access-management.md)
 - [Encryption](/concepts/security/encryption.md)
 - [Time travel](/concepts/data/time-travel.md)
+- [Object storage](/concepts/cloud-infra/object-storage.md)

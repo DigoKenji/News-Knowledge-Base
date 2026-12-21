@@ -28,6 +28,7 @@ concepts:
 - encryption
 - time-travel
 - optimistic-concurrency
+- object-storage
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -291,3 +292,6 @@ Este é o padrão para um feed de dados de referência quase em tempo real em um
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 - [Viagem no tempo](/pt-br/concepts/data/time-travel.md)
 - [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md)
+
+## 🔗 Conceitos
+- [Armazenamento de objetos](/pt-br/concepts/cloud-infra/object-storage.md)

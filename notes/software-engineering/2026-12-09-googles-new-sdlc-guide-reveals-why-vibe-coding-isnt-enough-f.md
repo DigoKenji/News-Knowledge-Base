@@ -50,6 +50,7 @@ concepts:
 - software-testing
 - version-control-code-review
 - vibe-coding
+- model-context-protocol
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -131,7 +132,7 @@ The article lists five parts of the harness:
 - **Guardrails:** hard constraints and deterministic checks at key points, such as blocking unsafe actions or failing a build.
 - **Feedback loops:** test results, logs and evals that route failures back to the agent so it can correct itself.
 
-> 🔎 Added context: MCP (Model Context Protocol) is an open protocol that standardises how AI applications connect to external tools and data sources.
+> 🔎 Added context: MCP ([Model Context Protocol](/concepts/ai-ml/model-context-protocol.md)) is an open protocol that standardises how AI applications connect to external tools and data sources.
 
 ### Why the harness matters
 The harness is the part you control. The article reports, via summaries of the paper, that one team moved a coding agent from outside the top 30 to the top 5 on Terminal Bench 2.0 by changing only the harness, with no model change. Another study reported a gain of 13.7 points just from tuning the system prompt, tools and middleware around a fixed model.
@@ -287,3 +288,4 @@ System design, specification writing, debugging, automated testing, code review,
 - [Software testing](/concepts/software-engineering/software-testing.md)
 - [Version control and code review](/concepts/software-engineering/version-control-code-review.md)
 - [Vibe coding](/concepts/software-engineering/vibe-coding.md)
+- [Model Context Protocol (MCP)](/concepts/ai-ml/model-context-protocol.md)

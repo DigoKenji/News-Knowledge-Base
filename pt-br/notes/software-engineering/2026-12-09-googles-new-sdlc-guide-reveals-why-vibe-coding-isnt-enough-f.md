@@ -49,6 +49,7 @@ concepts:
 - software-testing
 - version-control-code-review
 - vibe-coding
+- model-context-protocol
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -288,3 +289,4 @@ Design de sistemas, escrita de especificações, depuração, testes automatizad
 - [Teste de software](/pt-br/concepts/software-engineering/software-testing.md)
 - [Controle de versão e revisão de código](/pt-br/concepts/software-engineering/version-control-code-review.md)
 - [Vibe coding](/pt-br/concepts/software-engineering/vibe-coding.md)
+- [Model Context Protocol (MCP)](/pt-br/concepts/ai-ml/model-context-protocol.md)

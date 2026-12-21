@@ -26,6 +26,7 @@ concepts:
 - feature-store
 - inference-tradeoffs
 - serverless
+- model-serving
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -77,7 +78,7 @@ At training time, the `create_training_set` API retrieves feature values as they
 > 🔎 Added context: Future data leakage means a training example is built with information that would not have been available when its label occurred. The model then learns from signal it will not have at prediction time.
 
 ### Online lookup by customer_id
-At inference time, the Model Serving endpoint fetches batch features from the online store using `customer_id`. The article notes that both workflows use the same feature definitions, which avoids inconsistencies between separately implemented offline and online transformations.
+At inference time, the [Model Serving](/concepts/ai-ml/model-serving.md) endpoint fetches batch features from the online store using `customer_id`. The article notes that both workflows use the same feature definitions, which avoids inconsistencies between separately implemented offline and online transformations.
 
 ## Real-time next-best-offer recommendations
 The accelerator implements a real-time NBO recommender for retail banking. As a customer browses accounts, explores credit cards or uses a loan calculator, the system ranks a catalog of offers, including credit card upgrades, savings products and personal loans, and recommends the most relevant one during the session. The recommender combines stable customer context, such as balances, spending, tenure and risk band, with recent clickstream activity that captures in-session intent. A single ranking model uses both types of data, and Feature Views keep the definitions consistent across offline training and online serving.
@@ -227,3 +228,4 @@ Any architecture where batch training and online inference share features faces 
 
 ## 🔗 Concepts
 - [Serverless](/concepts/cloud-infra/serverless.md)
+- [Model serving](/concepts/ai-ml/model-serving.md)

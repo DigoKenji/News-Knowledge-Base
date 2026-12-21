@@ -28,6 +28,7 @@ concepts:
 - identity-access-management
 - encryption
 - time-travel
+- object-storage
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -270,3 +271,4 @@ Esta é a sua interpretação, não a do autor: a divisão em dois caminhos na g
 - [Gestão de identidades e acessos (IAM)](/pt-br/concepts/security/identity-access-management.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 - [Viagem no tempo](/pt-br/concepts/data/time-travel.md)
+- [Armazenamento de objetos](/pt-br/concepts/cloud-infra/object-storage.md)

@@ -25,6 +25,7 @@ concepts:
 - llm-as-a-judge
 - fine-tuning
 - position-bias
+- reward-hacking
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d810a8885c55d50d4cd8a
@@ -75,7 +76,7 @@ Build scenarios from observed usage, red-team transcripts and incident reports, 
 ## Run
 
 ### Keep measures internally valid
-Avoid contamination (use data newer than the training cutoff), close shortcuts such as reward hacking, and randomize details like answer order. Single-turn suites sit at 94% to 98% harmless response rates, so make saturated evals harder while preserving the construct, not with trick questions.
+Avoid contamination (use data newer than the training cutoff), close shortcuts such as [reward hacking](/concepts/ai-ml/reward-hacking.md), and randomize details like answer order. Single-turn suites sit at 94% to 98% harmless response rates, so make saturated evals harder while preserving the construct, not with trick questions.
 
 ### Carefully calibrate your grader
 Most modern evals use another model as an [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md), since no human team can read every transcript. Graders can fail silently, so the post recommends:
@@ -121,3 +122,4 @@ Reviewing self-harm transcripts, Anthropic saw Claude sometimes implicitly valid
 ## 🔗 Concepts
 - [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
 - [Position bias](/concepts/ai-ml/position-bias.md)
+- [Reward hacking](/concepts/ai-ml/reward-hacking.md)

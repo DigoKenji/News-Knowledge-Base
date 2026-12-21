@@ -23,6 +23,7 @@ domain: ai-ml
 subdomain: llm-engineering
 concepts:
 - inference-tradeoffs
+- dry-run
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -189,3 +190,6 @@ Esta é a sua interpretação, não a do autor. O padrão mais transferível é 
 - Limiares de confiança e predição seletiva — como decidir quando a resposta de um modelo é boa o bastante para agir sobre ela.
 - Compactação de contexto para agentes de programação — o que manter e o que descartar em sessões longas com uso de ferramentas.
 - Pipelines de resumir e depois classificar — quando dividir o trabalho entre dois modelos ajuda em custo e clareza.
+
+## 🔗 Conceitos
+- [Simulação (dry run)](/pt-br/concepts/software-engineering/dry-run.md)

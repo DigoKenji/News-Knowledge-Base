@@ -45,6 +45,7 @@ concepts:
 - answer-coverage
 - abstention
 - quantization
+- model-serving
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -65,7 +66,7 @@ The authors do not propose a new model. They integrate existing open-source part
 Users reach a lightweight portal virtual machine (4 vCPU, 7.5 GiB RAM, no GPUs) that runs nginx with TLS, Open WebUI, a LiteLLM gateway and Postgres. The portal authenticates, meters and routes requests, and its CPU sits about 99% idle. Model work runs on a separate compute plane: one Lenovo server (NODE029) with four NVIDIA H100 80 GB GPUs, reached through an encrypted link from the HPC login node. In the evaluated setup, GPU 0 serves GPT-OSS-20B through vLLM for coding and API use, GPUs 1 and 2 host Ollama models (Qwen, Nemotron, Gemma and Llama), and GPU 3 is unused after an image-generation stack was removed. A scheduler that lets vLLM jobs use spare cluster GPUs is only a proposed extension.
 
 ### Serving and routing stack
-Open WebUI is the interactive front end: chat, custom model presets and Knowledge collections. LiteLLM sits between clients and the model servers, routes requests and mediates API keys; the authors say it is configured for usage tracking, budgets and content controls but did not audit those functions. vLLM and Ollama are the engines that run the models. vLLM builds on PagedAttention, a memory-management method for model serving. The paper stresses that an API call to a base model is not the same as a request to a Knowledge-enabled Open WebUI preset, which is mediated by Open WebUI and does not appear as a LiteLLM model ID.
+Open WebUI is the interactive front end: chat, custom model presets and Knowledge collections. LiteLLM sits between clients and the model servers, routes requests and mediates API keys; the authors say it is configured for usage tracking, budgets and content controls but did not audit those functions. vLLM and Ollama are the engines that run the models. vLLM builds on PagedAttention, a memory-management method for [model serving](/concepts/ai-ml/model-serving.md). The paper stresses that an API call to a base model is not the same as a request to a Knowledge-enabled Open WebUI preset, which is mediated by Open WebUI and does not appear as a LiteLLM model ID.
 
 ### Retrieval path (RAG)
 Retrieval-augmented generation (RAG) means finding relevant documents at question time and putting them in the model's prompt, so it answers from that text rather than from memory alone. Here, documents are split into chunks, embedded and stored in an Open WebUI collection; the user's question retrieves matching chunks, and the model answers with them. In the SciQ test, the collection held only supporting passages, with questions and answer keys withheld. In the institutional-document test, only the six source documents were loaded. The RAG endpoint returns source metadata for every request, but the authors note that metadata presence does not prove the passages were relevant or that the answer was faithful to them.
@@ -160,3 +161,6 @@ This is interpretation, not the authors' claim. The reusable idea is the split b
 - [Answer coverage](/concepts/ai-ml/answer-coverage.md)
 - [Abstention](/concepts/ai-ml/abstention.md)
 - [Quantization](/concepts/ai-ml/quantization.md)
+
+## 🔗 Concepts
+- [Model serving](/concepts/ai-ml/model-serving.md)

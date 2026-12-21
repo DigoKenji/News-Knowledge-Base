@@ -29,6 +29,7 @@ concepts:
 - encryption
 - time-travel
 - optimistic-concurrency
+- object-storage
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -54,7 +55,7 @@ Kinesis Data Streams is a managed, durable stream that sits between the CDC engi
 Firehose reads change events from the stream, batches them, optionally transforms each batch with Lambda, writes Parquet files to the Iceberg table, applies each insert, update and delete, and commits a new snapshot. The article's point is that you build no separate application and manage no servers for that delivery step. Its batching is governed by a buffer size and interval, covered under the processing section below.
 
 ### Apache Iceberg
-Iceberg is an open table format whose data files and metadata live on object storage. The article credits it with ACID transactions and [time travel](/concepts/data/time-travel.md), which it calls useful for regulatory requirements. Because the tables are open and cataloged in the AWS Glue Data Catalog, any Iceberg-compatible engine can read them. The template requires format-version 2 and a unique key.
+Iceberg is an open table format whose data files and metadata live on [object storage](/concepts/cloud-infra/object-storage.md). The article credits it with ACID transactions and [time travel](/concepts/data/time-travel.md), which it calls useful for regulatory requirements. Because the tables are open and cataloged in the AWS Glue Data Catalog, any Iceberg-compatible engine can read them. The template requires format-version 2 and a unique key.
 > 🔎 Added context: An Iceberg table records each commit as a snapshot, so readers see a consistent state. Time travel reads an earlier snapshot, which is what the article means by time travel.
 
 ### Amazon S3 and Parquet
@@ -290,3 +291,6 @@ This is the pattern for a near-real-time reference-data feed into a multi-engine
 - [Encryption](/concepts/security/encryption.md)
 - [Time travel](/concepts/data/time-travel.md)
 - [Optimistic concurrency](/concepts/data/optimistic-concurrency.md)
+
+## 🔗 Concepts
+- [Object storage](/concepts/cloud-infra/object-storage.md)

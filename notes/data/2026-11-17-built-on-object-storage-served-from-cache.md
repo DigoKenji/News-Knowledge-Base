@@ -22,6 +22,7 @@ domain: data
 subdomain: databases
 concepts:
 - consensus
+- object-storage
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -29,7 +30,7 @@ notion_url: https://app.notion.com/p/41cbaf74172d81bba857cafc95625f28
 ---
 
 ## 🎯 Core thesis
-A database built on object storage does not have to read from object storage to answer queries. In Lakebase Postgres, 99.99999% of page accesses are served from local caches on the compute node or the pageservers.
+A database built on [object storage](/concepts/cloud-infra/object-storage.md) does not have to read from object storage to answer queries. In Lakebase Postgres, 99.99999% of page accesses are served from local caches on the compute node or the pageservers.
 
 ## 🧭 Why the author wrote it
 The common objection is that Postgres issues many small, latency-sensitive reads, object storage takes hundreds of milliseconds per read, and so a Postgres built on object storage must be slow. The article accepts the premise and rejects the conclusion, which only follows if every read goes to object storage. If the thesis holds, object storage can supply durability, bottomless storage, instant branches and restores, and one copy of data shared with analytics, without taxing query latency.
@@ -170,3 +171,6 @@ This is your interpretation, not the author's. For an architect deciding whether
 - Log-structured merge trees — the write path behind pageserver storage.
 - Paxos and quorum commit — the consensus behind safekeeper failover.
 - [Consensus](/concepts/backend-systems/consensus.md)
+
+## 🔗 Concepts
+- [Object storage](/concepts/cloud-infra/object-storage.md)

@@ -59,6 +59,7 @@ concepts:
 - data-governance-quality
 - pseudonymization
 - reverse-proxy
+- embedding
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -383,3 +384,6 @@ Esta é a sua interpretação, não a do autor. Onde as regras de residência en
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Pseudonimização](/pt-br/concepts/security/pseudonymization.md)
 - [Proxy Reverso](/pt-br/concepts/backend-systems/reverse-proxy.md)
+
+## 🔗 Conceitos
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)

@@ -45,6 +45,7 @@ concepts:
 - answer-coverage
 - abstention
 - quantization
+- model-serving
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -162,3 +163,6 @@ Esta é uma interpretação, não uma afirmação dos autores. A ideia reutiliz�
 - [Cobertura de respostas](/pt-br/concepts/ai-ml/answer-coverage.md)
 - [Abstenção](/pt-br/concepts/ai-ml/abstention.md)
 - [Quantização](/pt-br/concepts/ai-ml/quantization.md)
+
+## 🔗 Conceitos
+- [Model serving](/pt-br/concepts/ai-ml/model-serving.md)

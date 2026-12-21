@@ -26,6 +26,7 @@ concepts:
 - feature-store
 - inference-tradeoffs
 - serverless
+- model-serving
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -229,3 +230,4 @@ Qualquer arquitetura em que treinamento batch e inferência online compartilham 
 
 ## 🔗 Conceitos
 - [Serverless (sem servidor)](/pt-br/concepts/cloud-infra/serverless.md)
+- [Model serving](/pt-br/concepts/ai-ml/model-serving.md)

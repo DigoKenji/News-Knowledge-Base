@@ -28,6 +28,7 @@ concepts:
 - ai-agent
 - fine-tuning
 - distillation
+- dry-run
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -217,7 +218,7 @@ def remember(kind, key, value):
 
 A verification loop is a second pass over the agent's output by something that can report a problem but cannot fix it. The author's warning is that a reviewer with write access will quietly repair what it finds. That looks efficient but removes the signal, because you can no longer tell which work was right and which was wrong and patched.
 
-The second pattern is the dry run. For anything irreversible, the tool takes a flag that defaults to describing the action, and it acts only when the flag is explicitly turned off. A forgotten flag is then harmless.
+The second pattern is the [dry run](/concepts/software-engineering/dry-run.md). For anything irreversible, the tool takes a flag that defaults to describing the action, and it acts only when the flag is explicitly turned off. A forgotten flag is then harmless.
 
 ```py
 def execute(call):
@@ -391,3 +392,4 @@ Your architecture work faces the same gap between stated and enforced rules when
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
 - [Distillation](/concepts/ai-ml/distillation.md)
+- [Dry run](/concepts/software-engineering/dry-run.md)

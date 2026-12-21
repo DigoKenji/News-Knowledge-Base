@@ -23,6 +23,7 @@ domain: ai-ml
 subdomain: llm-engineering
 concepts:
 - inference-tradeoffs
+- dry-run
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -129,7 +130,7 @@ The author would test compaction by returning to an earlier requirement after co
 Jarrod Watts built a bot that uses Jev to decide whether to buy or sell based on an asset pair's price feed. He says it executes real trades through Kuru's order book on Monad, aiming at the chain's 300ms block interval. The model supplies the decision, and the surrounding application places the order. The author finds it a good demonstration of how quickly model output can feed into other software.
 
 ### Decision loop and latency budget
-The loop is: read the price feed, ask the model for a buy or sell, execute, and repeat each block. The 300ms block interval sets the time budget for the whole cycle, not just for the model call. The article's Jev Trader demo includes a dry run mode and a standing instruction to submit a bid or ask on the MON/USDC order book every block, with no option to abstain.
+The loop is: read the price feed, ask the model for a buy or sell, execute, and repeat each block. The 300ms block interval sets the time budget for the whole cycle, not just for the model call. The article's Jev Trader demo includes a [dry run](/concepts/software-engineering/dry-run.md) mode and a standing instruction to submit a bid or ask on the MON/USDC order book every block, with no option to abstain.
 
 ### Why a fast decision says little about profit
 The author is more interested in the implementation than in making money. A fast buy or sell tells us little about whether it is profitable. Evaluation needs results over time, including trading costs and the outcomes when prices move against the bot. His own experiment would stay in simulation: log every decision, compare it with a simple fixed strategy, and look for where the model repeatedly makes poor choices. Even an unprofitable result could teach something about building a responsive decision loop, but he would want the performance chart next to the latency chart before getting excited.
@@ -187,3 +188,6 @@ This is your interpretation, not the author's. The most transferable pattern is 
 - Confidence thresholds and selective prediction — how to decide when a model's answer is good enough to act on.
 - Context compaction for coding agents — what to keep and what to drop from long tool-using sessions.
 - Summarize-then-classify pipelines — when splitting work between two models helps cost and clarity.
+
+## 🔗 Concepts
+- [Dry run](/concepts/software-engineering/dry-run.md)

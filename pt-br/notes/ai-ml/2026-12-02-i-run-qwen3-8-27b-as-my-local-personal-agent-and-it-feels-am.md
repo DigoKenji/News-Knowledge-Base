@@ -42,6 +42,7 @@ concepts:
 - large-language-model
 - local-inference
 - linear-attention
+- model-serving
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -221,3 +222,4 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto, a parte útil
 - [Modelo de linguagem de grande porte e modelo de fundação](/pt-br/concepts/ai-ml/large-language-model.md)
 - [Inferência local](/pt-br/concepts/ai-ml/local-inference.md)
 - [Atenção linear](/pt-br/concepts/ai-ml/linear-attention.md)
+- [Model serving](/pt-br/concepts/ai-ml/model-serving.md)

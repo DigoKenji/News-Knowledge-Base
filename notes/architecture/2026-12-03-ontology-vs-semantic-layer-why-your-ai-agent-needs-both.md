@@ -41,6 +41,7 @@ concepts:
 - rag
 - semantic-layer
 - ai-agent
+- blast-radius
 selected_by: medium (PC run)
 content: member-session
 complete: 'yes'
@@ -92,7 +93,7 @@ An ontology also reconciles names across systems. CRM says Customer, ERP says Cl
 > ❌ **Anti-pattern — Assuming a full enterprise ontology is the entry point:** the article's own description of the Palantir model shows a heavy build. **Why people do it:** the ontology category is well known and the result is impressive. **Consequence:** the article reports six to eighteen months for a full build, with forward-deployed engineers, hand modeling and scarce formal-logic skills. **Fix:** start with a smaller model and grow it, as the article recommends later.
 
 ## Semantic Layer: Metrics, Logic, and Numbers That Agree
-The author traces the semantic layer to Business Objects' "Universe" in the 1990s, which hid complex schemas behind business language. The problem is unchanged: teams compute revenue differently and trust erodes. What has changed is the blast radius, since inconsistent definitions now feed AI-generated numbers into decision reports.
+The author traces the semantic layer to Business Objects' "Universe" in the 1990s, which hid complex schemas behind business language. The problem is unchanged: teams compute revenue differently and trust erodes. What has changed is the [blast radius](/concepts/software-engineering/blast-radius.md), since inconsistent definitions now feed AI-generated numbers into decision reports.
 
 ### Semantic layer components
 The article describes four parts. A metadata repository maps cryptic names such as mrr_calc_v3 to business terms such as monthly recurring revenue. A business logic engine holds each formula once and reuses it. Query translation generates the joins and filters. Access control applies row- and column-level permissions consistently.
@@ -243,3 +244,6 @@ Your AI governance background and your architecture work both meet here: metric 
 - [rag](/concepts/ai-ml/rag.md)
 - [semantic-layer](/concepts/data/semantic-layer.md)
 - [AI agent](/concepts/ai-ml/ai-agent.md)
+
+## 🔗 Concepts
+- [Blast radius](/concepts/software-engineering/blast-radius.md)

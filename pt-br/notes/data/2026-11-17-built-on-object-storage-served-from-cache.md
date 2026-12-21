@@ -22,6 +22,7 @@ domain: data
 subdomain: databases
 concepts:
 - consensus
+- object-storage
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -172,3 +173,6 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto que decide se 
 - Log-structured merge trees — o caminho de escrita por trás do armazenamento dos pageservers.
 - Paxos e commit por quórum — o consenso por trás do failover dos safekeepers.
 - [Consenso](/pt-br/concepts/backend-systems/consensus.md)
+
+## 🔗 Conceitos
+- [Armazenamento de objetos](/pt-br/concepts/cloud-infra/object-storage.md)

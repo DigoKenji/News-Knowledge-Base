@@ -59,6 +59,7 @@ concepts:
 - data-governance-quality
 - pseudonymization
 - reverse-proxy
+- embedding
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -102,7 +103,7 @@ The author sets out four requirements that conflict:
 The author adds that the design is a technical risk-reduction measure, not a legal determination. Whether it meets a given organisation's obligations depends on sector, data categories and legal interpretation.
 
 ## Architecture overview
-The architecture implements a six-stage lifecycle: request, detect, tokenize, infer, re-hydrate and respond. It runs across two infrastructure offerings. The Local Zone runs five EC2 hosts: a NAT instance, the backend orchestrator, a PII detection host (GLiNER and PaddleOCR), a vision host (Gemma 4 E2B and an embedding model on vLLM), and a Vault host (HashiCorp Vault and PostgreSQL). The Region side holds the Bedrock and Amazon SNS interface endpoints, Bedrock with Guardrails, and, in the default identity mode, an Amazon Cognito user pool.
+The architecture implements a six-stage lifecycle: request, detect, tokenize, infer, re-hydrate and respond. It runs across two infrastructure offerings. The Local Zone runs five EC2 hosts: a NAT instance, the backend orchestrator, a PII detection host (GLiNER and PaddleOCR), a vision host (Gemma 4 E2B and an [embedding](/concepts/ai-ml/embedding.md) model on vLLM), and a Vault host (HashiCorp Vault and PostgreSQL). The Region side holds the Bedrock and Amazon SNS interface endpoints, Bedrock with Guardrails, and, in the default identity mode, an Amazon Cognito user pool.
 
 > 🔎 Added context: the article refers to a diagram of the end-to-end flow, which is not in the extracted text.
 
@@ -381,3 +382,6 @@ This is your interpretation, not the author's. Where residency rules meet manage
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Pseudonymization](/concepts/security/pseudonymization.md)
 - [Reverse Proxy](/concepts/backend-systems/reverse-proxy.md)
+
+## 🔗 Concepts
+- [Embedding](/concepts/ai-ml/embedding.md)

@@ -25,6 +25,7 @@ concepts:
 - llm-as-a-judge
 - fine-tuning
 - position-bias
+- reward-hacking
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d810a8885c55d50d4cd8a
@@ -122,3 +123,4 @@ Ao revisar transcrições sobre automutilação, a Anthropic percebeu que o Clau
 ## 🔗 Conceitos
 - [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
 - [Viés de posição](/pt-br/concepts/ai-ml/position-bias.md)
+- [Reward hacking](/pt-br/concepts/ai-ml/reward-hacking.md)

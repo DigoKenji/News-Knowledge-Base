@@ -40,6 +40,7 @@ concepts:
 - rag
 - semantic-layer
 - ai-agent
+- blast-radius
 selected_by: medium (PC run)
 content: member-session
 complete: 'yes'
@@ -244,3 +245,6 @@ Sua experiência em governança de IA e seu trabalho em arquitetura se encontram
 - [rag](/pt-br/concepts/ai-ml/rag.md)
 - [semantic-layer](/pt-br/concepts/data/semantic-layer.md)
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+
+## 🔗 Conceitos
+- [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md)

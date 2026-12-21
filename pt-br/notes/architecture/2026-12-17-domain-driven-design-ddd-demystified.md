@@ -38,6 +38,7 @@ concepts:
 - transactions-acid
 - data-model
 - aggregate
+- event-sourcing
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -396,3 +397,4 @@ Esta é a sua interpretação, não a do autor. No trabalho de um arquiteto, bou
 - [Transação e ACID](/pt-br/concepts/data/transactions-acid.md)
 - [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)
 - [Aggregate](/pt-br/concepts/software-engineering/aggregate.md)
+- [Event sourcing](/pt-br/concepts/backend-systems/event-sourcing.md)
