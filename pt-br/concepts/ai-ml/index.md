@@ -86,6 +86,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Identidade de agente](/pt-br/concepts/security/agent-identity.md) — origem: Cibersegurança
 - ↗ [Guarda de chamadas de ferramenta](/pt-br/concepts/security/tool-call-guard.md) — origem: Cibersegurança
 - [Ralph loop](/pt-br/concepts/ai-ml/ralph-loop.md) — **rascunho**
+- [Ciclo de verificação](/pt-br/concepts/ai-ml/verification-loop.md) — **rascunho**
 
 ## Avaliação
 

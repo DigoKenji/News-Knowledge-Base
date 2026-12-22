@@ -86,6 +86,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - ↗ [Agent identity](/concepts/security/agent-identity.md) — home: Cybersecurity
 - ↗ [Tool-call guard](/concepts/security/tool-call-guard.md) — home: Cybersecurity
 - [Ralph loop](/concepts/ai-ml/ralph-loop.md) — **draft**
+- [Verification loop](/concepts/ai-ml/verification-loop.md) — **draft**
 
 ## Evaluation
 

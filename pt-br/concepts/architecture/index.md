@@ -17,6 +17,10 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md) — origem: Dados e Ciência de Dados
 - ↗ [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md) — origem: Dados e Ciência de Dados
 
+## Arquitetura de aplicações
+
+- [Banco de dados de integração](/pt-br/concepts/architecture/integration-database.md) — **rascunho**
+
 ## Arquitetura de tecnologia
 
 - ↗ [Agilidade criptográfica](/pt-br/concepts/security/cryptographic-agility.md) — origem: Cibersegurança

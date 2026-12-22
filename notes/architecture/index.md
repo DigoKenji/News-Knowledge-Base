@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz](/notes/architecture/2026-12-22-ai-assisted-discovery-of-legacy-systems-recovering-business.md) — AI agents can map legacy systems fast, but humans must decide boundaries, data ownership and where extraction starts.
 - [Before connecting AI to ERP systems, answer these 5 questions](/notes/architecture/2026-12-20-before-connecting-ai-to-erp-systems-answer-these-5-questions.md) — Connecting AI to an ERP creates value only with a clear business case, a competitive edge and ready processes and data.
 - [Experts Make Argument for Enterprise Architects to Prioritize Cryptographic Agility](/notes/architecture/2026-12-19-experts-make-argument-for-enterprise-architects-to-prioritiz.md) — Enterprise architects should design for cryptographic agility, so replacing encryption algorithms does not require redesigning dependent systems.
 - [How we built a composable clinical data layer at Merck & Co., Inc.](/notes/architecture/2026-12-18-how-we-built-a-composable-clinical-data-layer-at-merck-co-in.md) — Composable clinical data layers separate reusable capabilities from specifications, letting Merck automate SDTM datasets and database lock.

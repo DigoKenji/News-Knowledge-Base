@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-22](/digests/daily/2026-12-22.md) — AI/ML theme day: AI-assisted discovery of a legacy ERP, Apache OFBiz (InfoQ), when verification loops help or hurt agent workflows (arXiv), measuring human oversight of agent-run AI research (OpenAI). 3 notes, 2 draft concepts
 - [2026-12-20](/digests/daily/2026-12-20.md) — Software engineering theme day: five questions before connecting AI to ERP systems (CIO.com), how Meesho lets AI clear low-risk pull requests (OpenAI), Rust Anything's record-and-replay Rust migrations (InfoQ). 3 notes, 3 draft concepts
 - [2026-12-19](/digests/daily/2026-12-19.md) — Security theme day: why enterprise architects should prioritize cryptographic agility (Architecture & Governance), dynamic weird machine programming against an NGINX HTTP/2 bug (OpenAI), OIDC bindings that keep tokens out of Worker code (Cloudflare). 3 notes, 5 draft concepts
 - [2026-12-18](/digests/daily/2026-12-18.md) — Cloud theme day: a composable clinical data layer at Merck (AWS Architecture), patching the Linux kernel for 99% faster build cache initialization (Vercel), Meltwater moving Elasticsearch to Graviton4 (AWS Architecture). 3 notes, 2 draft concepts

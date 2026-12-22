@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-22
+- **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick: InfoQ on AI-assisted discovery of legacy systems in Apache OFBiz, filed under application-architecture; 2 ai-ml theme picks: arXiv 2612.35337 on when verification loops help or hurt agentic workflows, and OpenAI on measuring human oversight of agent-mediated AI research), 2 draft concepts (integration-database, verification-loop; oversight-comprehension mapped to human-in-the-loop), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-22.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (both score 1); PC queue at 5, no refill (cursor stays 20). 311 discovery candidates (298 in the 7-day lookback); Netflix Tech Blog feed returned HTTP 403. Uber Engineering posts were not scored: the page parser missed absolute links and reported no posts, although 4 fall in the lookback (hidden-llm-backdoors 12-21, service-to-service-authorization 12-18, uber-swe-benchmark 12-16, scaling-workload-authentication 12-15); recent runs that logged 0 Uber posts probably missed them too.
+
 ## 2026-12-21
 - **Review:** Monday review, digest /digests/review/2026-12-21.md: 18 notes last week (architecture lane 6/6, no empty theme slots, 0 Medium deep dives: both PC runs came back empty), recall questions on 2 of your saves from 3 and 9 Dec. No new articles. Telegram and Notion sent.
 - **Review:** Certification checklist /reviews/2026-12-21-certification.md with 18 draft concepts from the daily runs of 15–20 Dec, waiting for Kenji.

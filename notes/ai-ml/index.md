@@ -1,5 +1,7 @@
 # Notes — AI/ML Engineering
 
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](/notes/ai-ml/2026-12-22-staying-in-the-loop-measuring-human-oversight-of-agent-media.md) — Agents now make consequential research decisions that researchers often cannot explain, so oversight must be measured, not assumed.
+- [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](/notes/ai-ml/2026-12-22-verification-loops-in-agentic-workflows-when-they-help-when.md) — Verification loops can improve or damage multi-step LLM workflows; local checks guarantee no harm only under stated conditions on downstream slopes.
 - [Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution](/notes/ai-ml/2026-12-15-active-tool-discovery-and-retrieval-for-llm-agents-from-rele.md) — Showing an LLM agent its unmet prerequisites does not make it retrieve them; letting a dependency model pick the next tool lifts completion.
 - [NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore](/notes/ai-ml/2026-12-15-neurips-2026-keynote-evals-the-rest-of-the-iceberg-and-horiz.md) — Single aggregated eval scores hide grader errors, infra noise, scope penalties and unreliability; judge them on validity, reliability and effort.
 - [MCP 2.0: The BIGGEST MCP Upgrade Yet Just Dropped](/notes/ai-ml/2026-12-10-mcp-2-0-the-biggest-mcp-upgrade-yet-just-dropped.md) — MCP has gained server-shipped skills, background tasks and user elicitation, making servers more capable and safer for agents.
