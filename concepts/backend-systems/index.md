@@ -11,9 +11,11 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - [CAP theorem](/concepts/backend-systems/cap-theorem.md)
 - [Deterministic simulation testing](/concepts/backend-systems/deterministic-simulation-testing.md)
 - [Linearizability](/concepts/backend-systems/linearizability.md)
+- [Fencing token](/concepts/backend-systems/fencing-token.md) — **draft**
 - ↗ [Control plane](/concepts/cloud-infra/control-plane.md) — home: Cloud & Infrastructure
 - ↗ [Content-addressed storage](/concepts/data/content-addressed-storage.md) — home: Data & Data Science
 - ↗ [Optimistic concurrency](/concepts/data/optimistic-concurrency.md) — home: Data & Data Science
+- ↗ [Write-ahead log](/concepts/data/write-ahead-log.md) — home: Data & Data Science
 
 ## Reliability and resilience
 
@@ -29,6 +31,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - [Circuit breaker](/concepts/backend-systems/circuit-breaker.md) — **draft**
 - [Admission control](/concepts/backend-systems/admission-control.md) — **draft**
 - [Load shedding](/concepts/backend-systems/load-shedding.md) — **draft**
+- [Rate limiting](/concepts/backend-systems/rate-limiting.md) — **draft**
 - ↗ [Observability (logs, metrics, traces)](/concepts/cloud-infra/observability.md) — home: Cloud & Infrastructure
 - ↗ [SLO error budget](/concepts/cloud-infra/slo-error-budget.md) — home: Cloud & Infrastructure
 - ↗ [Latent defect](/concepts/software-engineering/latent-defect.md) — home: Software Engineering Practice
@@ -62,3 +65,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 ## Web platform
 
 - [Reverse Proxy](/concepts/backend-systems/reverse-proxy.md)
+- [Anycast routing](/concepts/backend-systems/anycast-routing.md) — **draft**

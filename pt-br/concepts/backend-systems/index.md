@@ -11,9 +11,11 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Teorema CAP](/pt-br/concepts/backend-systems/cap-theorem.md)
 - [Teste de simulação determinística](/pt-br/concepts/backend-systems/deterministic-simulation-testing.md)
 - [Linearizabilidade](/pt-br/concepts/backend-systems/linearizability.md)
+- [Fencing token](/pt-br/concepts/backend-systems/fencing-token.md) — **rascunho**
 - ↗ [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md) — origem: Nuvem e Infraestrutura
 - ↗ [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md) — origem: Dados e Ciência de Dados
 - ↗ [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md) — origem: Dados e Ciência de Dados
+- ↗ [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md) — origem: Dados e Ciência de Dados
 
 ## Confiabilidade e resiliência
 
@@ -29,6 +31,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Circuit breaker](/pt-br/concepts/backend-systems/circuit-breaker.md) — **draft**
 - [Controle de admissão](/pt-br/concepts/backend-systems/admission-control.md) — **rascunho**
 - [Load shedding](/pt-br/concepts/backend-systems/load-shedding.md) — **rascunho**
+- [Limitação de taxa (rate limiting)](/pt-br/concepts/backend-systems/rate-limiting.md) — **rascunho**
 - ↗ [Observabilidade (logs, métricas, traces)](/pt-br/concepts/cloud-infra/observability.md) — origem: Nuvem e Infraestrutura
 - ↗ [Orçamento de erros de SLO](/pt-br/concepts/cloud-infra/slo-error-budget.md) — origem: Nuvem e Infraestrutura
 - ↗ [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md) — origem: Práticas de Engenharia de Software
@@ -62,3 +65,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 ## Plataforma web
 
 - [Proxy Reverso](/pt-br/concepts/backend-systems/reverse-proxy.md)
+- [Roteamento anycast](/pt-br/concepts/backend-systems/anycast-routing.md) — **rascunho**

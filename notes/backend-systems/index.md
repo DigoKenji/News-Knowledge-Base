@@ -1,5 +1,7 @@
 # Notes — Backend & Systems Engineering
 
+- [Introducing global rate limiting](/notes/backend-systems/2026-12-23-introducing-global-rate-limiting.md) — Per-data-center rate limits miss distributed traffic, so Cloudflare counts globally and replicates only the keys that need it.
+- [How we swap the Paxos quorum behind every Lakebase Postgres commit](/notes/backend-systems/2026-12-23-how-we-swap-the-paxos-quorum-behind-every-lakebase-postgres.md) — Lakebase swaps safekeepers safely by versioning membership and fencing old quorums, so no committed WAL is lost.
 - [The Full Spectrum Of Data Consistency Models](/notes/backend-systems/2026-12-16-the-full-spectrum-of-data-consistency-models.md) — Consistency models are per-operation contracts for what replicated data may show, so guarantees must be chosen by consequence and verified along the whole path.
 - [What we learned from scaling Git to 40 million repos in 3 months](/notes/backend-systems/2026-12-16-what-we-learned-from-scaling-git-to-40-million-repos-in-3-mo.md) — Giving every Git repository its own Durable Object lets Cloudflare scale Artifacts to 40 million repos, not one monorepo.
 - [Retire your Kafka consumer loop with Amazon MSK and AWS Lambda](/notes/backend-systems/2026-12-09-retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lamb.md) — Managed Kafka triggers remove consumer plumbing, but idempotency, ordering and no-op detection remain your responsibility.

@@ -12,6 +12,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Motores de armazenamento: LSM-trees e B-trees](/pt-br/concepts/data/storage-engines-lsm-btree.md) — **rascunho**
 - [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md) — **rascunho**
 - [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md) — **rascunho**
+- [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md) — **rascunho**
 
 ## Engenharia de dados
 
