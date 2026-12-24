@@ -9,7 +9,7 @@ Concepts are grouped by theme, one folder per domain (like `notes/`). Each theme
 | [AI/ML Engineering](/concepts/ai-ml/index.md) | 75 | 12 | 30 |
 | [Backend & Systems Engineering](/concepts/backend-systems/index.md) | 37 | 11 | 19 |
 | [Cloud & Infrastructure](/concepts/cloud-infra/index.md) | 16 | 9 | 13 |
-| [Cybersecurity](/concepts/security/index.md) | 41 | 10 | 21 |
+| [Cybersecurity](/concepts/security/index.md) | 42 | 10 | 22 |
 | [Data & Data Science](/concepts/data/index.md) | 26 | 10 | 23 |
-| [Software Engineering Practice](/concepts/software-engineering/index.md) | 26 | 10 | 24 |
+| [Software Engineering Practice](/concepts/software-engineering/index.md) | 27 | 10 | 25 |
 | [Architecture](/concepts/architecture/index.md) | 22 | 8 | 17 |

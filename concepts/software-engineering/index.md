@@ -20,6 +20,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/softw
 - [Blast radius](/concepts/software-engineering/blast-radius.md) — **draft**
 - [Aggregate](/concepts/software-engineering/aggregate.md) — **draft**
 - [Foreign function interface (FFI)](/concepts/software-engineering/ffi.md) — **draft**
+- [Value object (value type)](/concepts/software-engineering/value-object.md) — **draft**
 
 ## Testing
 

@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Making Architectural Dependencies Visible to Enterprise Product Leaders](/notes/architecture/2026-12-24-making-architectural-dependencies-visible-to-enterprise.md) — Enterprise product leaders should track readiness separately for the shared product and each customer implementation, so delivery commitments reflect real dependencies.
 - [Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns](/notes/architecture/2026-12-23-pinterest-rebuilds-guardian-abuse-platform-reducing-indexed.md) — Pinterest split its Guardian abuse platform into independent analytics, streaming and replay paths on one shared data plane.
 - [AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz](/notes/architecture/2026-12-22-ai-assisted-discovery-of-legacy-systems-recovering-business.md) — AI agents can map legacy systems fast, but humans must decide boundaries, data ownership and where extraction starts.
 - [Before connecting AI to ERP systems, answer these 5 questions](/notes/architecture/2026-12-20-before-connecting-ai-to-erp-systems-answer-these-5-questions.md) — Connecting AI to an ERP creates value only with a clear business case, a competitive edge and ready processes and data.

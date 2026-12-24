@@ -14,6 +14,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Pseudonimização](/pt-br/concepts/security/pseudonymization.md) — **rascunho**
 - [Agilidade criptográfica](/pt-br/concepts/security/cryptographic-agility.md) — **rascunho**
 - [Criptografia pós-quântica](/pt-br/concepts/security/post-quantum-cryptography.md) — **rascunho**
+- [k-anonimato](/pt-br/concepts/security/k-anonymity.md) — **rascunho**
 
 ## Identidade e acesso
 

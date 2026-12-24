@@ -1,5 +1,7 @@
 # Notes — Data & Data Science
 
+- [A Framework for Anonymizing Unstructured Data](/notes/data/2026-12-24-a-framework-for-anonymizing-unstructured-data.md) — Meta reduces identifiability of text training data with a six-step pipeline, then certifies residual re-identification risk against a 1% bar.
+- [Building a Real-Time Ads Entity Graph](/notes/data/2026-12-24-building-a-real-time-ads-entity-graph.md) — Netflix's Ads Entity Graph mirrors federated entities into Neptune, enabling cross-entity traversals GraphQL cannot express.
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](/notes/data/2026-12-17-from-batch-to-streaming-reusing-a-migration-methodology-at-m.md) — Meta reused a batch migration playbook for streaming ads pipelines, but cutover, correctness checks and rollback needed time-aware redesign.
 - [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](/notes/data/2026-12-17-petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face.md) — Copying petabyte-scale S3 data works best with many parallel cloud copier jobs, bounded by bytes and file registration.
 - [To Catch an Uplift: Measuring the Impact of Ads on Netflix](/notes/data/2026-12-10-to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix.md) — Netflix's ghost ads run experiments that compare exposed viewers to the viewers who would have seen the ad, measuring real ad impact.

@@ -20,6 +20,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Raio de impacto](/pt-br/concepts/software-engineering/blast-radius.md) — **rascunho**
 - [Agregado](/pt-br/concepts/software-engineering/aggregate.md) — **rascunho**
 - [Interface de função estrangeira (FFI)](/pt-br/concepts/software-engineering/ffi.md) — **rascunho**
+- [Objeto de valor (value type)](/pt-br/concepts/software-engineering/value-object.md) — **rascunho**
 
 ## Testes
 

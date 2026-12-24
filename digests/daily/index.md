@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-24](/digests/daily/2026-12-24.md) — Data theme day: making architectural dependencies visible per customer (Architecture & Governance), a real-time graph of ad entities (Netflix Tech Blog), a framework for anonymizing unstructured data (Meta Engineering). 3 notes, 2 draft concepts
 - [2026-12-23](/digests/daily/2026-12-23.md) — Backend theme day: how Pinterest split its Guardian abuse platform into separate analytics, streaming and replay paths (InfoQ), swapping a Paxos quorum member under live Postgres commits (Databricks), counting rate limits globally by replicating only the shared counters (Cloudflare). 3 notes, 4 draft concepts
 - [2026-12-22](/digests/daily/2026-12-22.md) — AI/ML theme day: AI-assisted discovery of a legacy ERP, Apache OFBiz (InfoQ), when verification loops help or hurt agent workflows (arXiv), measuring human oversight of agent-run AI research (OpenAI). 3 notes, 2 draft concepts
 - [2026-12-20](/digests/daily/2026-12-20.md) — Software engineering theme day: five questions before connecting AI to ERP systems (CIO.com), how Meesho lets AI clear low-risk pull requests (OpenAI), Rust Anything's record-and-replay Rust migrations (InfoQ). 3 notes, 3 draft concepts
