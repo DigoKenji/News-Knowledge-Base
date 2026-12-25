@@ -60,3 +60,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 ## Governança de arquitetura
 
 - ↗ [Política como código](/pt-br/concepts/cloud-infra/policy-as-code.md) — origem: Nuvem e Infraestrutura
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md) — **rascunho**

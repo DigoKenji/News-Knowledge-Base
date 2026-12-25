@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-25](/digests/daily/2026-12-25.md) — Cloud theme day: how enterprise architects lead through influence, not authority (Architecture & Governance), what an RPKI outage did to BGP routing (Cloudflare), one infrastructure codebase for AWS and the AWS European Sovereign Cloud (AWS Architecture). 3 notes, 2 draft concepts
 - [2026-12-24](/digests/daily/2026-12-24.md) — Data theme day: making architectural dependencies visible per customer (Architecture & Governance), a real-time graph of ad entities (Netflix Tech Blog), a framework for anonymizing unstructured data (Meta Engineering). 3 notes, 2 draft concepts
 - [2026-12-23](/digests/daily/2026-12-23.md) — Backend theme day: how Pinterest split its Guardian abuse platform into separate analytics, streaming and replay paths (InfoQ), swapping a Paxos quorum member under live Postgres commits (Databricks), counting rate limits globally by replicating only the shared counters (Cloudflare). 3 notes, 4 draft concepts
 - [2026-12-22](/digests/daily/2026-12-22.md) — AI/ML theme day: AI-assisted discovery of a legacy ERP, Apache OFBiz (InfoQ), when verification loops help or hurt agent workflows (arXiv), measuring human oversight of agent-run AI research (OpenAI). 3 notes, 2 draft concepts

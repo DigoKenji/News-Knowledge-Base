@@ -60,3 +60,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 ## Architecture governance
 
 - ↗ [Policy as code](/concepts/cloud-infra/policy-as-code.md) — home: Cloud & Infrastructure
+- [Architecture governance](/concepts/architecture/architecture-governance.md) — **draft**

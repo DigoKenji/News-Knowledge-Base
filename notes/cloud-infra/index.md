@@ -1,5 +1,7 @@
 # Notes — Cloud & Infrastructure
 
+- [Building partition-aware infrastructure as code for the AWS European Sovereign Cloud](/notes/cloud-infra/2026-12-25-building-partition-aware-infrastructure-as-code-for-the-aws.md) — Partition-aware infrastructure code lets one CDK or Terraform codebase and pipeline deploy to both AWS partitions without hardcoded ARNs or long-lived keys.
+- [Observing BGP during an RPKI outage](/notes/cloud-infra/2026-12-25-observing-bgp-during-an-rpki-outage.md) — The article argues failing open on NotFound is the safest RPKI design, shown by a November 2026 RIPE NCC certificate incident.
 - [How Meltwater boosted Elasticsearch performance with AWS Graviton4](/notes/cloud-infra/2026-12-18-how-meltwater-boosted-elasticsearch-performance-with-aws-gra.md) — Meltwater moved its Elasticsearch warm tier from I3en to Graviton4 I8ge instances, cutting nodes 13 percent with zero code changes.
 - [Patching the Linux kernel for 99% faster build cache initialization](/notes/cloud-infra/2026-12-18-patching-the-linux-kernel-for-99-faster-build-cache-initiali.md) — A routine Linux kernel upgrade slowed Vercel's build-cache mounts, and a narrow flush fix restored speed and went upstream.
 - [Building a bare-metal cloud provider with 48 people: Railway](/notes/cloud-infra/2026-12-11-building-a-bare-metal-cloud-provider-with-48-people-railway.md) — A team of 48 built a bare-metal cloud because, by the founder's math, each server pays back in about 2.5 months.
