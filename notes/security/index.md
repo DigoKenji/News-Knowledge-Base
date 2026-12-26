@@ -1,5 +1,7 @@
 # Notes — Cybersecurity
 
+- [Scaling Service-to-Service Authorization at Uber](/notes/security/2026-12-26-scaling-service-to-service-authorization-at-uber.md) — At Uber's scale, authorization's hard part is managing policy lifecycle, not the policy decision itself.
+- [Accelerating Meta’s Migration to Post-Quantum Cryptography](/notes/security/2026-12-26-accelerating-metas-migration-to-post-quantum-cryptography.md) — Meta argues that recent AI-assisted cryptanalysis justifies accelerating migration to hybrid post-quantum cryptography, covering authentication as well as encryption.
 - [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](/notes/security/2026-12-19-you-cant-leak-an-oidc-token-your-worker-never-sees-oidc-bind.md) — Cloudflare Workers bindings can authenticate to AWS, Google Cloud, Anthropic and OpenAI so Worker code never sees OIDC tokens or provider credentials.
 - [Dynamic Weird Machine Programming](/notes/security/2026-12-19-dynamic-weird-machine-programming.md) — OpenAI shows a model adapting an exploit at runtime made an NGINX HTTP/2 bug reliably exploitable, so exploitability ratings should be revised.
 - [Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](/notes/security/2026-12-12-decision-models-for-security-gemini-leads-jev-is-leaky-and-c.md) — Decision models can guard agent tool calls cheaply, but threshold errors and repeat stability decide which one fits your workload.

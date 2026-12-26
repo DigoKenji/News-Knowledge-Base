@@ -20,6 +20,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Orquestração de contêineres (Kubernetes)](/pt-br/concepts/cloud-infra/container-orchestration.md) — core · **rascunho**
 - [Virtualização e contêineres](/pt-br/concepts/cloud-infra/virtualization-containers.md) — core · **rascunho**
 - [Plano de controle](/pt-br/concepts/cloud-infra/control-plane.md)
+- [Service mesh](/pt-br/concepts/cloud-infra/service-mesh.md) — **rascunho**
 
 ## Automação de infraestrutura
 

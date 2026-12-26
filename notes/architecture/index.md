@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md) — The model is the least defensible layer to bet on; the workflows built around it create the dependence that matters.
 - [The Enterprise Architect’s Paradox: Leading Through Influence, Not Authority](/notes/architecture/2026-12-25-the-enterprise-architects-paradox-leading-through-influence.md) — Enterprise architects lead through influence, credibility and consistency, because positional authority yields only superficial compliance.
 - [Making Architectural Dependencies Visible to Enterprise Product Leaders](/notes/architecture/2026-12-24-making-architectural-dependencies-visible-to-enterprise.md) — Enterprise product leaders should track readiness separately for the shared product and each customer implementation, so delivery commitments reflect real dependencies.
 - [Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns](/notes/architecture/2026-12-23-pinterest-rebuilds-guardian-abuse-platform-reducing-indexed.md) — Pinterest split its Guardian abuse platform into independent analytics, streaming and replay paths on one shared data plane.

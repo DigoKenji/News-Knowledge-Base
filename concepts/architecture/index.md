@@ -7,6 +7,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 - [Application portfolio](/concepts/architecture/application-portfolio.md) — **draft**
 - [AI resilience](/concepts/architecture/ai-resilience.md) — **draft**
 - ↗ [Concentration risk](/concepts/security/concentration-risk.md) — home: Cybersecurity
+- [Vendor lock-in](/concepts/architecture/vendor-lock-in.md) — **draft**
 
 ## Business architecture
 

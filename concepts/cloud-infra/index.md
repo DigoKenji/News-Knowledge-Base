@@ -20,6 +20,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/cloud
 - [Container orchestration (Kubernetes)](/concepts/cloud-infra/container-orchestration.md) — core · **draft**
 - [Virtualisation and containers](/concepts/cloud-infra/virtualization-containers.md) — core · **draft**
 - [Control plane](/concepts/cloud-infra/control-plane.md)
+- [Service mesh](/concepts/cloud-infra/service-mesh.md) — **draft**
 
 ## Infrastructure automation
 

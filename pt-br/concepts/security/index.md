@@ -15,6 +15,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Agilidade criptográfica](/pt-br/concepts/security/cryptographic-agility.md) — **rascunho**
 - [Criptografia pós-quântica](/pt-br/concepts/security/post-quantum-cryptography.md) — **rascunho**
 - [k-anonimato](/pt-br/concepts/security/k-anonymity.md) — **rascunho**
+- [Armazenar agora, decifrar depois](/pt-br/concepts/security/store-now-decrypt-later.md) — **rascunho**
 
 ## Identidade e acesso
 

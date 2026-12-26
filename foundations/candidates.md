@@ -147,3 +147,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - Release readiness — first seen in [Making Architectural Dependencies Visible to Enterprise Product Leaders](/notes/architecture/2026-12-24-making-architectural-dependencies-visible-to-enterprise.md)
 - Decision ownership — first seen in [The Enterprise Architect’s Paradox: Leading Through Influence, Not Authority](/notes/architecture/2026-12-25-the-enterprise-architects-paradox-leading-through-influence.md)
 - Architectural authority — first seen in [The Enterprise Architect’s Paradox: Leading Through Influence, Not Authority](/notes/architecture/2026-12-25-the-enterprise-architects-paradox-leading-through-influence.md)
+- Orchestration layer — first seen in [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md)
+- Workflow ownership — first seen in [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md)
+- Exit cost — first seen in [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md)

@@ -15,6 +15,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Cryptographic agility](/concepts/security/cryptographic-agility.md) — **draft**
 - [Post-quantum cryptography](/concepts/security/post-quantum-cryptography.md) — **draft**
 - [k-anonymity](/concepts/security/k-anonymity.md) — **draft**
+- [Store now, decrypt later](/concepts/security/store-now-decrypt-later.md) — **draft**
 
 ## Identity and access
 
