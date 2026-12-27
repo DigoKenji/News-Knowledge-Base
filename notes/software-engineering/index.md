@@ -1,5 +1,7 @@
 # Notes — Software Engineering Practice
 
+- [All Tech Debt is NOT Created Equal](/notes/software-engineering/2026-12-27-all-tech-debt-is-not-created-equal.md) — Tech debt should be prioritized by translating its current and future costs into comparable business terms, not by engineering purity.
+- [Building vgpu, a WebGPU library designed by and for agents](/notes/software-engineering/2026-12-27-building-vgpu-a-webgpu-library-designed-by-and-for-agents.md) — A WebGPU library built for coding agents lets them render shaders, test pixel values and read version-matched docs shipped in the package.
 - [Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay](/notes/software-engineering/2026-12-20-rust-anything-automates-incremental-rust-migrations-using-be.md) — Recording a legacy app's real behaviour and gating deployment on exact replay parity makes agent-driven Rust migrations safe.
 - [How Meesho lets AI clear low-risk pull requests](/notes/software-engineering/2026-12-20-how-meesho-lets-ai-clear-low-risk-pull-requests.md) — AI code review earns trust by verifying its own findings against code and by routing higher-risk changes to humans.
 - [When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing](/notes/software-engineering/2026-12-13-when-the-fix-becomes-the-failure-part-1-aging-systems-ai-gen.md) — Change velocity outrunning verification capacity is the central systems risk, more than aging systems alone.

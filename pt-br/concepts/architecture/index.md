@@ -62,3 +62,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 
 - ↗ [Política como código](/pt-br/concepts/cloud-infra/policy-as-code.md) — origem: Nuvem e Infraestrutura
 - [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md) — **rascunho**
+- [Portão de evidências (evidence gate)](/pt-br/concepts/architecture/evidence-gate.md) — **rascunho**

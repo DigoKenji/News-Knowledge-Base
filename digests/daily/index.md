@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-27](/digests/daily/2026-12-27.md) — Software engineering theme day: governing an AI portfolio with evidence gates and decision rights (CIO.com), ranking tech debt as a business case with six questions (InfoQ), a WebGPU library built so agents can test their own rendering (Vercel). 3 notes, 1 draft concept
 - [2026-12-26](/digests/daily/2026-12-26.md) — Security theme day: why the AI model is the wrong layer to worry about in vendor dependence (CIO.com), speeding up the move to post-quantum cryptography (Meta), rolling out service-to-service authorization without outages (Uber). 3 notes, 3 draft concepts
 - [2026-12-25](/digests/daily/2026-12-25.md) — Cloud theme day: how enterprise architects lead through influence, not authority (Architecture & Governance), what an RPKI outage did to BGP routing (Cloudflare), one infrastructure codebase for AWS and the AWS European Sovereign Cloud (AWS Architecture). 3 notes, 2 draft concepts
 - [2026-12-24](/digests/daily/2026-12-24.md) — Data theme day: making architectural dependencies visible per customer (Architecture & Governance), a real-time graph of ad entities (Netflix Tech Blog), a framework for anonymizing unstructured data (Meta Engineering). 3 notes, 2 draft concepts

@@ -150,3 +150,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - Orchestration layer — first seen in [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md)
 - Workflow ownership — first seen in [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md)
 - Exit cost — first seen in [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md)
+- Decision rights — first seen in [The AI Change Radar for governing your portfolio and scaling value](/notes/architecture/2026-12-27-the-ai-change-radar-for-governing-your-portfolio-and-scaling.md)
+- Governed AI inventory — first seen in [The AI Change Radar for governing your portfolio and scaling value](/notes/architecture/2026-12-27-the-ai-change-radar-for-governing-your-portfolio-and-scaling.md)
+- Verified (realized) value — first seen in [The AI Change Radar for governing your portfolio and scaling value](/notes/architecture/2026-12-27-the-ai-change-radar-for-governing-your-portfolio-and-scaling.md)
