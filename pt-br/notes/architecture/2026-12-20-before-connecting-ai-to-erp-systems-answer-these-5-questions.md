@@ -27,6 +27,7 @@ concepts:
 - artificial-intelligence
 - ai-agent
 - data-governance-quality
+- data-model
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -191,3 +192,4 @@ Seu trabalho de arquitetura muitas vezes fica no ponto em que um pedido de IA en
 - [Inteligência artificial](/pt-br/concepts/ai-ml/artificial-intelligence.md)
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Governança e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
+- [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)

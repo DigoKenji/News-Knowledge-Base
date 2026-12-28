@@ -19,7 +19,8 @@ source: AWS Architecture
 source_type: blog
 published: '2026-11-19'
 domain: cloud-infra
-concepts: []
+concepts:
+- bare-metal
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -27,7 +28,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d81c2aff8d9e451289421
 ---
 
 ## 🎯 Core thesis
-An AI coding agent can only build, run and verify Apple apps if it gets a real macOS environment, and Cognition shows one way to provide that at scale: a fresh macOS virtual machine per session, running on Amazon EC2 Mac bare-metal hosts, with the same disk, network, setup and live-view properties that its Linux and Windows workspaces already had.
+An AI coding agent can only build, run and verify Apple apps if it gets a real macOS environment, and Cognition shows one way to provide that at scale: a fresh macOS virtual machine per session, running on Amazon EC2 Mac [bare-metal](/concepts/cloud-infra/bare-metal.md) hosts, with the same disk, network, setup and live-view properties that its Linux and Windows workspaces already had.
 
 ## 🧭 Why the author wrote it
 Before this launch, Devin ran only on Linux and Windows VMs. It could write Swift, but without macOS and Xcode it could not build or test the app, so customers had to rely on their own CI or Mac fleets. The article explains how Cognition built Devin's macOS workspaces on EC2 Mac and offers guidance for planning a macOS fleet for agents or automated testing. If the thesis holds, an agent platform needs macOS as a first-class cloud workspace, not as an add-on to someone else's CI.
@@ -255,3 +256,6 @@ The article lists these points from the Amazon EC2 User Guide as factors in desi
 - Network Block Device (NBD) protocol — the disk attachment that let Cognition keep its existing storage design.
 - Virtual Network Computing (VNC) — the remote desktop protocol behind the desktop view.
 - Video keyframes and decoder recovery — why a dropped frame can make later frames undecodable.
+
+## 🔗 Concepts
+- [Bare metal](/concepts/cloud-infra/bare-metal.md)

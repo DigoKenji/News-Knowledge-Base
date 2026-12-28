@@ -27,6 +27,7 @@ concepts:
 - fine-tuning
 - software-engineering
 - encryption
+- machine-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -59,7 +60,7 @@ OpenAI says it strengthened its defenses against protected reasoning extraction 
 
 ## Why distillation is a safety issue
 ### Distillation
-Distillation is a common machine-learning technique in which one model learns from data produced by another. A model can learn from another model's answers, its reasoning, or its judgments about which answers are better and why. The article says that beyond intellectual property concerns, unauthorized distillation poses serious safety risks, because a second model can learn advanced frontier capabilities without inheriting the safeguards that govern how the original model can use them.
+Distillation is a common [machine-learning](/concepts/ai-ml/machine-learning.md) technique in which one model learns from data produced by another. A model can learn from another model's answers, its reasoning, or its judgments about which answers are better and why. The article says that beyond intellectual property concerns, unauthorized distillation poses serious safety risks, because a second model can learn advanced frontier capabilities without inheriting the safeguards that govern how the original model can use them.
 
 ### Dual-use domains
 The concern is especially clear in dual-use domains such as cybersecurity and biology. A model that helps defenders find software vulnerabilities could also help an attacker exploit them, and a model that assists biological research could help someone develop a harmful pathogen. If such capabilities were transferred to a model with weaker safeguards, that model might provide help the original would have refused, or that the original safeguards would have blocked.
@@ -190,3 +191,4 @@ This is your interpretation, not the author's. For an architect working on AI go
 - [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
 - [Software engineering](/concepts/software-engineering/software-engineering.md)
 - [Encryption](/concepts/security/encryption.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)

@@ -44,6 +44,8 @@ concepts:
 - serverless
 - capability-binding
 - credential-injecting-egress-proxy
+- architecture-governance
+- ai-agent
 selected_by: theme
 content: open
 complete: 'yes'
@@ -532,3 +534,5 @@ Os bindings `federated_credentials` e `oidc_tokens` estão em beta aberto. A doc
 - [Serverless](/pt-br/concepts/cloud-infra/serverless.md)
 - [Binding de capacidade](/pt-br/concepts/security/capability-binding.md)
 - [Proxy de saída que injeta credenciais](/pt-br/concepts/security/credential-injecting-egress-proxy.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

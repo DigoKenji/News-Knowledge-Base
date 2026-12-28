@@ -42,6 +42,8 @@ concepts:
 - data-governance-quality
 - security-controls
 - k-anonymity
+- agent-memory
+- generative-models
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -52,7 +54,7 @@ notion_url: https://app.notion.com/p/440baf74172d815b984ad768342fafbb
 Unstructured text cannot be anonymized with perfect accuracy, so Meta transforms it to lower identifiability and then proves with a measured, intruder-based test that re-identification is very unlikely.
 
 ## 🧭 Why the author wrote it
-Meta wants its generative models to learn from user posts, such as Facebook Group questions, but those posts often contain personal details about the poster, their friends and their families that the models should not learn. The industry's anonymization standards were built for structured tables, not free text, images, audio and video. If the framework's thesis holds, training data can be certified against a measurable bar instead of being cleaned by ad hoc removal.
+Meta wants its [generative models](/concepts/ai-ml/generative-models.md) to learn from user posts, such as Facebook Group questions, but those posts often contain personal details about the poster, their friends and their families that the models should not learn. The industry's anonymization standards were built for structured tables, not free text, images, audio and video. If the framework's thesis holds, training data can be certified against a measurable bar instead of being cleaned by ad hoc removal.
 
 ## Introduction (opening, untitled in the article)
 The post opens with a three-point summary: anonymizing unstructured data is hard for the industry; Meta has built transformations that make re-identification very unlikely, whether by an outside intruder or by internal attempts to reverse the process; and the post explains why the techniques were built, how they work, and how they will keep improving.
@@ -258,7 +260,7 @@ The article credits the anonymization team, a list of named contributors, named 
 - The article calls its RIDR estimate conservative on four counts (75% intruder accuracy, perfect recall, binary instances, no harm weighting), so the measured risk overstates the real risk.
 
 ## 🏛️ For Kenji
-*Interpretation, not the author's:* The transferable part for an architect is the gate: data is certified against a measured bar and enforced by a platform and lineage checks before it enters a training pool, rather than cleaned once. The question it raises for you is what the equivalent residual-risk bar would be for agent memory stores, where retrieved content is reused in later sessions and could carry identifiers.
+*Interpretation, not the author's:* The transferable part for an architect is the gate: data is certified against a measured bar and enforced by a platform and lineage checks before it enters a training pool, rather than cleaned once. The question it raises for you is what the equivalent residual-risk bar would be for [agent memory](/concepts/ai-ml/agent-memory.md) stores, where retrieved content is reused in later sessions and could carry identifiers.
 
 ## 📚 Reading plan
 ### From the article
@@ -282,3 +284,5 @@ The article credits the anonymization team, a list of named contributors, named 
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Security controls](/concepts/security/security-controls.md)
 - [k-anonymity](/concepts/security/k-anonymity.md)
+- [Agent memory](/concepts/ai-ml/agent-memory.md)
+- [Generative models (VAE, GAN, diffusion, autoregressive)](/concepts/ai-ml/generative-models.md)

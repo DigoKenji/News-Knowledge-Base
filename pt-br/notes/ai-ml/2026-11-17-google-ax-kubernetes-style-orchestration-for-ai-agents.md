@@ -20,7 +20,9 @@ source_type: linkedin
 published: '2026-11-16'
 domain: ai-ml
 subdomain: ai-agents
-concepts: []
+concepts:
+- ai-agent
+- distributed-system
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -52,3 +54,7 @@ Não foi possível ler nenhuma fonte vinculada.
 
 ## 🏛️ Para o Kenji
 Interpretação: os controles descritos no post (tasks em sandbox, limites de recursos, suspensão e retomada, credenciais guardadas em Secrets do Kubernetes) são o tipo de controle que uma organização precisaria auditar e governar em agentes autônomos, o que conecta o post à sua formação em governança de IA. Seu design no estilo Kubernetes também o torna um caso concreto para a sua leitura sobre sistemas distribuídos e plataformas.
+
+## 🔗 Conceitos
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [Sistema distribuído](/pt-br/concepts/backend-systems/distributed-system.md)

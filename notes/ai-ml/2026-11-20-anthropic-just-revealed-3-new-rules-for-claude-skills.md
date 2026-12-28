@@ -23,6 +23,7 @@ concepts:
 - ai-agent
 - embedding
 - design-pattern
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -207,7 +208,7 @@ For the validation phase, the author recommends a feedback loop: run validation,
 - Multi-step workflows need checklists and a validate, fix, re-validate feedback loop.
 
 ## 🏛️ For Kenji
-A skill's SKILL.md works like the entry point of an interface that an [AI agent](/concepts/ai-ml/ai-agent.md) reads. Its structure (what is up front, what is linked, how strictly each step is prescribed) is an information-architecture decision, and an audit of the skill library resembles an architecture governance review. This is your interpretation, not the author's. Question it raises: how would you measure whether a more prescriptive skill produces better outcomes than a looser one?
+A skill's SKILL.md works like the entry point of an interface that an [AI agent](/concepts/ai-ml/ai-agent.md) reads. Its structure (what is up front, what is linked, how strictly each step is prescribed) is an information-architecture decision, and an audit of the skill library resembles an [architecture governance](/concepts/architecture/architecture-governance.md) review. This is your interpretation, not the author's. Question it raises: how would you measure whether a more prescriptive skill produces better outcomes than a looser one?
 
 ## 📚 Reading plan
 ### From the article
@@ -221,3 +222,4 @@ A skill's SKILL.md works like the entry point of an interface that an [AI agent]
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Embedding](/concepts/ai-ml/embedding.md)
 - [Design pattern](/concepts/software-engineering/design-pattern.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

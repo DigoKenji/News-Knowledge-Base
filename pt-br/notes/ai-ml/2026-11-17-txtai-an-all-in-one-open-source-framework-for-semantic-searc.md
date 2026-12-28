@@ -24,6 +24,8 @@ subdomain: rag
 concepts:
 - rag
 - semantic-search
+- embedding
+- ai-agent
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -47,3 +49,7 @@ Nenhuma fonte vinculada pôde ser lida.
 
 ## 🏛️ Para o Kenji
 Esta é uma interpretação, não uma afirmação do autor. Se você está avaliando uma arquitetura de RAG, o txtai é um candidato para reunir recuperação, embeddings, agentes e fluxos de trabalho em uma única stack Python, o que poderia significar menos pontos de integração do que montar separadamente um banco vetorial, um retriever e uma camada de orquestração. A questão em aberto é se vale a pena amarrar esses componentes às abstrações de um único projeto.
+
+## 🔗 Conceitos
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

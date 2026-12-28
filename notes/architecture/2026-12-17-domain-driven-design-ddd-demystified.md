@@ -40,6 +40,7 @@ concepts:
 - data-model
 - aggregate
 - event-sourcing
+- value-object
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -178,7 +179,7 @@ The article's advice is to model Aggregates around consistency needs, not just r
 
 ## Entities and Value Objects
 
-The article starts from a simple point: not everything in a system deserves an identity. Orders, users and shipments need to be tracked over time. An address, a monetary amount or a date range is meaningful only because of its properties. Confusing the two leads to models that are bloated, fragile and harder to reason about. The article's rule is: "Entities have identity. Value Objects have meaning."
+The article starts from a simple point: not everything in a system deserves an identity. Orders, users and shipments need to be tracked over time. An address, a monetary amount or a date range is meaningful only because of its properties. Confusing the two leads to models that are bloated, fragile and harder to reason about. The article's rule is: "Entities have identity. [Value Objects](/concepts/software-engineering/value-object.md) have meaning."
 
 ### Entities: Things That Persist and Evolve
 An Entity is anything that needs a consistent identity over time, even when its attributes change. A User might change their email, update their password or move to another country, but remains the same user. Identity, often a unique ID or primary key, is what matters. The article lists three characteristics of Entities: they have lifecycles (created, updated, archived, deleted); they are often referenced elsewhere in the system; and they may contain other objects, including Value Objects, while acting as the gatekeeper for changes. Typical Entities include Customer, Order, Invoice and Product, along with anything that must be audited, tracked or referenced across contexts. The article's key trait is "persistence of identity, not just persistence in storage."
@@ -397,3 +398,4 @@ This is your interpretation, not the author's. In an architect's work, bounded c
 - [Data model (relational, document, graph)](/concepts/data/data-model.md)
 - [Aggregate](/concepts/software-engineering/aggregate.md)
 - [Event sourcing](/concepts/backend-systems/event-sourcing.md)
+- [Value object (value type)](/concepts/software-engineering/value-object.md)

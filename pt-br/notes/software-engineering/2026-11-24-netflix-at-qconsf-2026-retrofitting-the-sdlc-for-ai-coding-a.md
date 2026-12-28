@@ -25,6 +25,7 @@ concepts:
 - model-context-protocol
 - context-engineering
 - sdlc
+- architecture-governance
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -190,3 +191,4 @@ A última regra tem o maior peso na prática descrita pelo próprio artigo. As m
 - [model-context-protocol](/pt-br/concepts/ai-ml/model-context-protocol.md)
 - [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
 - [Ciclo de vida de desenvolvimento de software (SDLC)](/pt-br/concepts/software-engineering/sdlc.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

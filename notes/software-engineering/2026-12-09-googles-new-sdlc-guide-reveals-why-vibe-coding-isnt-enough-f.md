@@ -51,6 +51,7 @@ concepts:
 - version-control-code-review
 - vibe-coding
 - model-context-protocol
+- data-model
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -180,7 +181,7 @@ The article gives a six-step workflow built on that idea.
 Write down what the software must do, who it is for, and what "done" means. Include the unhappy cases: failed payments, bad input, slow networks.
 
 ### Step 2: Create specifications
-Turn requirements into clear specs covering data models, API contracts, constraints and success criteria. Give the agent success criteria rather than step-by-step micromanagement. Start a rule file such as [AGENTS.md](http://AGENTS.md) with about ten lines covering your stack, conventions and hard rules, and add a new rule each time the agent makes a mistake you never want repeated.
+Turn requirements into clear specs covering [data models](/concepts/data/data-model.md), API contracts, constraints and success criteria. Give the agent success criteria rather than step-by-step micromanagement. Start a rule file such as [AGENTS.md](http://AGENTS.md) with about ten lines covering your stack, conventions and hard rules, and add a new rule each time the agent makes a mistake you never want repeated.
 
 ### Step 3: Let agents implement
 Delegate the build against the spec. This is where AI shines, and where you stay out of the way for well-defined tasks such as bug fixes, migrations and test generation.
@@ -289,3 +290,4 @@ System design, specification writing, debugging, automated testing, code review,
 - [Version control and code review](/concepts/software-engineering/version-control-code-review.md)
 - [Vibe coding](/concepts/software-engineering/vibe-coding.md)
 - [Model Context Protocol (MCP)](/concepts/ai-ml/model-context-protocol.md)
+- [Data model (relational, document, graph)](/concepts/data/data-model.md)

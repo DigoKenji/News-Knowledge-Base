@@ -29,6 +29,7 @@ concepts:
 - fine-tuning
 - distillation
 - dry-run
+- verification-loop
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -395,3 +396,4 @@ Seu trabalho de arquitetura enfrenta a mesma lacuna entre regras declaradas e re
 - [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
 - [Destilação](/pt-br/concepts/ai-ml/distillation.md)
 - [Simulação (dry run)](/pt-br/concepts/software-engineering/dry-run.md)
+- [Ciclo de verificação](/pt-br/concepts/ai-ml/verification-loop.md)

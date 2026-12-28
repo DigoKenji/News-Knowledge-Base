@@ -36,6 +36,7 @@ concepts:
 - load-shedding
 - ai-gateway
 - microservices
+- rate-limiting
 selected_by: theme
 content: open
 complete: 'yes'
@@ -46,7 +47,7 @@ notion_url: https://app.notion.com/p/431baf74172d815ca47afcf3a2866576
 Shared multi-tenant services need a local, zero-configuration admission controller that adapts concurrency to each process's real-time health and enforces tenant fairness under overload, because predefined rate limits cannot see process health or the real cost of each request.
 
 ## 🧭 Why the author wrote it
-Databricks runs hundreds of [microservices](/concepts/architecture/microservices.md) for thousands of tenants on shared infrastructure, so one tenant's traffic surge or resource-intensive operation can degrade service for everyone else. Distributed rate limiting already provides the first line of defense, and the article argues a second, in-process layer is needed. If that layer works, non-offending tenants keep high availability and low latency during an overload.
+Databricks runs hundreds of [microservices](/concepts/architecture/microservices.md) for thousands of tenants on shared infrastructure, so one tenant's traffic surge or resource-intensive operation can degrade service for everyone else. Distributed [rate limiting](/concepts/backend-systems/rate-limiting.md) already provides the first line of defense, and the article argues a second, in-process layer is needed. If that layer works, non-offending tenants keep high availability and low latency during an overload.
 
 ## The isolation problem in shared infrastructure
 This opening section frames the stakes, names distributed rate limiting as the existing baseline, and introduces Adaptive Admission Control (AAC) as its complement. The authors call tenant isolation "a fundamental engineering challenge" for the platform.
@@ -285,3 +286,4 @@ This is your interpretation, not the author's. The article is a worked case of a
 - [Load shedding](/concepts/backend-systems/load-shedding.md)
 - [AI gateway](/concepts/ai-ml/ai-gateway.md)
 - [Microservices](/concepts/architecture/microservices.md)
+- [Rate limiting](/concepts/backend-systems/rate-limiting.md)

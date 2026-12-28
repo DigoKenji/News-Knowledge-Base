@@ -38,6 +38,8 @@ concepts:
 - content-addressed-storage
 - correlated-failure
 - encryption
+- ai-agent
+- oauth2
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -463,3 +465,5 @@ Código de infraestrutura ciente de partição custa pouco quando adotado cedo e
 - [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md)
 - [Falha correlacionada](/pt-br/concepts/backend-systems/correlated-failure.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
+- [OAuth 2.0](/pt-br/concepts/security/oauth2.md)

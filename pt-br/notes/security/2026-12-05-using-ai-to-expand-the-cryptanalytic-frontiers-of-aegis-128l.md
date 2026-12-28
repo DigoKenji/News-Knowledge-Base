@@ -31,6 +31,7 @@ concepts:
 - encryption
 - verification-tax
 - distinguisher
+- architecture-governance
 selected_by: theme
 content: open
 complete: 'yes'
@@ -245,3 +246,4 @@ Os autores argumentam que a indústria depende fortemente da criptografia e, por
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 - [Custo de verificação](/pt-br/concepts/software-engineering/verification-tax.md)
 - [Distinguisher](/pt-br/concepts/security/distinguisher.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

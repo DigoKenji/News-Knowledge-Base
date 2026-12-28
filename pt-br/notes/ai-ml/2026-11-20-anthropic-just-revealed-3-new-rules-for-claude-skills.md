@@ -22,6 +22,7 @@ concepts:
 - ai-agent
 - embedding
 - design-pattern
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -222,3 +223,4 @@ O SKILL.md funciona como o ponto de entrada de uma interface que um agente de IA
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Embedding](/pt-br/concepts/ai-ml/embedding.md)
 - [Padrão de projeto (design pattern)](/pt-br/concepts/software-engineering/design-pattern.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

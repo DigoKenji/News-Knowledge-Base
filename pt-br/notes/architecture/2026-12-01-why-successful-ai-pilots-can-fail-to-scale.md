@@ -28,6 +28,7 @@ concepts:
 - bounded-context
 - context-engineering
 - data-governance-quality
+- architecture-governance
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -231,3 +232,4 @@ Esta é a sua interpretação, não a da autora. Seu trabalho em governança de 
 - [Bounded context](/pt-br/concepts/architecture/bounded-context.md)
 - [Engenharia de contexto](/pt-br/concepts/ai-ml/context-engineering.md)
 - [Governança e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

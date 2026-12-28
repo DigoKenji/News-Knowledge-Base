@@ -39,6 +39,7 @@ concepts:
 - data-model
 - aggregate
 - event-sourcing
+- value-object
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -398,3 +399,4 @@ Esta é a sua interpretação, não a do autor. No trabalho de um arquiteto, bou
 - [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)
 - [Aggregate](/pt-br/concepts/software-engineering/aggregate.md)
 - [Event sourcing](/pt-br/concepts/backend-systems/event-sourcing.md)
+- [Objeto de valor (value type)](/pt-br/concepts/software-engineering/value-object.md)

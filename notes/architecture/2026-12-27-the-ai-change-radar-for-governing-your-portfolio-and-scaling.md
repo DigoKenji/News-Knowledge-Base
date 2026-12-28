@@ -32,6 +32,7 @@ concepts:
 - shadow-ai
 - human-in-the-loop
 - evidence-gate
+- technical-debt
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -175,7 +176,7 @@ The article's Change Radar scans seven domains. Each has signals to monitor, a p
 |---|---|---|---|
 | Market | Competitive moves, industry economics, new AI capabilities, partner shifts | Qualified opportunity value, signal-to-decision time | Which changes create a time-sensitive opportunity or threat? |
 | Customer | Needs, experience, channel shifts, service quality, complaints, trust | Target outcome lift, experience / complaint movement, trust guardrail | Which outcomes matter to customers, and how will they be measured? |
-| Technology | Models, platforms, integration, cyber events, technical debt, vendor roadmaps | Architecture and data readiness gates passed ÷ required gates | Can architecture and data support safe scale? |
+| Technology | Models, platforms, integration, cyber events, [technical debt](/concepts/software-engineering/technical-debt.md), vendor roadmaps | Architecture and data readiness gates passed ÷ required gates | Can architecture and data support safe scale? |
 | Workforce | Skills, role changes, leadership capacity, adoption, labor relations, capacity | Eligible tasks completed via approved AI ÷ all eligible tasks | Can impacted teams adopt redesigned work and sustain it? |
 | Operations | Process friction, manual work, quality, resilience, throughput, exceptions | Design cycle time, throughput, first-pass quality, exceptions | Which workflow changes convert AI capability into performance? |
 | Ecosystem | Cloud / model providers, integrators, suppliers, subcontractors, concentration | Critical dependencies mapped and reviewed ÷ total identified | Which dependencies or terms could constrain delivery or exit? |
@@ -254,3 +255,4 @@ _Interpretation, not the author's._ This is a practical template for governing a
 - [Shadow AI](/concepts/ai-ml/shadow-ai.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
 - [Evidence gate](/concepts/architecture/evidence-gate.md)
+- [Technical debt](/concepts/software-engineering/technical-debt.md)

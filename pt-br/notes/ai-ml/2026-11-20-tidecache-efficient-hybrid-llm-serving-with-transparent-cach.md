@@ -23,6 +23,7 @@ domain: ai-ml
 concepts:
 - kv-cache
 - inference-tradeoffs
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -114,3 +115,6 @@ Esta é uma interpretação, não uma afirmação dos autores. O design fica na 
 - "Unified memory in SGLang" (blog do SGLang, 2026) — a abordagem de compartilhamento de buffers de bytes que o artigo audita contra o HiCache.
 - CUDA driver API: Virtual memory management (documentação da NVIDIA) — necessária para acompanhar os passos de mapeamento e desmapeamento do TCP.
 - Prism: Unleashing GPU sharing for cost-efficient multi-LLM serving (2025) — remapeia páginas físicas entre modelos em uma mesma GPU.
+
+## 🔗 Conceitos
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)

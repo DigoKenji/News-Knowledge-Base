@@ -28,6 +28,8 @@ concepts:
 - inference-tradeoffs
 - structured-decision-model
 - llm-as-a-judge
+- embedding
+- cross-encoder
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -470,3 +472,5 @@ Esta é a sua interpretação, não a do autor. Sua experiência em governança 
 
 ## 🔗 Conceitos
 - [LLM como juiz](/pt-br/concepts/ai-ml/llm-as-a-judge.md)
+- [Embedding](/pt-br/concepts/ai-ml/embedding.md)
+- [Cross-encoder](/pt-br/concepts/ai-ml/cross-encoder.md)

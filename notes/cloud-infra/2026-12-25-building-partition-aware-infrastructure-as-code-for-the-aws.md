@@ -38,6 +38,8 @@ concepts:
 - content-addressed-storage
 - correlated-failure
 - encryption
+- ai-agent
+- oauth2
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -242,7 +244,7 @@ Federation fits a workload in the AWS European Sovereign Cloud that must read fr
 > ❌ **Anti-pattern — Central commercial account deploys into the AWS European Sovereign Cloud by federation:** one commercial deployment account federates into ESC accounts. **Why people do it:** the article does not say; it reuses the hub-and-spoke model. **Consequence:** the commercial partition enters the trust chain of the ESC accounts, and the request runs in the less restrictive direction. **Fix:** give the pipeline a separate identity in each partition.
 
 ### Separate OIDC identity per partition
-> 🔎 Added context: OpenID Connect (OIDC) is an identity layer on top of OAuth 2.0. Here the CI system issues a token that the cloud provider verifies before it issues credentials.
+> 🔎 Added context: OpenID Connect (OIDC) is an identity layer on top of [OAuth 2.0](/concepts/security/oauth2.md). Here the CI system issues a token that the cloud provider verifies before it issues credentials.
 
 The article's alternative is to give the pipeline a separate identity in each partition. With GitHub Actions or GitLab CI, create an IAM OIDC identity provider for the CI system in each partition, and one deployment role per partition that trusts it. Each deployment job requests a short-lived OIDC token from the CI system and exchanges it for temporary credentials in its own partition. The CI system stores no IAM access keys, and no role in one partition depends on an identity in the other.
 
@@ -405,7 +407,7 @@ Every entry in the report's `required_changes` list has one of three tiers, and 
 
 For services the scanner marks as "not expanding", plan a lasting replacement instead of waiting. Where one is documented, the report names a known mitigation, such as another AWS service.
 
-Apply the fixes, decide the proposals, synthesize or plan again, and re-scan until only flags remain. A fixed image URI still points to the commercial registry, so Principle 4 applies: the target needs its own copy of the container image. The scanner repository includes an AI agent skill in the Agent Skills format that runs this loop with a coding agent. The skill edits the source, not the synthesized output, asks before each proposal, writes the flags to a `PREFLIGHT-GAPS.md` register for the owner, and never deploys or commits.
+Apply the fixes, decide the proposals, synthesize or plan again, and re-scan until only flags remain. A fixed image URI still points to the commercial registry, so Principle 4 applies: the target needs its own copy of the container image. The scanner repository includes an [AI agent](/concepts/ai-ml/ai-agent.md) skill in the Agent Skills format that runs this loop with a coding agent. The skill edits the source, not the synthesized output, asks before each proposal, writes the flags to a `PREFLIGHT-GAPS.md` register for the owner, and never deploys or commits.
 
 ## Conclusion
 Partition-aware infrastructure code costs little when adopted early and more when retrofitted. Most of the effort comes down to four principles: resolve the partition instead of writing it, decide service availability before deployment, give the pipeline an independent identity in each partition, and promote artifacts by digest in one direction only. A scan with esc-preflight in every pipeline run checks the first two principles on every change. With these in place, adding the AWS European Sovereign Cloud as a target becomes a configuration change instead of a fork of the codebase.
@@ -461,3 +463,5 @@ Partition-aware infrastructure code costs little when adopted early and more whe
 - [Content-addressed storage](/concepts/data/content-addressed-storage.md)
 - [Correlated failure](/concepts/backend-systems/correlated-failure.md)
 - [Encryption](/concepts/security/encryption.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [OAuth 2.0](/concepts/security/oauth2.md)

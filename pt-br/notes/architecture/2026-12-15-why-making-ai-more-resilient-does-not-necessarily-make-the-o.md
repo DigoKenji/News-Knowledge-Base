@@ -41,6 +41,7 @@ concepts:
 - observability
 - least-privilege
 - software-architecture
+- vendor-lock-in
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -258,3 +259,4 @@ O texto do artigo não cita links. Leia o artigo por completo para as perguntas 
 - [Arquitetura de software](/pt-br/concepts/architecture/software-architecture.md)
 - [Resiliência de IA](/pt-br/concepts/architecture/ai-resilience.md)
 - [Risco de concentração](/pt-br/concepts/security/concentration-risk.md)
+- [Dependência de fornecedor (vendor lock-in)](/pt-br/concepts/architecture/vendor-lock-in.md)

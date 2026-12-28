@@ -24,6 +24,7 @@ subdomain: software-architecture
 concepts:
 - adr
 - caching
+- architecture-governance
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -193,7 +194,7 @@ Each of the 200 patterns would need to say what it looks like in a sequence, a d
 - [Architecture domain](/foundations/architecture-domain.md) — the article never names the four TOGAF domains and organizes its design by viewpoints instead, so it uses the idea differently from the working definition.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. In architecture governance, the article suggests that a pattern decision could be reviewed against its recorded decision, the design elements it touches and a check result, instead of being asserted in a meeting. For your MBA work, it links to evidence-based decision-making. Which of your current design reviews would fail the "show me where" test, and what evidence would replace it?
+This is your interpretation, not the author's. In [architecture governance](/concepts/architecture/architecture-governance.md), the article suggests that a pattern decision could be reviewed against its recorded decision, the design elements it touches and a check result, instead of being asserted in a meeting. For your MBA work, it links to evidence-based decision-making. Which of your current design reviews would fail the "show me where" test, and what evidence would replace it?
 
 ## 📚 Reading plan
 ### From the article
@@ -207,3 +208,4 @@ This is your interpretation, not the author's. In architecture governance, the a
 ## 🔗 Concepts
 - [adr](/concepts/architecture/adr.md)
 - [Caching](/concepts/backend-systems/caching.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

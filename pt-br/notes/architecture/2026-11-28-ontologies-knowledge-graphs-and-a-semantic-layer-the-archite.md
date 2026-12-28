@@ -36,6 +36,7 @@ concepts:
 - machine-learning
 - hallucination
 - semantic-layer
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -285,3 +286,4 @@ Os temas do artigo são listados como: Ontologies · Semantic Layer · AI · Mac
 - [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)
 - [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)
 - [Camada semântica](/pt-br/concepts/data/semantic-layer.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

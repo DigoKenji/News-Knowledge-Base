@@ -21,6 +21,8 @@ published: '2026-10-30'
 domain: software-engineering
 concepts:
 - generative-models
+- architecture-governance
+- ai-agent
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -47,7 +49,7 @@ Adding developers helps when their tasks are independent, because output grows. 
 The author describes the executive dream: one developer directing a fleet of AI coding agents under a single architecture, with the output of a whole team and no coordination overhead. He accepts that this is the promise and then argues that reality does not match it.
 
 ### AI inherits the coordination problem
-His claim is that AI agents create the same coordination mess as human developers, only faster. He cites Google's DORA research as showing that AI amplifies both the strengths and weaknesses of existing engineering practices. His summary is blunt: give AI a broken engineering process and you get the same disaster at machine speed.
+His claim is that [AI agents](/concepts/ai-ml/ai-agent.md) create the same coordination mess as human developers, only faster. He cites Google's DORA research as showing that AI amplifies both the strengths and weaknesses of existing engineering practices. His summary is blunt: give AI a broken engineering process and you get the same disaster at machine speed.
 
 ## The AI Coding Productivity Disaster: Just 2% Report 10x Gains
 ### Self-reported productivity
@@ -191,7 +193,7 @@ Each context C has its own semantic specification Sc, and moving between context
 ## 🏛️ For Kenji
 > This is your interpretation, not the author's.
 
-For an architect, the article turns business rules into a first-class artifact that AI agents must consume and that verification must test, which fits architecture governance. Refund-like rules that differ by contract or jurisdiction would be specified per context, with the record of which context applied. A question it raises: in your systems, which business rules currently exist only in people's heads or in legacy code, and what would it take to write them down where an agent and a check can read them?
+For an architect, the article turns business rules into a first-class artifact that AI agents must consume and that verification must test, which fits [architecture governance](/concepts/architecture/architecture-governance.md). Refund-like rules that differ by contract or jurisdiction would be specified per context, with the record of which context applied. A question it raises: in your systems, which business rules currently exist only in people's heads or in legacy code, and what would it take to write them down where an agent and a check can read them?
 
 ## 📚 Reading plan
 ### From the article
@@ -204,3 +206,5 @@ For an architect, the article turns business rules into a first-class artifact t
 
 ## 🔗 Concepts
 - [Generative models (VAE, GAN, diffusion, autoregressive)](/concepts/ai-ml/generative-models.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)

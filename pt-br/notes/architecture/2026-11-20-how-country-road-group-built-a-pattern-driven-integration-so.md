@@ -32,6 +32,8 @@ concepts:
 - dead-letter-queue
 - identity-access-management
 - encryption
+- architecture-governance
+- rate-limiting
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -270,3 +272,5 @@ Este é um caso útil para um arquiteto que decide se mantém, substitui ou re-p
 - [Dead-letter queue](/pt-br/concepts/backend-systems/dead-letter-queue.md)
 - [Gestão de identidades e acessos (IAM)](/pt-br/concepts/security/identity-access-management.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)
+- [Limitação de taxa (rate limiting)](/pt-br/concepts/backend-systems/rate-limiting.md)

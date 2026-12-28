@@ -36,6 +36,7 @@ concepts:
 - inter-annotator-agreement
 - human-in-the-loop
 - reinforcement-learning
+- silent-failure
 selected_by: theme
 content: open
 complete: 'yes'
@@ -110,7 +111,7 @@ Verification tax is the cost of checking work, and the speaker frames it with a 
 
 An enterprise admin might say the first model is better ROI and refuse the second, which costs twice as much. The speaker thinks that is a mistake. He would pay 2x or even 3x for a model that passes 95% of the time, and more for one that passes 99%, because the 10 to 20% of tasks that fail take a lot of human time. In the best case the model says a task could not be done, so attention goes straight there. But those are the hardest tasks, so they take longer. In the worst case everything looks complete, and someone must keep auditing to find what is not done or done wrongly. That makes real deployment and full delegation hard.
 
-> ❌ **Anti-pattern — buying the cheapest pass rate:** choosing the model with the best score per token cost and ignoring the human time its failures create. **Why people do it:** return-on-investment calculations are simplest on token spend, and the cost of failures lands on someone else's calendar. **Consequence:** the 10 to 20% of failed tasks, plus the audit needed to find silent failures, can outweigh the token savings. **Fix:** price the review and rework of failed tasks into the comparison.
+> ❌ **Anti-pattern — buying the cheapest pass rate:** choosing the model with the best score per token cost and ignoring the human time its failures create. **Why people do it:** return-on-investment calculations are simplest on token spend, and the cost of failures lands on someone else's calendar. **Consequence:** the 10 to 20% of failed tasks, plus the audit needed to find [silent failures](/concepts/backend-systems/silent-failure.md), can outweigh the token savings. **Fix:** price the review and rework of failed tasks into the comparison.
 
 ### One-shot evaluation
 The second external validity gap is that most evals test one shot. The speaker notes that input prompts on some evals run 20 to 30 lines or more, and asks the audience to raise their hands if their prompt is over 10 sentences. A fully specified first prompt, with all requirements, constraints and design, is rare in practice.
@@ -221,3 +222,4 @@ This is your interpretation, not the author's. In architecture work, this sugges
 - [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
 - [pass@k and pass^k](/concepts/ai-ml/pass-k-reliability.md)
 - [Reward hacking](/concepts/ai-ml/reward-hacking.md)
+- [Silent failure](/concepts/backend-systems/silent-failure.md)

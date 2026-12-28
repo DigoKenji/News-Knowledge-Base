@@ -31,6 +31,7 @@ concepts:
 - data-governance-quality
 - strangler-fig
 - dry-run
+- machine-learning
 selected_by: theme
 content: open
 complete: 'yes'
@@ -245,3 +246,4 @@ O artigo credita um esforço conjunto das equipes de engenharia de features, pro
 - [Governança e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Migração strangler fig](/pt-br/concepts/architecture/strangler-fig.md)
 - [Simulação (dry run)](/pt-br/concepts/software-engineering/dry-run.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)

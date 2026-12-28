@@ -30,6 +30,8 @@ concepts:
 - fine-tuning
 - caching
 - bare-metal
+- vendor-lock-in
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'no'
@@ -38,7 +40,7 @@ paywalled: true
 ---
 
 ## 🎯 Core thesis
-Moving from frontier-lab APIs to open-weight models served by inference providers is a practical engineering path, and it is usually taken in stages: first a drop-in swap to a multi-tenant API, then dedicated GPUs once cost, latency or control demands it.
+Moving from frontier-lab APIs to [open-weight models](/concepts/ai-ml/open-weight-model.md) served by inference providers is a practical engineering path, and it is usually taken in stages: first a drop-in swap to a multi-tenant API, then dedicated GPUs once cost, latency or control demands it.
 
 ## 🧭 Why the author wrote it
 Companies with large LLM bills are moving to open models to cut AI spend. The article cites Uber cutting per-token costs by 50%, Pinterest by 90% and AT&T by 56%. The author argues that inference engineering is becoming a skill software engineers should understand, and maps the vendor options, the reasons to switch, and the operational problems that come with them. If the thesis holds, the choice is no longer "frontier API or nothing" but a graded decision about model, provider and deployment.
@@ -65,7 +67,7 @@ An inference provider sells access to LLMs that it runs on users' behalf. From t
 ### Three vendor strategies
 - **Modal** sees itself as a cloud infrastructure provider whose offering is programmable through its SDKs. It supports inference natively through those SDKs and leans on the open-source ecosystem for efficient inference. Performance tweaks are merged upstream. Richard Gong, Inference Lead at Modal, says: "when you run code on Modal, you should be able to see all the code that's running."
 - **Fireworks** positions itself as a provider for specialized AI workloads. Most of its business is dedicated deployments, often including [fine-tuning](/concepts/ai-ml/fine-tuning.md) and latency guarantees. Fireworks also offers forward-deployed researchers to help post-train custom models. Its CTO, Dmytro Dzhulgakov, says: "our tagline is specialized intelligence, which means we will tune everything from model to infrastructure for your particular use case."
-- **Baseten** describes itself as an all-in-one place to build agents. It starts with an infrastructure layer offering uptime guarantees, flexible commercial terms and no vendor lock-in. It then adds layers for agentic workloads on top of inference: sandboxes, governance services and self-serve post-training.
+- **Baseten** describes itself as an all-in-one place to build agents. It starts with an infrastructure layer offering uptime guarantees, flexible commercial terms and no [vendor lock-in](/concepts/architecture/vendor-lock-in.md). It then adds layers for agentic workloads on top of inference: sandboxes, governance services and self-serve post-training.
 
 ### Why providers are not interchangeable
 To customers, providers offer LLM APIs that can act as drop-in replacements for frontier labs' APIs. The article lists four differences:
@@ -220,3 +222,5 @@ Your interpretation, not the author's: the article's three-stage path maps well 
 - [Fine-tuning](/concepts/ai-ml/fine-tuning.md)
 - [Caching](/concepts/backend-systems/caching.md)
 - [Bare metal](/concepts/cloud-infra/bare-metal.md)
+- [Vendor lock-in](/concepts/architecture/vendor-lock-in.md)
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md)

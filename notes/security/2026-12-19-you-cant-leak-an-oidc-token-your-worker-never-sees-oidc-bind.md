@@ -44,6 +44,8 @@ concepts:
 - serverless
 - capability-binding
 - credential-injecting-egress-proxy
+- architecture-governance
+- ai-agent
 selected_by: theme
 content: open
 complete: 'yes'
@@ -54,7 +56,7 @@ notion_url: https://app.notion.com/p/43bbaf74172d81958790c773db4f4581
 Cloudflare Workers bindings can authenticate a Worker to external clouds and AI providers so that neither the OIDC token nor the provider credential ever enters the application's memory, which removes the leak path that remains with standard OIDC.
 
 ## 🧭 Why the author wrote it
-Static API tokens stay valid after a leak until someone notices and revokes them, and OIDC shortens that window but still leaves two secrets in application or proxy memory. Teams building AI agents and sandboxes are converging on credential-injecting egress proxies, which still hold long-lived keys. If the thesis holds, a Worker can call external providers without ever holding a credential that could leak.
+Static API tokens stay valid after a leak until someone notices and revokes them, and OIDC shortens that window but still leaves two secrets in application or proxy memory. Teams building [AI agents](/concepts/ai-ml/ai-agent.md) and sandboxes are converging on credential-injecting egress proxies, which still hold long-lived keys. If the thesis holds, a Worker can call external providers without ever holding a credential that could leak.
 
 ## Opening: the problem and the answer
 
@@ -509,7 +511,7 @@ The `federated_credentials` and `oidc_tokens` bindings are in open beta. The Clo
 - Previews need separate bindings and roles, because they do not inherit production identity, and a `sub` match in the production policy excludes Preview tokens.
 
 ## 🏛️ For Kenji
-*This is your interpretation, not the author's.* The decision here is about where credential custody sits: it moves token handling from each application team to the platform, which is the kind of control an architecture-governance review tends to ask for. The question it raises for your work is which of the integrations you review still keep long-lived provider keys or raw tokens in code, and whether a platform-held binding, or a single gateway with an enforced allowlist, would remove those credentials without slowing the teams that use them.
+*This is your interpretation, not the author's.* The decision here is about where credential custody sits: it moves token handling from each application team to the platform, which is the kind of control an [architecture-governance](/concepts/architecture/architecture-governance.md) review tends to ask for. The question it raises for your work is which of the integrations you review still keep long-lived provider keys or raw tokens in code, and whether a platform-held binding, or a single gateway with an enforced allowlist, would remove those credentials without slowing the teams that use them.
 
 ## 📚 Reading plan
 ### From the article
@@ -537,3 +539,5 @@ The `federated_credentials` and `oidc_tokens` bindings are in open beta. The Clo
 - [Serverless](/concepts/cloud-infra/serverless.md)
 - [Capability binding](/concepts/security/capability-binding.md)
 - [Credential-injecting egress proxy](/concepts/security/credential-injecting-egress-proxy.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)

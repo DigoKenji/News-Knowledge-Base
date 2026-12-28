@@ -26,6 +26,8 @@ concepts:
 - ai-agent
 - distillation
 - incident-response
+- human-in-the-loop
+- supply-chain-attack
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -47,7 +49,7 @@ It lists five trends from the last quarter.
 Adversaries deploy autonomous multi-agent offensive frameworks (ARTEX, CAIRN, CyberStrikeAI, PentAGI) to run multi-stage intrusions faster. Manual prompting is being replaced by systems that chain steps without a person directing each one.
 
 ### Automated vulnerability research and exploitation
-Attackers use LLMs and agents to reverse-engineer patches through differential analysis. This lets them weaponize n-day vulnerabilities quickly and run exploitation pipelines against internet-facing servers with no human in the loop.
+Attackers use LLMs and agents to reverse-engineer patches through differential analysis. This lets them weaponize n-day vulnerabilities quickly and run exploitation pipelines against internet-facing servers with no [human in the loop](/concepts/ai-ml/human-in-the-loop.md).
 
 > 🔎 Added context: An n-day vulnerability has a public fix, so the attacker only has to find the gap between patched and unpatched code. Differential analysis means comparing the two versions to locate that change.
 
@@ -253,7 +255,7 @@ Google says its AI development follows its AI Principles, with guardrails that a
 - Disclosures and exploits nearly doubled from January to August 2026. Zero-day exploits rose from an average of 8 to 11 per month, then reached 22 in August.
 - LLMJacking charges have exceeded $100,000 in a single day, with cumulative abuse reaching $1 million USD.
 - Influence operations now run end-to-end LLM platforms that manage over 100,000 accounts, age them, and route them through cloud phone farms and residential proxies.
-- Abuse of AI agent configuration, such as `.claude/settings.json`, is now a supply chain attack vector.
+- Abuse of AI agent configuration, such as `.claude/settings.json`, is now a [supply chain attack](/concepts/security/supply-chain-attack.md) vector.
 
 ## 🏛️ For Kenji
 This is a threat model for systems that run LLM agents or hold LLM credentials. The article shows API keys, service accounts, and CI tokens being stolen, and agent configuration committed to repos. Architecture reviews should cover key scoping and rotation, quota alarms, and whether agent startup hooks can change in a shared repo without review. 🔎 This is my interpretation, not the author's. The question it raises: if an attacker can run a multi-agent pipeline against your patch cycle, does your patch deployment finish first?
@@ -277,3 +279,5 @@ This is a threat model for systems that run LLM agents or hold LLM credentials. 
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Distillation](/concepts/ai-ml/distillation.md)
 - [Incident response](/concepts/security/incident-response.md)
+- [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
+- [Supply-chain attack](/concepts/security/supply-chain-attack.md)

@@ -41,6 +41,7 @@ concepts:
 - software-testing
 - verification-tax
 - tautological-test
+- architecture-governance
 selected_by: theme
 content: open
 complete: 'yes'
@@ -147,3 +148,4 @@ Esta é a sua interpretação, não a do autor. O padrão se aplica diretamente 
 - [Teste de software](/pt-br/concepts/software-engineering/software-testing.md)
 - [Imposto de verificação (verification tax)](/pt-br/concepts/software-engineering/verification-tax.md)
 - [Teste tautológico](/pt-br/concepts/software-engineering/tautological-test.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

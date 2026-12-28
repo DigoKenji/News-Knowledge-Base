@@ -32,6 +32,7 @@ concepts:
 - data-governance-quality
 - strangler-fig
 - dry-run
+- machine-learning
 selected_by: theme
 content: open
 complete: 'yes'
@@ -50,7 +51,7 @@ The post describes how the team applied the methodology from its data ingestion 
 The earlier methodology came down to five ideas: give every job a clear migration lifecycle, define objective success criteria, test new jobs side by side with old ones, automate the process, and plan migrations in batches. The ads ranking migration was the test of whether those ideas hold for a different kind of system.
 
 ### Ads ranking
-Ads ranking is how Meta decides which ads to show each person. Machine learning models score candidate ads using signals about recent activity, such as which ads someone engaged with in the past hour or week. Those signals must stay fresh, so they are computed continuously by streaming pipelines rather than by periodic batch jobs.
+Ads ranking is how Meta decides which ads to show each person. [Machine learning](/concepts/ai-ml/machine-learning.md) models score candidate ads using signals about recent activity, such as which ads someone engaged with in the past hour or week. Those signals must stay fresh, so they are computed continuously by streaming pipelines rather than by periodic batch jobs.
 
 ## Why We Migrated Our Ads Ranking Data Pipelines
 The real-time pipelines run on XStream, Meta's stream processing platform. The article points to the Turbine paper for background on how Meta runs stream processing at scale: [Turbine: Facebook's Service Management Platform for Stream Processing](https://research.facebook.com/publications/turbine-facebooks-service-management-platform-for-stream-processing/).
@@ -244,3 +245,4 @@ The article credits a joint effort across Meta's feature engineering, stream pro
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Strangler fig migration](/concepts/architecture/strangler-fig.md)
 - [Dry run](/concepts/software-engineering/dry-run.md)
+- [Machine learning](/concepts/ai-ml/machine-learning.md)

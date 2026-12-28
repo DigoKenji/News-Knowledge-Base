@@ -37,6 +37,7 @@ concepts:
 - machine-learning
 - hallucination
 - semantic-layer
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -262,7 +263,7 @@ The article's topics are listed as: Ontologies · [Semantic Layer](/concepts/dat
 - [Architecture](/foundations/architecture.md) — the author uses "architecture" for a pattern of components and rules, a looser use than the foundation definition, and then calls GraphRAG a technique rather than an architecture.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. In an architect's work, this pattern sits where AI features meet governed data: product catalogues, policy rules and customer records need an owner who maintains the ontology and graph as the business changes, which is a data governance and architecture governance problem as much as a model problem. Given your AI governance background, the question it raises is who is accountable for the ontology's rules when a product or shipping policy changes, and how that change is tested before the LLM sees it.
+This is your interpretation, not the author's. In an architect's work, this pattern sits where AI features meet governed data: product catalogues, policy rules and customer records need an owner who maintains the ontology and graph as the business changes, which is a data governance and [architecture governance](/concepts/architecture/architecture-governance.md) problem as much as a model problem. Given your AI governance background, the question it raises is who is accountable for the ontology's rules when a product or shipping policy changes, and how that change is tested before the LLM sees it.
 
 ## 📚 Reading plan
 ### From the article
@@ -284,3 +285,4 @@ This is your interpretation, not the author's. In an architect's work, this patt
 - [Machine learning](/concepts/ai-ml/machine-learning.md)
 - [Hallucination](/concepts/ai-ml/hallucination.md)
 - [Semantic layer](/concepts/data/semantic-layer.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

@@ -42,6 +42,8 @@ concepts:
 - data-governance-quality
 - security-controls
 - k-anonymity
+- agent-memory
+- generative-models
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -284,3 +286,5 @@ O artigo agradece à equipe de anonimização, a uma lista de colaboradores nome
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Controles de segurança](/pt-br/concepts/security/security-controls.md)
 - [k-anonimidade](/pt-br/concepts/security/k-anonymity.md)
+- [Memória de agente](/pt-br/concepts/ai-ml/agent-memory.md)
+- [Modelos generativos (VAE, GAN, difusão, autorregressivos)](/pt-br/concepts/ai-ml/generative-models.md)

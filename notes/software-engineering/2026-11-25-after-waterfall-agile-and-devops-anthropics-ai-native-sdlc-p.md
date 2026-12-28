@@ -33,6 +33,7 @@ concepts:
 - observability
 - incident-response
 - spec-driven-development
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -222,7 +223,7 @@ The author's caveat is that the de facto standard is still a frontrunner's draft
 - Monitoring is deterministic. The AI is woken only past a statistical threshold, with authority that grows with the deviation, and incidents feed the next intent.
 
 ## 🏛️ For Kenji
-Your work on architecture governance is where this applies most directly: the playbook's claim is that governance has to move from review gates to the moment artifacts are written, and that the handoff files become the architecture's audit trail. This is your interpretation, not the author's. The question it raises for your architecture practice is which of your current governance decisions could be encoded as skills or hooks, and which must stay with a named human because they are judgment calls about risk.
+Your work on [architecture governance](/concepts/architecture/architecture-governance.md) is where this applies most directly: the playbook's claim is that governance has to move from review gates to the moment artifacts are written, and that the handoff files become the architecture's audit trail. This is your interpretation, not the author's. The question it raises for your architecture practice is which of your current governance decisions could be encoded as skills or hooks, and which must stay with a named human because they are judgment calls about risk.
 
 ## 📚 Reading plan
 ### From the article
@@ -248,3 +249,4 @@ Your work on architecture governance is where this applies most directly: the pl
 - [observability](/concepts/cloud-infra/observability.md)
 - [incident-response](/concepts/security/incident-response.md)
 - [spec-driven-development](/concepts/software-engineering/spec-driven-development.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

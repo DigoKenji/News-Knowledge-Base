@@ -20,7 +20,8 @@ source_type: blog
 published: '2026-12-08'
 domain: architecture
 subdomain: business-architecture
-concepts: []
+concepts:
+- architecture-governance
 selected_by: architecture-lane (PC run)
 content: member-session
 complete: 'yes'
@@ -134,7 +135,7 @@ The article's final point is that tools will keep producing new answers. What se
 - [Business capability](/foundations/business-capability.md) — The article's "ability to connect tools to business problems" fits this definition, but the article describes a people-based ability rather than a business function, and does not use the term itself.
 
 ## 🏛️ For Kenji
-Staff-level architecture work often sits between tools and the people who must use them, and this article argues that the talent side decides whether tech investment pays off. It also suggests that reuse of models depends on documenting premises, which is an architecture governance question as much as a people question. This is your interpretation, not the author's. Question: which artefacts (for example, decision records or model documentation) would make a solution's premises clear enough to reuse safely across teams?
+Staff-level architecture work often sits between tools and the people who must use them, and this article argues that the talent side decides whether tech investment pays off. It also suggests that reuse of models depends on documenting premises, which is an [architecture governance](/concepts/architecture/architecture-governance.md) question as much as a people question. This is your interpretation, not the author's. Question: which artefacts (for example, decision records or model documentation) would make a solution's premises clear enough to reuse safely across teams?
 
 ## 📚 Reading plan
 ### From the article
@@ -143,3 +144,6 @@ The article cites no links.
 - Model risk management and model validation in banking — why: the article's points about understanding premises and reusing models are central to how financial institutions govern models.
 - Quantitative analyst career paths and the mix of finance, mathematics and programming skills — why: to see how the profession is structured beyond this short article.
 - Communities of practice and organisational learning — why: to see how knowledge sharing across specialties is institutionalised, which the article treats as part of technical competence.
+
+## 🔗 Concepts
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

@@ -31,6 +31,7 @@ concepts:
 - adr
 - architecture-diagrams
 - ontology
+- architecture-governance
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -137,7 +138,7 @@ Work done by agents and teams can generate new architectural evidence and knowle
 - [Enterprise](/foundations/enterprise.md) — the article treats the whole enterprise as the scope that context must cover, consistent with the working definition.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. The article's distinction between approved architecture and proposals resembles the status and provenance questions that AI governance faces when an agent reads internal documents, which bears on architecture governance in your MBA and on your AI governance background. The question it raises: who is accountable for marking an artefact as approved, and how does that status reach an agent before the agent acts on it?
+This is your interpretation, not the author's. The article's distinction between approved architecture and proposals resembles the status and provenance questions that AI governance faces when an agent reads internal documents, which bears on [architecture governance](/concepts/architecture/architecture-governance.md) in your MBA and on your AI governance background. The question it raises: who is accountable for marking an artefact as approved, and how does that status reach an agent before the agent acts on it?
 
 ## 📚 Reading plan
 ### From the article
@@ -154,3 +155,4 @@ This is your interpretation, not the author's. The article's distinction between
 - [Architecture decision record](/concepts/architecture/adr.md)
 - [Architecture diagrams and diagram-driven design](/concepts/architecture/architecture-diagrams.md)
 - [Ontology](/concepts/data/ontology.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

@@ -35,6 +35,7 @@ concepts:
 - ci-cd
 - performance-regression
 - adversarial-review
+- human-in-the-loop
 selected_by: theme
 content: open
 complete: 'yes'
@@ -255,3 +256,4 @@ Esta é a minha interpretação, não a do autor. A Factory é um fluxo governad
 - [ci-cd](/pt-br/concepts/software-engineering/ci-cd.md)
 - [performance-regression](/pt-br/concepts/software-engineering/performance-regression.md)
 - [adversarial-review](/pt-br/concepts/ai-ml/adversarial-review.md)
+- [Humano no circuito (human-in-the-loop)](/pt-br/concepts/ai-ml/human-in-the-loop.md)

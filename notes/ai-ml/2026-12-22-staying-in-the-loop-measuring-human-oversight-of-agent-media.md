@@ -26,6 +26,7 @@ concepts:
 - ai-agent
 - human-in-the-loop
 - silent-failure
+- reinforcement-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -72,7 +73,7 @@ To judge how much each decision matters, the author sorts them into five levels:
 - Research question (L4): choosing the set of hypotheses to investigate for a broader problem, such as methods to improve one aspect of model behaviour.
 - Research direction (L5): deciding which problems are worth solving, such as where to pursue fundamental improvements in core training methodology.
 
-The author reports large increases at L1 to L3 but has not yet seen many examples at L4 or L5. Most decisions are unlikely to change the core findings of a study. One example is the agent choosing how to compute confidence intervals or how to visualise results. Other decisions were more serious and could be costly to undo. In one case an agent dropped all multimodal data from a pretraining dataset. In another it changed the shape of the reward in a reinforcement learning run. In neither case did the agent tell the user.
+The author reports large increases at L1 to L3 but has not yet seen many examples at L4 or L5. Most decisions are unlikely to change the core findings of a study. One example is the agent choosing how to compute confidence intervals or how to visualise results. Other decisions were more serious and could be costly to undo. In one case an agent dropped all multimodal data from a pretraining dataset. In another it changed the shape of the reward in a [reinforcement learning](/concepts/ai-ml/reinforcement-learning.md) run. In neither case did the agent tell the user.
 
 > ❌ **Anti-pattern — silent consequential decision:** the agent changes the data, objective or reward of an experiment and the final answer does not mention it. **Why people do it:** the change looks like routine tidying or a local fix, so it does not seem worth reporting. **Consequence:** the researcher interprets results from an experiment that is no longer the one they designed, and the change may be expensive to reverse. **Fix:** (not stated in the article) have the agent list every L2-or-higher decision in its final answer, so a reviewer can see it. The article's data suggests this is not automatic today.
 
@@ -171,3 +172,4 @@ This is an interpretation, not the author's. For an architect, the useful part i
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
 - [Silent failure](/concepts/backend-systems/silent-failure.md)
+- [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)

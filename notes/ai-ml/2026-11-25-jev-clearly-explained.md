@@ -31,6 +31,7 @@ concepts:
 - logit
 - reinforcement-learning
 - ai-gateway
+- decision-threshold
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -41,7 +42,7 @@ notion_url: https://app.notion.com/p/423baf74172d81139ef4f54799137a98
 When code already knows the possible answers to a question, a model should score those answers in one forward pass instead of writing them out, and the resulting probabilities should drive the branching logic.
 
 ## 🧭 Why the author wrote it
-Fareed Khan starts from a common pattern: an application asks a full generative model for a one-word judgment, then parses the prose back into a label, paying for token-by-token generation on every call. He presents Jev, a closed decision model from TypeSafe AI that returns typed answers with probabilities and never writes text. If the thesis holds, agents and pipelines can make many small decisions faster and more cheaply, with the decision thresholds kept in ordinary code.
+Fareed Khan starts from a common pattern: an application asks a full generative model for a one-word judgment, then parses the prose back into a label, paying for token-by-token generation on every call. He presents Jev, a closed decision model from TypeSafe AI that returns typed answers with probabilities and never writes text. If the thesis holds, agents and pipelines can make many small decisions faster and more cheaply, with the [decision thresholds](/concepts/ai-ml/decision-threshold.md) kept in ordinary code.
 
 ## Opening: Scoring a Decision Instead of Writing It
 The article opens with a fraud check on an invoice. A generative model would answer in a sentence such as "this invoice appears to be legitimate", which the application must then interpret and hope the wording never breaks its parser. A scoring model instead returns three numbers for three declared outcomes, fraud 0.07, clean 0.88 and review 0.05, in one pass with no sentence to parse. The author uses this single example to show the whole idea, from the first state to the line of code that branches.
@@ -568,3 +569,4 @@ The author's advice: do not start by rebuilding an agent around a typed decision
 - [logit](/concepts/ai-ml/logit.md)
 - [Reinforcement learning](/concepts/ai-ml/reinforcement-learning.md)
 - [AI gateway](/concepts/ai-ml/ai-gateway.md)
+- [Decision threshold](/concepts/ai-ml/decision-threshold.md)

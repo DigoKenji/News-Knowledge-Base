@@ -24,6 +24,7 @@ domain: ai-ml
 concepts:
 - kv-cache
 - inference-tradeoffs
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -34,7 +35,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d8165b5b5ef75b2fc91d5
 TideCache lets a hybrid LLM server move GPU memory between cache types and stream global-attention prefixes from host memory, completing up to 2.04× as many agent turns than SGLang with HiCache across seven model/platform configurations.
 
 ## ❓ The problem
-Open-weight models now mix a few global-attention layers, whose KV cache (the stored keys and values of past tokens) grows with context length, with many bounded-state layers such as sliding-window attention or recurrent layers (Mamba, Gated DeltaNet, Kimi Delta Attention), whose memory per request is fixed. Each cache type needs a different share of one GPU's memory, depending on context length and how many requests are running. A static split leaves one pool full while the other sits idle, and dynamic sharing is hard to integrate because it changes the memory layout that attention kernels and cache indexing rely on. Host-memory offloading helps, but existing schemes keep restored prefixes on the GPU for the whole turn, which limits how many sessions run at once.
+[Open-weight models](/concepts/ai-ml/open-weight-model.md) now mix a few global-attention layers, whose KV cache (the stored keys and values of past tokens) grows with context length, with many bounded-state layers such as sliding-window attention or recurrent layers (Mamba, Gated DeltaNet, Kimi Delta Attention), whose memory per request is fixed. Each cache type needs a different share of one GPU's memory, depending on context length and how many requests are running. A static split leaves one pool full while the other sits idle, and dynamic sharing is hard to integrate because it changes the memory layout that attention kernels and cache indexing rely on. Host-memory offloading helps, but existing schemes keep restored prefixes on the GPU for the whole turn, which limits how many sessions run at once.
 
 ## 💡 The idea
 The key observation is that bounded-state layers create intervals of computation during which the historical KV of the next global-attention layer is not yet needed. During decode the CPU-to-GPU link carries almost nothing, so the system can copy each global-attention layer's host-resident prefix into a small GPU buffer just before that layer runs, then reuse that buffer for the next layer. The GPU memory this frees can hold window caches, recurrent states and more requests. The page-level remapping keeps every cache at fixed virtual addresses, so the attention backends do not need to change.
@@ -113,3 +114,6 @@ This is interpretation, not the authors' claim. The design sits in the memory-po
 - "Unified memory in SGLang" (SGLang blog, 2026) — the byte-buffer sharing approach the paper audits against HiCache.
 - CUDA driver API: Virtual memory management (NVIDIA documentation) — needed to follow the map and unmap steps in TCP.
 - Prism: Unleashing GPU sharing for cost-efficient multi-LLM serving (2025) — remaps physical pages between models on one GPU.
+
+## 🔗 Concepts
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md)

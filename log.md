@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-28
+- **Review:** Monday review, digest /digests/review/2026-12-28.md: 18 notes last week (architecture lane 6/6, no empty theme slots, 0 Medium deep dives: both PC runs came back empty), recall questions on an architecture note of 4 Dec and a save of 10 Dec. No new articles.
+- **Review:** Certification checklist /reviews/2026-12-28-certification.md with 14 draft concepts from the daily runs of 22–27 Dec, waiting for Kenji.
+- **Update:** Concept links: 53 notes named a known concept without linking it; 66 links added (architecture governance 19, AI agent 7, open-weight model 4, data model, rate limiting and write-ahead log 3 each, and others), first mention, `concepts:` frontmatter and Concepts list; frontmatter and list mirrored to pt-br. Four notes that had no concept now have at least one. "Aggregate", "verifier", "calibration", "artificial intelligence" in another sense, Kubernetes admission control, the logit function, biographies and reading lists were skipped.
+- **Review:** `complete: no` notes rechecked: the two Pragmatic Engineer notes and ByteByteGo's *The Invisible Systems* are still paid-subscriber only; no re-expansion.
+
 ## 2026-12-27
 - **Creation:** Daily run (theme day: software-engineering): 3 notes (1 architecture-lane pick: CIO.com on the AI Change Radar, filed under architecture-governance, its three figures transcribed as tables; 2 software-engineering theme picks: InfoQ talk by Joy Ebertz on prioritizing tech debt, from the transcript, and Vercel on building vgpu, a WebGPU library for coding agents, eval table recovered from the interactive figure), 1 draft concept (evidence-gate, moved from the proposed enterprise-architecture to architecture-governance; tech-debt-prioritization mapped to technical-debt; ai-change-radar and pixel-readback not proposed), 3 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-27.md. The top-scored architecture candidate (InfoQ on Netflix's inference platform, score 5) was skipped because it largely repeats the 2026-12-16 Netflix note, same benchmark included; the 4-point Salesforce-authored CIO.com piece was dropped as sponsored. Inbox empty; 2 Fetched Medium rows wait and were skipped again (score 1 each); PC queue at 5, no refill (cursor stays 20). 236 new discovery candidates scored; no broken feeds.
 

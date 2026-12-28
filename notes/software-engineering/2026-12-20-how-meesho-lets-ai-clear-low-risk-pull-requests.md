@@ -41,6 +41,7 @@ concepts:
 - software-testing
 - verification-tax
 - tautological-test
+- architecture-governance
 selected_by: theme
 content: open
 complete: 'yes'
@@ -122,7 +123,7 @@ The purpose is to direct scarce reviewer attention. Low-risk changes move faster
 - mReview raises the risk level when uncertain, and it auto-approves only low-risk pull requests with every comment resolved.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. The pattern applies directly to architecture governance: a review control that checks cross-service blast radius and routes uncertain changes to people is a governance mechanism, not only a tooling choice. Your work on AI governance could define the evidence standard that an automated finding must meet before it counts. The question it raises for you is what evidence threshold and what risk rating your own organisation would accept before letting an agent approve a change without a human.
+This is your interpretation, not the author's. The pattern applies directly to [architecture governance](/concepts/architecture/architecture-governance.md): a review control that checks cross-service blast radius and routes uncertain changes to people is a governance mechanism, not only a tooling choice. Your work on AI governance could define the evidence standard that an automated finding must meet before it counts. The question it raises for you is what evidence threshold and what risk rating your own organisation would accept before letting an agent approve a change without a human.
 
 ## 📚 Reading plan
 ### From the article
@@ -145,3 +146,4 @@ This is your interpretation, not the author's. The pattern applies directly to a
 - [Software testing](/concepts/software-engineering/software-testing.md)
 - [Verification tax](/concepts/software-engineering/verification-tax.md)
 - [Tautological test](/concepts/software-engineering/tautological-test.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

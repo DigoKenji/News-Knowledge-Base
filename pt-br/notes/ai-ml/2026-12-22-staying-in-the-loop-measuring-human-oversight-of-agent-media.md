@@ -25,6 +25,7 @@ concepts:
 - ai-agent
 - human-in-the-loop
 - silent-failure
+- reinforcement-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -172,3 +173,4 @@ Esta é uma interpretação, não do autor. Para um arquiteto, a parte útil é 
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
 - [Falha silenciosa](/pt-br/concepts/backend-systems/silent-failure.md)
+- [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)

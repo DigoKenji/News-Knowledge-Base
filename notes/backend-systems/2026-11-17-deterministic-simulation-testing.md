@@ -26,6 +26,8 @@ concepts:
 - deterministic-simulation-testing
 - linearizability
 - chaos-engineering
+- write-ahead-log
+- distributed-system
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -33,7 +35,7 @@ notion_url: https://app.notion.com/p/41cbaf74172d81b39996c5321faca125
 ---
 
 ## 🎯 Core thesis
-Distributed-system bugs hide in interleavings of partial failures and live traffic that live tests cannot reproduce, so the author runs the whole cluster on one thread against simulated clock, network and disk, where the test decides every step and any run can be replayed from a seed.
+[Distributed-system](/concepts/backend-systems/distributed-system.md) bugs hide in interleavings of partial failures and live traffic that live tests cannot reproduce, so the author runs the whole cluster on one thread against simulated clock, network and disk, where the test decides every step and any run can be replayed from a seed.
 
 ## 🧭 Why the author wrote it
 Standard tests miss interactions between partial failures and in-flight requests, and live chaos tests find bugs that cannot be reproduced on demand. If the thesis holds, failures replay exactly and degraded conditions can be produced on purpose.
@@ -47,7 +49,7 @@ Unit tests check local logic, integration tests check interactions between compo
 
 ## Gray Failures
 ### Gray failures
-A gray failure is a partial, degraded fault that the rest of the system does not cleanly detect. The network may drop or delay selected messages, so one node times out while another does not. A JVM garbage-collection pause or CPU throttling can make a node miss a heartbeat and then wake up unaware it was paused. A disk can take 500ms instead of 2ms to sync a Write-Ahead Log, or silently corrupt a few sectors. These failures create the interleavings that break robust systems, and standard tests cannot produce them on demand, so the usual workaround is to inject faults into running systems.
+A gray failure is a partial, degraded fault that the rest of the system does not cleanly detect. The network may drop or delay selected messages, so one node times out while another does not. A JVM garbage-collection pause or CPU throttling can make a node miss a heartbeat and then wake up unaware it was paused. A disk can take 500ms instead of 2ms to sync a [Write-Ahead Log](/concepts/data/write-ahead-log.md), or silently corrupt a few sectors. These failures create the interleavings that break robust systems, and standard tests cannot produce them on demand, so the usual workaround is to inject faults into running systems.
 
 ## From Chaos Engineering to Correctness Checking
 ### Chaos engineering
@@ -794,3 +796,5 @@ Few architects build a simulator, but the question applies to any replicated ser
 
 ## 🔗 Concepts
 - [Chaos engineering](/concepts/backend-systems/chaos-engineering.md)
+- [Write-ahead log](/concepts/data/write-ahead-log.md)
+- [Distributed system](/concepts/backend-systems/distributed-system.md)

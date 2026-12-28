@@ -27,6 +27,7 @@ concepts:
 - data-governance-quality
 - human-in-the-loop
 - attack-surface
+- architecture-governance
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -188,7 +189,7 @@ The article returns to the manufacturer. Its ERP search is on hold, and it remai
 - [Architecture](/foundations/architecture.md) — The article uses "architecture" loosely for the current systems landscape and its future obsolescence, not for the formal definition of the fundamental concepts of a system.
 
 ## 🏛️ For Kenji
-Your interpretation, not the author's: in your work on staff-level architecture, this article is a strong case for framing the ERP decision as a portfolio of funded foundations rather than a single go or no-go choice, which fits the architecture-governance and transformation disciplines of your MBA. The open question it raises is how you would show a board the cost of waiting in numbers, since the article makes the case qualitatively and gives no figures for the cost of delay.
+Your interpretation, not the author's: in your work on staff-level architecture, this article is a strong case for framing the ERP decision as a portfolio of funded foundations rather than a single go or no-go choice, which fits the [architecture-governance](/concepts/architecture/architecture-governance.md) and transformation disciplines of your MBA. The open question it raises is how you would show a board the cost of waiting in numbers, since the article makes the case qualitatively and gives no figures for the cost of delay.
 
 ## 📚 Reading plan
 ### From the article
@@ -203,3 +204,4 @@ Your interpretation, not the author's: in your work on staff-level architecture,
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
 - [Attack surface](/concepts/security/attack-surface.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

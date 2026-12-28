@@ -30,6 +30,7 @@ concepts:
 - concept-drift
 - human-in-the-loop
 - calibration
+- hallucination
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -180,3 +181,4 @@ Como arquiteto, você já desenha etapas de revisão, caminhos de escalada e tri
 - [Deriva de conceito (concept drift)](/pt-br/concepts/ai-ml/concept-drift.md)
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
 - [Calibração](/pt-br/concepts/ai-ml/calibration.md)
+- [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)

@@ -33,6 +33,8 @@ concepts:
 - dead-letter-queue
 - identity-access-management
 - encryption
+- architecture-governance
+- rate-limiting
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -92,7 +94,7 @@ The strategy chooses the runtime by workload. Serverless compute handles most ev
 Each of the 21 interfaces is expressed as a composition of standard integration patterns such as publish-subscribe and content-based routing. This layer holds the business-specific logic: Lambda handlers that validate, transform and route payloads, orchestrated by Step Functions for multi-step workflows and triggered by Amazon EventBridge rules or Automic. The patterns act as a shared vocabulary for the engineering team. Deploying an interface starts by selecting a declarative pattern or Terraform code, not by writing infrastructure from scratch.
 
 ### AWS service layer
-The solution provisions its integration surface from AWS managed services. Amazon API Gateway is the entry point, with AWS WAF shielding and rate limiting in front. AWS Lambda handles stateless event processing, and AWS Step Functions orchestrates multi-step workflows with standardized retry and catch logic. Amazon EventBridge is the canonical event bus, and Amazon Simple Queue Service (Amazon SQS) and Amazon Simple Notification Service (Amazon SNS) provide asynchronous buffering and fan-out. Amazon Simple Storage Service (Amazon S3) persists messages, with S3 Intelligent-Tiering and archival to S3 Glacier storage classes. AWS Transfer Family provides managed SFTP and FTP endpoints. Amazon ECS with AWS Fargate runs Apache Camel routes, and Amazon DynamoDB holds metadata and the error index. Terraform is the authoritative provisioning engine for every AWS resource.
+The solution provisions its integration surface from AWS managed services. Amazon API Gateway is the entry point, with AWS WAF shielding and [rate limiting](/concepts/backend-systems/rate-limiting.md) in front. AWS Lambda handles stateless event processing, and AWS Step Functions orchestrates multi-step workflows with standardized retry and catch logic. Amazon EventBridge is the canonical event bus, and Amazon Simple Queue Service (Amazon SQS) and Amazon Simple Notification Service (Amazon SNS) provide asynchronous buffering and fan-out. Amazon Simple Storage Service (Amazon S3) persists messages, with S3 Intelligent-Tiering and archival to S3 Glacier storage classes. AWS Transfer Family provides managed SFTP and FTP endpoints. Amazon ECS with AWS Fargate runs Apache Camel routes, and Amazon DynamoDB holds metadata and the error index. Terraform is the authoritative provisioning engine for every AWS resource.
 
 ### Source and target connectivity layer
 On the source side, SIP connects to on-premises systems, Oracle Cloud Infrastructure (OCI), legacy core applications (Oracle RMS, Manhattan WMS and Magenta Retail), cloud and digital platforms (Salesforce Service Cloud and eStar Online) and B2B partner portals. On the target side, flows deliver to Oracle databases, eStar (ecommerce), file systems and partner endpoints.
@@ -245,7 +247,7 @@ The byline names Aman Sharma, Andrew Hooker, Tim O'Sullivan and Vijay Krishnaswa
 - [Architecture domain](/foundations/architecture-domain.md) — The article covers Application and Technology most directly, and Data through payload retention and recovery, which matches the TOGAF split of domains.
 
 ## 🏛️ For Kenji
-This is a useful case for an architect deciding whether to keep, replace or re-platform a middleware estate. It separates the stable interface patterns from the product that implements them, which is a good frame for an architecture-governance decision. For an MBA lens, the case is a clear cost and risk story: licence and hosting costs, talent scarcity, and migration risk managed in waves. Question it raises: how would you measure the operational cost of owning a Terraform-and-CDK pattern library over the years, compared with licence fees? This is your interpretation, not the author's.
+This is a useful case for an architect deciding whether to keep, replace or re-platform a middleware estate. It separates the stable interface patterns from the product that implements them, which is a good frame for an [architecture-governance](/concepts/architecture/architecture-governance.md) decision. For an MBA lens, the case is a clear cost and risk story: licence and hosting costs, talent scarcity, and migration risk managed in waves. Question it raises: how would you measure the operational cost of owning a Terraform-and-CDK pattern library over the years, compared with licence fees? This is your interpretation, not the author's.
 
 ## 📚 Reading plan
 ### From the article
@@ -269,3 +271,5 @@ This is a useful case for an architect deciding whether to keep, replace or re-p
 - [Dead-letter queue](/concepts/backend-systems/dead-letter-queue.md)
 - [Identity and access management (IAM)](/concepts/security/identity-access-management.md)
 - [Encryption](/concepts/security/encryption.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)
+- [Rate limiting](/concepts/backend-systems/rate-limiting.md)

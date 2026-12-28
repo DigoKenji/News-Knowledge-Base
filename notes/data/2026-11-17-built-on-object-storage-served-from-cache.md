@@ -23,6 +23,7 @@ subdomain: databases
 concepts:
 - consensus
 - object-storage
+- write-ahead-log
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -81,7 +82,7 @@ The compute layer runs standard Postgres and keeps hot pages in a local cache. I
 ### Safekeepers
 Safekeepers replicate the WAL. A transaction is committed once a quorum of safekeepers acknowledges its record. A Paxos-based protocol handles leader election and failover.
 
-> 🔎 Added context: Paxos is a [consensus](/concepts/backend-systems/consensus.md) protocol that lets a group of nodes agree on one value even when some nodes fail. WAL is the write-ahead log, the ordered record of changes that Postgres writes before applying them.
+> 🔎 Added context: Paxos is a [consensus](/concepts/backend-systems/consensus.md) protocol that lets a group of nodes agree on one value even when some nodes fail. WAL is the [write-ahead log](/concepts/data/write-ahead-log.md), the ordered record of changes that Postgres writes before applying them.
 
 ### Pageservers
 Pageservers turn WAL into pages. They build an LSM tree on local NVMe and persist materialized history to object storage asynchronously.
@@ -174,3 +175,4 @@ This is your interpretation, not the author's. For an architect deciding whether
 
 ## 🔗 Concepts
 - [Object storage](/concepts/cloud-infra/object-storage.md)
+- [Write-ahead log](/concepts/data/write-ahead-log.md)

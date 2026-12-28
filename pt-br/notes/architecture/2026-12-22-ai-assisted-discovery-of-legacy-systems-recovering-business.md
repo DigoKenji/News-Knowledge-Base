@@ -41,6 +41,8 @@ concepts:
 - strangler-fig
 - data-governance-quality
 - microservices
+- agent-harness
+- data-model
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -311,3 +313,5 @@ Esta é uma interpretação, não dos autores. O método do artigo se encaixa no
 - [Migração strangler fig](/pt-br/concepts/architecture/strangler-fig.md)
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Microservices](/pt-br/concepts/architecture/microservices.md)
+- [Harness de agente](/pt-br/concepts/ai-ml/agent-harness.md)
+- [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)

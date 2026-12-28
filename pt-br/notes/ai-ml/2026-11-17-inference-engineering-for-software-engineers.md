@@ -30,6 +30,8 @@ concepts:
 - fine-tuning
 - caching
 - bare-metal
+- vendor-lock-in
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'no'
@@ -222,3 +224,5 @@ Sua interpretação, não a do autor: o caminho de três etapas do artigo se enc
 - [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
 - [Bare metal](/pt-br/concepts/cloud-infra/bare-metal.md)
+- [Dependência de fornecedor (vendor lock-in)](/pt-br/concepts/architecture/vendor-lock-in.md)
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)

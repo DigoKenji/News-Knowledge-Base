@@ -19,7 +19,8 @@ source: Simon Willison
 source_type: blog
 published: '2026-11-19'
 domain: data
-concepts: []
+concepts:
+- write-ahead-log
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -27,7 +28,7 @@ notion_url: https://app.notion.com/p/41ebaf74172d814a8f2dede89040e2df
 ---
 
 ## 🎯 Core thesis
-PostgreSQL 19 lets an application read its own recent writes from a standby by having the standby wait until it has replayed the primary's write-ahead log up to a specific log sequence number (LSN), using the new `WAIT FOR LSN` command.
+PostgreSQL 19 lets an application read its own recent writes from a standby by having the standby wait until it has replayed the primary's [write-ahead log](/concepts/data/write-ahead-log.md) up to a specific log sequence number (LSN), using the new `WAIT FOR LSN` command.
 
 ## 🧭 Why the author wrote it
 Read traffic is often sent to replicas, but a replica can lag the primary, so a user may not see a change they just made. Simon Willison's point is that PostgreSQL now offers a direct answer to this problem, and that a long-standing pattern from Wikipedia's MediaWiki has a clean equivalent in PostgreSQL. If the thesis holds, applications can keep read scaling on standbys without giving up the "I see my own edit" guarantee.
@@ -107,3 +108,6 @@ This is your interpretation, not the author's. In a read-scaling architecture wi
 ### To go further
 - Read-your-writes and other session guarantees - the consistency model this feature targets, and how it differs from stronger guarantees.
 - Replication lag handling in read-scaling architectures - how other databases and services decide between replica reads and primary reads.
+
+## 🔗 Concepts
+- [Write-ahead log](/concepts/data/write-ahead-log.md)

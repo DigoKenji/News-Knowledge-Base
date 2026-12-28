@@ -28,6 +28,7 @@ concepts:
 - mixture-of-experts
 - multi-head-latent-attention
 - caching
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -125,3 +126,4 @@ Interpretação, não do autor: a tabela funciona como um mapa prático de quais
 - [Mistura de especialistas](/pt-br/concepts/ai-ml/mixture-of-experts.md)
 - [Atenção latente multi-cabeça](/pt-br/concepts/ai-ml/multi-head-latent-attention.md)
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)

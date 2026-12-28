@@ -26,6 +26,7 @@ concepts:
 - retry-storm
 - adaptive-concurrency-limit
 - admission-control
+- rate-limiting
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -89,7 +90,7 @@ Work in flight is the amount of accepted work that has not finished. It grows wi
 A retry storm is a cycle in which a degraded dependency causes failed calls, the failed calls trigger retries across many active workflows, and those retries add load that causes more failures. The retries come from already accepted work, so an admission limit at the API does not see them. The article's remedy is to limit active workflows so that unfinished work can drain.
 
 ## Terminology
-The article says "rate limiting" is sometimes used broadly to include limits on concurrent work. It distinguishes the two mechanisms by what each counts.
+The article says "[rate limiting](/concepts/backend-systems/rate-limiting.md)" is sometimes used broadly to include limits on concurrent work. It distinguishes the two mechanisms by what each counts.
 
 ### Operation
 An operation is the full workflow, including background work that continues after the API returns.
@@ -242,3 +243,4 @@ This is your interpretation, not the author's. For a Staff Architect, the transf
 ## Concepts
 [Retry storm](/concepts/backend-systems/retry-storm.md) · [Adaptive concurrency limit](/concepts/backend-systems/adaptive-concurrency-limit.md)
 - [Admission control](/concepts/backend-systems/admission-control.md)
+- [Rate limiting](/concepts/backend-systems/rate-limiting.md)

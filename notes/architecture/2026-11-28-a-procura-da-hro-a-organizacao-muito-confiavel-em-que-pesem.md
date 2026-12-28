@@ -31,6 +31,7 @@ concepts:
 - concept-drift
 - human-in-the-loop
 - calibration
+- hallucination
 selected_by: architecture-lane (PC run)
 content: pc-run
 complete: 'yes'
@@ -60,7 +61,7 @@ At Three Mile Island (Pennsylvania, USA, 1979), operators faced more than 100 si
 Before the Columbia's final mission in 2003, NASA engineers suspected that foam insulation on one of the shuttle's wings had been damaged during launch. They had channels to take their concerns to senior levels, but avoided them because of the organizational cost of challenging senior leaders. The investigation report, quoted in the article, concluded that management techniques created barriers, unnoticed by those who set them, that kept engineers' concerns and dissenting views away and contributed to blind spots that hid the danger from the foam impact. The lesson is that an escalation channel that exists on paper fails when using it is socially expensive.
 
 ## Opening: AI detection and the governance paradox
-Modern AI detection systems are adaptive machine learning tools that flag fraudulent transactions, network intrusions, compliance breaches and early signs of patient deterioration. The article says they promise to recognize patterns better than humans and at scale, but they remain subject to bias, model drift and hallucinations.
+Modern AI detection systems are adaptive machine learning tools that flag fraudulent transactions, network intrusions, compliance breaches and early signs of patient deterioration. The article says they promise to recognize patterns better than humans and at scale, but they remain subject to bias, model drift and [hallucinations](/concepts/ai-ml/hallucination.md).
 
 ### False positives and false negatives
 A false positive floods the organization with unnecessary alerts, overloads it and wastes resources. A false negative, a missed threat, can have catastrophic consequences. The article cites the Salt Typhoon attacks on US telecommunications networks and the 2024 Change Healthcare data breach as examples of the stakes. Both error types matter, and the paradox starts here: governance frameworks built to protect against unwanted AI behavior may undermine the human vigilance they rely on.
@@ -179,3 +180,4 @@ As an architect, you already design review steps, escalation paths and audit tra
 - [Concept drift](/concepts/ai-ml/concept-drift.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)
 - [Calibration](/concepts/ai-ml/calibration.md)
+- [Hallucination](/concepts/ai-ml/hallucination.md)

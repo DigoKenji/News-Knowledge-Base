@@ -26,6 +26,8 @@ concepts:
 - deterministic-simulation-testing
 - linearizability
 - chaos-engineering
+- write-ahead-log
+- distributed-system
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -796,3 +798,5 @@ Poucos arquitetos constroem um simulador, mas a pergunta vale para qualquer serv
 
 ## 🔗 Conceitos
 - [Engenharia do caos](/pt-br/concepts/backend-systems/chaos-engineering.md)
+- [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md)
+- [Sistema distribuído](/pt-br/concepts/backend-systems/distributed-system.md)

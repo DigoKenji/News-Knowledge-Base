@@ -26,6 +26,7 @@ concepts:
 - encryption
 - vulnerability-management
 - vibe-coding
+- ai-agent
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -120,7 +121,7 @@ The article distinguishes professional developers, who use AI while applying est
 The AI capabilities that make custom development more attractive are also available to SaaS providers, who can use them to accelerate development, automate support and add functionality. The author suggests CIOs should question whether traditional SaaS pricing still fits. Will efficiencies reach subscription prices, or will vendors keep raising prices as they add AI features and new licensing models? These questions are worth raising at software renewals and commercial negotiations.
 
 ### Combining building and buying
-In many cases the best answer combines both. Organizations may keep core enterprise platforms while developing targeted applications, workflows and AI agents that extend them. This preserves stable systems while letting the business innovate more quickly.
+In many cases the best answer combines both. Organizations may keep core enterprise platforms while developing targeted applications, workflows and [AI agents](/concepts/ai-ml/ai-agent.md) that extend them. This preserves stable systems while letting the business innovate more quickly.
 
 The closing argument is that AI creates opportunities to simplify application portfolios, reduce unnecessary software spending and build capabilities that serve the business. Realizing them requires disciplined evaluation rather than enthusiasm for how quickly software can be generated. The question is no longer simply whether an application is cheaper to build than to buy, but whether building, buying or extending existing technology will deliver the best business outcome over the application's entire life.
 
@@ -181,3 +182,4 @@ In an architect's work, this applies when a departmental SaaS tool comes up for 
 - [Encryption](/concepts/security/encryption.md)
 - [Vulnerability management](/concepts/security/vulnerability-management.md)
 - [Vibe coding](/concepts/software-engineering/vibe-coding.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)

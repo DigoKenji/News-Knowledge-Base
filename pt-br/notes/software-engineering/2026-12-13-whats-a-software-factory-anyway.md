@@ -51,6 +51,7 @@ concepts:
 - sdlc
 - software-factory
 - ralph-loop
+- architecture-governance
 selected_by: theme
 content: open
 complete: 'no'
@@ -248,3 +249,4 @@ O texto do artigo termina neste título. Há uma frase: "A questão de quão rea
 - [Ciclo de vida de desenvolvimento de software (SDLC)](/pt-br/concepts/software-engineering/sdlc.md)
 - [Software factory](/pt-br/concepts/software-engineering/software-factory.md)
 - [Ralph loop](/pt-br/concepts/ai-ml/ralph-loop.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

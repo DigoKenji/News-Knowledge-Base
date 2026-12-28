@@ -32,6 +32,7 @@ concepts:
 - observability
 - incident-response
 - spec-driven-development
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -249,3 +250,4 @@ O seu trabalho em governança de arquitetura é onde isso se aplica mais diretam
 - [observability](/pt-br/concepts/cloud-infra/observability.md)
 - [incident-response](/pt-br/concepts/security/incident-response.md)
 - [spec-driven-development](/pt-br/concepts/software-engineering/spec-driven-development.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

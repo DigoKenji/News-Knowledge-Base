@@ -26,6 +26,7 @@ concepts:
 - encryption
 - vulnerability-management
 - vibe-coding
+- ai-agent
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -184,3 +185,4 @@ Na atividade de um arquiteto, isso se aplica quando uma ferramenta SaaS departam
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 - [Gestão de vulnerabilidades](/pt-br/concepts/security/vulnerability-management.md)
 - [Vibe coding](/pt-br/concepts/software-engineering/vibe-coding.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

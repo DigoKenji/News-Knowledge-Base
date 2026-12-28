@@ -24,6 +24,7 @@ domain: architecture
 subdomain: enterprise-architecture
 concepts:
 - platform-ecosystem
+- architecture-governance
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -144,7 +145,7 @@ The author suggests that coordination mechanisms appear more likely to be accept
 - [Architecture domain](/foundations/architecture-domain.md) — the article's Business and Data coverage maps to two of TOGAF's four domains; it does not address Technology.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. In an architect's work this pattern applies when a platform or franchise network depends on partners who can walk away, such as a partner or vendor network you might design or govern. The question is which boundary objects to standardize and which decisions to leave local, which also bears on the architecture governance topics in your MBA. The question it raises: which decisions in a network you work with should stay local, and how would you know the arrangement is working?
+This is your interpretation, not the author's. In an architect's work this pattern applies when a platform or franchise network depends on partners who can walk away, such as a partner or vendor network you might design or govern. The question is which boundary objects to standardize and which decisions to leave local, which also bears on the [architecture governance](/concepts/architecture/architecture-governance.md) topics in your MBA. The question it raises: which decisions in a network you work with should stay local, and how would you know the arrangement is working?
 
 ## 📚 Reading plan
 ### From the article
@@ -159,3 +160,4 @@ This is your interpretation, not the author's. In an architect's work this patte
 
 ## 🔗 Concepts
 - [Platform ecosystem](/concepts/architecture/platform-ecosystem.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

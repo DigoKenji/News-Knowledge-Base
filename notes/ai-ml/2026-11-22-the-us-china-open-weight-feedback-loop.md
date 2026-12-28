@@ -29,6 +29,7 @@ concepts:
 - mixture-of-experts
 - multi-head-latent-attention
 - caching
+- open-weight-model
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -36,7 +37,7 @@ notion_url: https://app.notion.com/p/420baf74172d81adafc7d665b3bc0c4f
 ---
 
 ## 🎯 Core thesis
-US and Chinese open-weight models depend on each other's ideas, and proprietary models are both better and cheaper because open-weight models exist, so competition between them is good.
+US and Chinese [open-weight models](/concepts/ai-ml/open-weight-model.md) depend on each other's ideas, and proprietary models are both better and cheaper because open-weight models exist, so competition between them is good.
 
 ## 🧭 Why the author wrote it
 The post starts from a claim about how architecture ideas spread across labs and countries, and the table of references is the evidence for it. 🔎 Added context: the article says it was originally posted as a Substack Note, so it is a short, opinion-led post rather than a full study. If the thesis holds, the designs in open-weight releases act as a shared commons that proprietary progress also draws on.
@@ -124,3 +125,4 @@ Interpretation, not the author's: the table works as a practical map of which at
 - [Mixture of experts](/concepts/ai-ml/mixture-of-experts.md)
 - [Multi-head latent attention](/concepts/ai-ml/multi-head-latent-attention.md)
 - [Caching](/concepts/backend-systems/caching.md)
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md)

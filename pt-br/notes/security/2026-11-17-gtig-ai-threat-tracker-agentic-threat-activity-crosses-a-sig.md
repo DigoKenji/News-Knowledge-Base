@@ -26,6 +26,8 @@ concepts:
 - ai-agent
 - distillation
 - incident-response
+- human-in-the-loop
+- supply-chain-attack
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -279,3 +281,5 @@ Este é um modelo de ameaças para sistemas que rodam agentes de LLM ou guardam 
 - [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)
 - [Destilação](/pt-br/concepts/ai-ml/distillation.md)
 - [Resposta a incidentes](/pt-br/concepts/security/incident-response.md)
+- [Humano no circuito (human-in-the-loop)](/pt-br/concepts/ai-ml/human-in-the-loop.md)
+- [Ataque à cadeia de suprimentos](/pt-br/concepts/security/supply-chain-attack.md)

@@ -24,6 +24,7 @@ concepts:
 - slo-error-budget
 - ai-gateway
 - caching
+- architecture-governance
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -285,3 +286,4 @@ Esta é a sua interpretação, não a do autor. Na governança de arquitetura, o
 - [SLO error budget](/pt-br/concepts/cloud-infra/slo-error-budget.md)
 - [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

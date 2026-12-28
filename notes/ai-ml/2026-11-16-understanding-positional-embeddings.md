@@ -27,6 +27,7 @@ concepts:
 - kv-cache
 - embedding
 - caching
+- open-weight-model
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d814881fcc33b2038e53a
@@ -42,7 +43,7 @@ notion_url: https://app.notion.com/p/41abaf74172d814881fcc33b2038e53a
 ---
 
 ## 💬 What This Is About
-Raschka explains how LLMs encode token position, from the learned absolute embeddings in GPT-2 to [RoPE](/concepts/ai-ml/rope.md) and the choices recent open-weight models make. It is a deliberately technical foundation for a later architecture-trends article, with visual examples, some math and a small PyTorch implementation.
+Raschka explains how LLMs encode token position, from the learned absolute embeddings in GPT-2 to [RoPE](/concepts/ai-ml/rope.md) and the choices recent [open-weight models](/concepts/ai-ml/open-weight-model.md) make. It is a deliberately technical foundation for a later architecture-trends article, with visual examples, some math and a small PyTorch implementation.
 
 ## 1. Where position information enters an LLM
 Position information is added at different points. GPT-2 adds a position vector right after the token [embedding](/concepts/ai-ml/embedding.md). MiniMax-M3 injects it inside attention in each block, using RoPE. Plain self-attention can't tell "The red fox jumps over the gray fox" from its swapped version, since the tokens and embeddings are identical. A causal mask supplies some implicit order, but it can't distinguish a gap of one position from ten, so explicit signals still help.
@@ -105,3 +106,4 @@ In the author's gallery, full RoPE in every softmax layer is still the most comm
 ## 🔗 Concepts
 - [Embedding](/concepts/ai-ml/embedding.md)
 - [Caching](/concepts/backend-systems/caching.md)
+- [Open-weight model](/concepts/ai-ml/open-weight-model.md)

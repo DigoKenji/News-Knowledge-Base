@@ -32,6 +32,7 @@ concepts:
 - encryption
 - verification-tax
 - distinguisher
+- architecture-governance
 selected_by: theme
 content: open
 complete: 'yes'
@@ -224,7 +225,7 @@ The authors argue that the industry depends heavily on cryptography and so shoul
 - The authors say the models are not a benchmark, so no conclusion about which model is stronger should be drawn from this work.
 
 ## 🏛️ For Kenji
-*This is your interpretation, not the author's.* In architecture governance, analyses and security assessments that go in front of decision-makers need the same structure the authors used: a null control, a checkable ground truth and an independent refutation step before a claim is accepted. The article also suggests that a published limit can reflect the evaluation tool rather than the system, which matters whenever an architect relies on third-party security or compliance evidence. The question it raises: which of our own assurance evaluations hold a key parameter fixed without anyone having decided to?
+*This is your interpretation, not the author's.* In [architecture governance](/concepts/architecture/architecture-governance.md), analyses and security assessments that go in front of decision-makers need the same structure the authors used: a null control, a checkable ground truth and an independent refutation step before a claim is accepted. The article also suggests that a published limit can reflect the evaluation tool rather than the system, which matters whenever an architect relies on third-party security or compliance evidence. The question it raises: which of our own assurance evaluations hold a key parameter fixed without anyone having decided to?
 
 ## 📚 Reading plan
 ### From the article
@@ -244,3 +245,4 @@ The authors argue that the industry depends heavily on cryptography and so shoul
 - [Encryption](/concepts/security/encryption.md)
 - [Verification tax](/concepts/software-engineering/verification-tax.md)
 - [Distinguisher](/concepts/security/distinguisher.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

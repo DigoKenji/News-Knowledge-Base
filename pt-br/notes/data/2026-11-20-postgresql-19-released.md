@@ -18,7 +18,8 @@ source: Simon Willison
 source_type: blog
 published: '2026-11-19'
 domain: data
-concepts: []
+concepts:
+- write-ahead-log
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -108,3 +109,6 @@ Esta é a sua interpretação, não a do autor. Em uma arquitetura de escala de 
 ### Para se aprofundar
 - Leitura das próprias escritas e outras garantias de sessão - o modelo de consistência que este recurso visa, e como ele se diferencia de garantias mais fortes.
 - Tratamento de atraso de replicação em arquiteturas de escala de leitura - como outros bancos e serviços decidem entre leituras em réplicas e leituras no primário.
+
+## 🔗 Conceitos
+- [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md)

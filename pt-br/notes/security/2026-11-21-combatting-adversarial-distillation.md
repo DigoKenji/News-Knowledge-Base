@@ -26,6 +26,7 @@ concepts:
 - fine-tuning
 - software-engineering
 - encryption
+- machine-learning
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -191,3 +192,4 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto que trabalha c
 - [Fine-tuning (ajuste fino)](/pt-br/concepts/ai-ml/fine-tuning.md)
 - [Engenharia de software](/pt-br/concepts/software-engineering/software-engineering.md)
 - [Criptografia](/pt-br/concepts/security/encryption.md)
+- [Machine learning (aprendizado de máquina)](/pt-br/concepts/ai-ml/machine-learning.md)

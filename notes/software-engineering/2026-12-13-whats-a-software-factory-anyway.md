@@ -52,6 +52,7 @@ concepts:
 - sdlc
 - software-factory
 - ralph-loop
+- architecture-governance
 selected_by: theme
 content: open
 complete: 'no'
@@ -204,7 +205,7 @@ The article's text ends at this heading. It has one sentence: "The question of h
 - The 2026 wave of company software factories, as the author saw it, is mostly improved developer tooling. It also means far more code for humans to review.
 
 ## 🏛️ For Kenji
-> 🔎 Interpretation, not the author's: for an architect, the article's history suggests that a "factory" is an architecture decision about where standards, domain knowledge and review capacity sit. Where a team has review capacity, dark loops can extend it. Where it lacks domain knowledge, a central factory tends to fail, as at SDC. Question it raises: which parts of your architecture governance can safely run as dark loops, and which must keep a human who can read the code?
+> 🔎 Interpretation, not the author's: for an architect, the article's history suggests that a "factory" is an architecture decision about where standards, domain knowledge and review capacity sit. Where a team has review capacity, dark loops can extend it. Where it lacks domain knowledge, a central factory tends to fail, as at SDC. Question it raises: which parts of your [architecture governance](/concepts/architecture/architecture-governance.md) can safely run as dark loops, and which must keep a human who can read the code?
 
 ## 📚 Reading plan
 ### From the article
@@ -247,3 +248,4 @@ The article's text ends at this heading. It has one sentence: "The question of h
 - [Software development life cycle (SDLC)](/concepts/software-engineering/sdlc.md)
 - [Software factory](/concepts/software-engineering/software-factory.md)
 - [Ralph loop](/concepts/ai-ml/ralph-loop.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

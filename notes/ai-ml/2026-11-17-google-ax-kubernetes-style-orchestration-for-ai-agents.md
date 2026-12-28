@@ -20,7 +20,9 @@ source_type: linkedin
 published: '2026-11-16'
 domain: ai-ml
 subdomain: ai-agents
-concepts: []
+concepts:
+- ai-agent
+- distributed-system
 selected_by: forwarded
 content: handoff
 complete: 'yes'
@@ -36,7 +38,7 @@ notion_url: https://app.notion.com/p/41bbaf74172d81e9bc22e4d6a4e3cc02
 ---
 
 ## 🎯 The point
-The post claims that Google's AX, an open-source orchestrator, does for AI agents what Kubernetes does for containers: it deploys and scales agent workloads across a cluster.
+The post claims that Google's AX, an open-source orchestrator, does for [AI agents](/concepts/ai-ml/ai-agent.md) what Kubernetes does for containers: it deploys and scales agent workloads across a cluster.
 
 ## What the post says
 The author says AX lets you deploy AI agents "in seconds" and scale them as needed. It is described as an open-source orchestrator for agent workloads at scale, "potentially billions of tasks across a cluster." The author argues that agents are not stateless services or batch jobs: they accumulate state, execute code, interact with tools, and can keep running in loops that consume resources. To serve them, AX introduces three primitives. **Tasks** run agent workloads inside isolated sandboxes with resource limits. **Workspaces** preconfigure Git repositories, MCP servers and skill packages so agents have their environments ready. **Models** configure the LLMs the platform uses, with credentials managed through Kubernetes secrets.
@@ -49,4 +51,8 @@ The post gives no evidence for its claims. It has no benchmarks, no measured dep
 No linked source could be read.
 
 ## 🏛️ For Kenji
-Interpretation: the controls the post describes (sandboxed tasks, resource limits, suspend and resume, credentials held in Kubernetes secrets) are the kinds of controls an organization would need to audit and govern autonomous agents, which connects to Kenji's AI governance background. Its Kubernetes-style design also makes it a concrete case for his distributed systems and platform reading.
+Interpretation: the controls the post describes (sandboxed tasks, resource limits, suspend and resume, credentials held in Kubernetes secrets) are the kinds of controls an organization would need to audit and govern autonomous agents, which connects to Kenji's AI governance background. Its Kubernetes-style design also makes it a concrete case for his [distributed systems](/concepts/backend-systems/distributed-system.md) and platform reading.
+
+## 🔗 Concepts
+- [AI agent](/concepts/ai-ml/ai-agent.md)
+- [Distributed system](/concepts/backend-systems/distributed-system.md)

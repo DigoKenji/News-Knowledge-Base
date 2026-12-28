@@ -29,6 +29,7 @@ concepts:
 - bounded-context
 - context-engineering
 - data-governance-quality
+- architecture-governance
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -214,7 +215,7 @@ The article ends with a biography. Namitha Vinay is an AI and Information Leader
 - [Solution Architecture](/foundations/solution-architecture.md) — the project-scoped work the author describes is the contrast case for the enterprise-scoped argument.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. Your work on architecture governance and your AI governance background meet the article's core point: the enterprise's information foundation, ownership and decision records are what determine whether AI scales. For your MBA in architecture, the decision-first framing links strategy to the capabilities that architecture must provide. Question: which ownership or decision-traceability gap in your current organization would stop the next AI initiative from scaling, and how would you measure it?
+This is your interpretation, not the author's. Your work on [architecture governance](/concepts/architecture/architecture-governance.md) and your AI governance background meet the article's core point: the enterprise's information foundation, ownership and decision records are what determine whether AI scales. For your MBA in architecture, the decision-first framing links strategy to the capabilities that architecture must provide. Question: which ownership or decision-traceability gap in your current organization would stop the next AI initiative from scaling, and how would you measure it?
 
 ## 📚 Reading plan
 ### From the article
@@ -230,3 +231,4 @@ This is your interpretation, not the author's. Your work on architecture governa
 - [Bounded context](/concepts/architecture/bounded-context.md)
 - [Context engineering](/concepts/ai-ml/context-engineering.md)
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

@@ -28,6 +28,8 @@ concepts:
 - inference-tradeoffs
 - structured-decision-model
 - llm-as-a-judge
+- embedding
+- cross-encoder
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -406,7 +408,7 @@ retrieve broadly -> judge cheaply -> generate from the survivors
 **What this does:**
 - Shows three stages: broad retrieval, a cheap per-chunk judgment, then generation from only the surviving chunks.
 
-It ranks tenth because reranking can already be solved with embeddings, cross-encoders or dedicated rerankers. The article's claim is that Jev's advantage is strongest when relevance depends on richer application state than vector similarity can capture.
+It ranks tenth because reranking can already be solved with [embeddings](/concepts/ai-ml/embedding.md), [cross-encoders](/concepts/ai-ml/cross-encoder.md) or dedicated rerankers. The article's claim is that Jev's advantage is strongest when relevance depends on richer application state than vector similarity can capture.
 
 _(Diagram: Retrieve broadly, judge cheaply, and generate only from the chunks that survive.)_
 
@@ -468,3 +470,5 @@ This is your interpretation, not the author's. Your AI governance background fit
 
 ## 🔗 Concepts
 - [LLM-as-a-judge](/concepts/ai-ml/llm-as-a-judge.md)
+- [Embedding](/concepts/ai-ml/embedding.md)
+- [Cross-encoder](/concepts/ai-ml/cross-encoder.md)

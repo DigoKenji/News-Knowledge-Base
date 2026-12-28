@@ -35,6 +35,7 @@ concepts:
 - isolation-levels
 - caching
 - transactions-acid
+- adr
 selected_by: theme
 content: open
 complete: 'yes'
@@ -239,7 +240,7 @@ The article concludes that you should choose guarantees around specific conseque
 - Verify the chosen guarantee at every component on the request path, since caches, session context and asynchronous indexes can silently break it.
 
 ## 🏛️ For Kenji
-In an architect's work, this framing turns vague requirements such as "it must be consistent" into per-flow decisions that can be recorded in architecture decision records and checked against the design. It is also useful when reviewing a system where a strong database is paired with caches or search indexes, because the weakest hop defines what users actually see. One question it raises: for each user-facing flow in our architecture, which component on the request path could silently weaken the guarantee we think we have? *(This is your interpretation, not the author's.)*
+In an architect's work, this framing turns vague requirements such as "it must be consistent" into per-flow decisions that can be recorded in [architecture decision records](/concepts/architecture/adr.md) and checked against the design. It is also useful when reviewing a system where a strong database is paired with caches or search indexes, because the weakest hop defines what users actually see. One question it raises: for each user-facing flow in our architecture, which component on the request path could silently weaken the guarantee we think we have? *(This is your interpretation, not the author's.)*
 
 ## 📚 Reading plan
 ### From the article
@@ -259,3 +260,4 @@ In an architect's work, this framing turns vague requirements such as "it must b
 - ['Transaction isolation levels'](/concepts/data/isolation-levels.md)
 - [Caching](/concepts/backend-systems/caching.md)
 - [Transaction and ACID](/concepts/data/transactions-acid.md)
+- [Architecture decision record](/concepts/architecture/adr.md)

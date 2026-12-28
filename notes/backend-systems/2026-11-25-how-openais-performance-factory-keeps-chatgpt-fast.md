@@ -36,6 +36,7 @@ concepts:
 - ci-cd
 - performance-regression
 - adversarial-review
+- human-in-the-loop
 selected_by: theme
 content: open
 complete: 'yes'
@@ -142,7 +143,7 @@ The article says getting fixes right has been harder than finding the cause. Age
 After an engineer deploys the fix, the workflow wakes an agent to check whether performance has returned to its earlier baseline. If it has, the agent marks the task resolved. If performance has only partly recovered, the agent resolves the original regression and opens a new task for the remaining slowdown, which may have a different cause. If there is no improvement, the agent records what happened and sends the regression back for investigation.
 
 ### The evaluation loop
-The team is building an evaluation and improvement loop from these cases. By comparing the fixes agents propose with the changes engineers ultimately merge, they can see where proposals fall short, build evals and improve the workflow. They are also working on synthetic performance tests so that agents can measure a proposed fix and revise it before asking an engineer to review it. Finally, they are exploring how agents could use their other agentic review tools to identify low-risk changes and eventually ship those fixes without a human in the loop.
+The team is building an evaluation and improvement loop from these cases. By comparing the fixes agents propose with the changes engineers ultimately merge, they can see where proposals fall short, build evals and improve the workflow. They are also working on synthetic performance tests so that agents can measure a proposed fix and revise it before asking an engineer to review it. Finally, they are exploring how agents could use their other agentic review tools to identify low-risk changes and eventually ship those fixes without a [human in the loop](/concepts/ai-ml/human-in-the-loop.md).
 
 ## Lessons for teams building agentic workflows
 The authors close the technical part with lessons for teams building their own agentic workflows.
@@ -254,3 +255,4 @@ This is my interpretation, not the author's. The Factory is a governed workflow:
 - [ci-cd](/concepts/software-engineering/ci-cd.md)
 - [performance-regression](/concepts/software-engineering/performance-regression.md)
 - [adversarial-review](/concepts/ai-ml/adversarial-review.md)
+- [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md)

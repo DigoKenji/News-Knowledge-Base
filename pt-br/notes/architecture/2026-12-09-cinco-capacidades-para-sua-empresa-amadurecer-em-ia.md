@@ -28,6 +28,7 @@ concepts:
 - data-governance-quality
 - ai-security
 - shadow-ai
+- architecture-governance
 selected_by: architecture-lane (PC run)
 content: member-session
 complete: 'yes'
@@ -168,3 +169,4 @@ Onde se aplica: ao orientar uma iniciativa de IA, as cinco capacidades oferecem 
 - [Governança de dados e qualidade de dados](/pt-br/concepts/data/data-governance-quality.md)
 - [Segurança de IA e aprendizado de máquina adversarial](/pt-br/concepts/security/ai-security.md)
 - [Shadow AI](/pt-br/concepts/ai-ml/shadow-ai.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

@@ -30,6 +30,7 @@ concepts:
 - logit
 - reinforcement-learning
 - ai-gateway
+- decision-threshold
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -569,3 +570,4 @@ O conselho do autor: não comece reconstruindo um agente em torno de um modelo d
 - [logit](/pt-br/concepts/ai-ml/logit.md)
 - [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
 - [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
+- [Limiar de decisão](/pt-br/concepts/ai-ml/decision-threshold.md)

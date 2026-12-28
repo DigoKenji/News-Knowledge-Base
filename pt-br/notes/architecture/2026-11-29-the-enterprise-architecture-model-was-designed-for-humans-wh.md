@@ -30,6 +30,7 @@ concepts:
 - adr
 - architecture-diagrams
 - ontology
+- architecture-governance
 selected_by: architecture-lane
 content: open
 complete: 'yes'
@@ -155,3 +156,4 @@ Esta é a sua interpretação, não a do autor. A distinção do artigo entre ar
 - [Registro de decisão de arquitetura](/pt-br/concepts/architecture/adr.md)
 - [Diagramas de arquitetura e design orientado por diagramas](/pt-br/concepts/architecture/architecture-diagrams.md)
 - [Ontologia](/pt-br/concepts/data/ontology.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

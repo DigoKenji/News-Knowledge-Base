@@ -32,6 +32,7 @@ concepts:
 - shadow-ai
 - human-in-the-loop
 - evidence-gate
+- technical-debt
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -256,3 +257,4 @@ _Interpretação, não do autor._ Este é um modelo prático para governar um po
 - [Shadow AI](/pt-br/concepts/ai-ml/shadow-ai.md)
 - [Human-in-the-loop](/pt-br/concepts/ai-ml/human-in-the-loop.md)
 - [Portão de evidências (evidence gate)](/pt-br/concepts/architecture/evidence-gate.md)
+- [Dívida técnica](/pt-br/concepts/software-engineering/technical-debt.md)

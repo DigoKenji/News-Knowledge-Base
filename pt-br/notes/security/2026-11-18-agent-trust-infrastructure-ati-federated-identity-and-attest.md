@@ -36,6 +36,8 @@ concepts:
 - indirect-prompt-injection
 - zero-trust-architecture
 - encryption
+- service-mesh
+- ai-agent
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -127,3 +129,5 @@ _Interpretação, não afirmação dos autores:_ o ATI ficaria como um proxy de 
 ## Conceitos
 - [Criptografia](/pt-br/concepts/security/encryption.md)
 [Orquestração multiagente](/pt-br/concepts/ai-ml/multi-agent-orchestration.md) · [Model Context Protocol (MCP)](/pt-br/concepts/ai-ml/model-context-protocol.md) · [OAuth 2.0](/pt-br/concepts/security/oauth2.md) · [OpenID Connect](/pt-br/concepts/security/oidc.md) · [Modelagem de ameaças](/pt-br/concepts/security/threat-modeling.md) · [Injeção indireta de prompt](/pt-br/concepts/security/indirect-prompt-injection.md) · [Arquitetura zero trust](/pt-br/concepts/security/zero-trust-architecture.md)
+- [Service mesh](/pt-br/concepts/cloud-infra/service-mesh.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

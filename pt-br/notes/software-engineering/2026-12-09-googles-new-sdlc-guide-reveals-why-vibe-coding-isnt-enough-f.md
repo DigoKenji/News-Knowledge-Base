@@ -50,6 +50,7 @@ concepts:
 - version-control-code-review
 - vibe-coding
 - model-context-protocol
+- data-model
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -290,3 +291,4 @@ Design de sistemas, escrita de especificações, depuração, testes automatizad
 - [Controle de versão e revisão de código](/pt-br/concepts/software-engineering/version-control-code-review.md)
 - [Vibe coding](/pt-br/concepts/software-engineering/vibe-coding.md)
 - [Model Context Protocol (MCP)](/pt-br/concepts/ai-ml/model-context-protocol.md)
+- [Modelo de dados (relacional, documento, grafo)](/pt-br/concepts/data/data-model.md)

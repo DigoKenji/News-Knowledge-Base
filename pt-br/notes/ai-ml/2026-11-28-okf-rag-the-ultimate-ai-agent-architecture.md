@@ -33,6 +33,7 @@ concepts:
 - large-language-model
 - version-control-code-review
 - hallucination
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -271,3 +272,4 @@ Esta é a sua interpretação, não a do autor. A governança de arquitetura pod
 - [Modelo de linguagem de grande porte e modelo de fundação](/pt-br/concepts/ai-ml/large-language-model.md)
 - [Controle de versão e revisão de código](/pt-br/concepts/software-engineering/version-control-code-review.md)
 - [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

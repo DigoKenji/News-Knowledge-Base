@@ -20,6 +20,8 @@ published: '2026-10-30'
 domain: software-engineering
 concepts:
 - generative-models
+- architecture-governance
+- ai-agent
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -205,3 +207,5 @@ Para um arquiteto, o artigo transforma regras de negócio em um artefato de prim
 
 ## 🔗 Conceitos
 - [Modelos generativos (VAE, GAN, difusão, autorregressivos)](/pt-br/concepts/ai-ml/generative-models.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)
+- [Agente de IA](/pt-br/concepts/ai-ml/ai-agent.md)

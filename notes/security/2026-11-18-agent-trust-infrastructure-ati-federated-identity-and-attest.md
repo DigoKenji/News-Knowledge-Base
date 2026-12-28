@@ -37,6 +37,8 @@ concepts:
 - indirect-prompt-injection
 - zero-trust-architecture
 - encryption
+- service-mesh
+- ai-agent
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -44,7 +46,7 @@ notion_url: https://app.notion.com/p/41cbaf74172d815495c5cd37068a21c5
 ---
 
 ## 🎯 In one sentence
-ATI is a framework-independent security layer that checks cross-organization AI agents outside their language model, raising attack containment from 43% to 84% across 14 attack scenarios at about 174 µs of overhead per request.
+ATI is a framework-independent security layer that checks cross-organization [AI agents](/concepts/ai-ml/ai-agent.md) outside their language model, raising attack containment from 43% to 84% across 14 attack scenarios at about 174 µs of overhead per request.
 
 ## ❓ The problem
 AI agents now call tools and hand work to agents run by other organizations. When such a request arrives, the receiving side usually cannot answer three questions: is the caller the agent it claims to be, is it running the approved model, prompt and tools, and is this particular action allowed. Agent frameworks such as CrewAI, AutoGen, LangGraph and the OpenAI Agents SDK coordinate agents, but none gives an agent an identity another framework or organization can verify. The existing identity tools were built for other principals: X.509 certificates bind names to keys for hosts and people, OAuth 2.0 authorizes applications acting for a user, and SPIFFE issues short-lived identities to workloads. The hard part is that an agent's behavior depends on which model and system prompt is running at that moment, and a swapped model or edited prompt leaves its key and certificate unchanged. Two terms: **attestation** means checking measured facts about the running system against approved values; **zero trust** means checking every request where it arrives, not trusting it because of its network location.
@@ -98,7 +100,7 @@ The authors ran the attacks in a single-process simulation, with 75 trials per a
 - 🔎 Added context: The 174 µs figure covers only the ATI checks, timed on one laptop; a real deployment would also carry signatures and certificates across the network at every hop, which the simulation skips.
 
 ## 🏗️ What it means for building systems
-_Interpretation, not the authors' claim:_ ATI would sit as a security proxy in front of each agent service, with the agent itself unchanged, much as an API gateway or service mesh sits in front of ordinary services. The cost would be per-request signature checks, which the authors measure at well under a millisecond, plus per-organization certificate issuance, a revocation process, and a signing key protected for the log. To trust it you would need host attestation you can rely on, since the authors' measurements come from the host, and a privacy review of logs and certificates, which the authors say exposes organizational relationships.
+_Interpretation, not the authors' claim:_ ATI would sit as a security proxy in front of each agent service, with the agent itself unchanged, much as an API gateway or [service mesh](/concepts/cloud-infra/service-mesh.md) sits in front of ordinary services. The cost would be per-request signature checks, which the authors measure at well under a millisecond, plus per-organization certificate issuance, a revocation process, and a signing key protected for the log. To trust it you would need host attestation you can rely on, since the authors' measurements come from the host, and a privacy review of logs and certificates, which the authors say exposes organizational relationships.
 
 ## 🔑 Key takeaways
 - Identity checks at the front door stop only outsiders with no credentials (A1 rose from 20% to 100%); they do not prove that the model or prompt is the approved one.
@@ -126,3 +128,5 @@ _Interpretation, not the authors' claim:_ ATI would sit as a security proxy in f
 ## Concepts
 - [Encryption](/concepts/security/encryption.md)
 [Multi-agent orchestration](/concepts/ai-ml/multi-agent-orchestration.md) · [Model Context Protocol (MCP)](/concepts/ai-ml/model-context-protocol.md) · [OAuth 2.0](/concepts/security/oauth2.md) · [OpenID Connect](/concepts/security/oidc.md) · [Threat modeling](/concepts/security/threat-modeling.md) · [Indirect prompt injection](/concepts/security/indirect-prompt-injection.md) · [Zero-trust architecture](/concepts/security/zero-trust-architecture.md)
+- [Service mesh](/concepts/cloud-infra/service-mesh.md)
+- [AI agent](/concepts/ai-ml/ai-agent.md)

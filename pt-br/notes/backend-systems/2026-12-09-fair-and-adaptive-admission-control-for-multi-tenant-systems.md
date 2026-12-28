@@ -35,6 +35,7 @@ concepts:
 - load-shedding
 - ai-gateway
 - microservices
+- rate-limiting
 selected_by: theme
 content: open
 complete: 'yes'
@@ -286,3 +287,4 @@ Esta é a sua interpretação, não a do autor. O artigo é um caso concreto de 
 - [Load shedding](/pt-br/concepts/backend-systems/load-shedding.md)
 - [Gateway de IA](/pt-br/concepts/ai-ml/ai-gateway.md)
 - [Microservices](/pt-br/concepts/architecture/microservices.md)
+- [Limitação de taxa (rate limiting)](/pt-br/concepts/backend-systems/rate-limiting.md)

@@ -28,6 +28,7 @@ concepts:
 - artificial-intelligence
 - ai-agent
 - data-governance-quality
+- data-model
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -47,7 +48,7 @@ The author opens by noting that a consultant's typical request is how to make ol
 ### Enterprise Resource Planning (ERP)
 > 🔎 Added context: ERP is a family of business applications that runs core operations such as finance, purchasing and inventory, and records the transactions behind them.
 
-In the article, the ERP is the place where much of the organization's most valuable business data sits. That is why connecting it to AI is treated as central to enterprise AI strategy. The author also points out that many ERP systems were deployed many years, if not decades, ago, so they were not built with generative or agentic AI in mind. Any AI initiative that needs operational data will therefore meet the ERP's age, version and data model early on.
+In the article, the ERP is the place where much of the organization's most valuable business data sits. That is why connecting it to AI is treated as central to enterprise AI strategy. The author also points out that many ERP systems were deployed many years, if not decades, ago, so they were not built with generative or agentic AI in mind. Any AI initiative that needs operational data will therefore meet the ERP's age, version and [data model](/concepts/data/data-model.md) early on.
 
 ## Don't adopt AI for AI's sake
 
@@ -190,3 +191,4 @@ Your architecture work often sits where an AI request meets an existing system o
 - [Artificial intelligence](/concepts/ai-ml/artificial-intelligence.md)
 - [AI agent](/concepts/ai-ml/ai-agent.md)
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
+- [Data model (relational, document, graph)](/concepts/data/data-model.md)

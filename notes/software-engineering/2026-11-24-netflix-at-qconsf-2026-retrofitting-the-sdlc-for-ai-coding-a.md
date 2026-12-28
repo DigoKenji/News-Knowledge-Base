@@ -26,6 +26,7 @@ concepts:
 - model-context-protocol
 - context-engineering
 - sdlc
+- architecture-governance
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -169,7 +170,7 @@ The last rule carries the most weight in the article's own practice. Changes are
 - Khuzam reported no Sev 1 incidents in 2026 on a core service, 32% more pull requests year over year, and developer NPS rising from -3 to +25 over three quarters.
 
 ## 🏛️ For Kenji
-*Your interpretation, not the author's:* Architecture governance becomes practical when decisions are written in a form that reviewers and tools can both apply, which is what the ADR-plus-AGENTS.md pattern attempts. In your architecture work, the question it raises is which of your team's decisions could a tool check automatically. A second question is who owns the context when a change crosses domains, which the article answers with per-domain ownership.
+*Your interpretation, not the author's:* [Architecture governance](/concepts/architecture/architecture-governance.md) becomes practical when decisions are written in a form that reviewers and tools can both apply, which is what the ADR-plus-AGENTS.md pattern attempts. In your architecture work, the question it raises is which of your team's decisions could a tool check automatically. A second question is who owns the context when a change crosses domains, which the article answers with per-domain ownership.
 
 ## 📚 Reading plan
 ### From the article
@@ -189,3 +190,4 @@ The last rule carries the most weight in the article's own practice. Changes are
 - [model-context-protocol](/concepts/ai-ml/model-context-protocol.md)
 - [Context engineering](/concepts/ai-ml/context-engineering.md)
 - [Software development life cycle (SDLC)](/concepts/software-engineering/sdlc.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

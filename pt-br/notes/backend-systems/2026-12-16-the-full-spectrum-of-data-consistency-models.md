@@ -33,6 +33,7 @@ concepts:
 - isolation-levels
 - caching
 - transactions-acid
+- adr
 selected_by: theme
 content: open
 complete: 'yes'
@@ -259,3 +260,4 @@ No trabalho de um arquiteto, esse enquadramento transforma requisitos vagos, com
 - ['Níveis de isolamento de transação'](/pt-br/concepts/data/isolation-levels.md)
 - [Cache](/pt-br/concepts/backend-systems/caching.md)
 - [Transação e ACID](/pt-br/concepts/data/transactions-acid.md)
+- [Registro de decisão de arquitetura](/pt-br/concepts/architecture/adr.md)

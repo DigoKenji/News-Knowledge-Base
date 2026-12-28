@@ -36,6 +36,7 @@ concepts:
 - inter-annotator-agreement
 - human-in-the-loop
 - reinforcement-learning
+- silent-failure
 selected_by: theme
 content: open
 complete: 'yes'
@@ -223,3 +224,4 @@ Esta é a sua interpretação, não a do autor. No trabalho de arquitetura, isso
 - [Aprendizado por reforço](/pt-br/concepts/ai-ml/reinforcement-learning.md)
 - [pass@k e pass^k](/pt-br/concepts/ai-ml/pass-k-reliability.md)
 - [Reward hacking](/pt-br/concepts/ai-ml/reward-hacking.md)
+- [Falha silenciosa](/pt-br/concepts/backend-systems/silent-failure.md)

@@ -34,6 +34,7 @@ concepts:
 - large-language-model
 - version-control-code-review
 - hallucination
+- architecture-governance
 selected_by: saved-backlog
 content: member-session
 complete: 'yes'
@@ -251,7 +252,7 @@ OKF gives the agent a curated, hallucination-proof memory for the facts that mat
 - Use both: OKF for exact, reviewed facts, and RAG for exploring unstructured archives.
 
 ## 🏛️ For Kenji
-This is your interpretation, not the author's. Architecture governance could treat the knowledge an agent may cite as an authoritative source with an owner, a review step and a change history, alongside data governance and metadata cataloguing. The question it raises: which facts in your organisation would an agent need as reviewed, versioned records rather than retrievable text, and who would own them?
+This is your interpretation, not the author's. [Architecture governance](/concepts/architecture/architecture-governance.md) could treat the knowledge an agent may cite as an authoritative source with an owner, a review step and a change history, alongside data governance and metadata cataloguing. The question it raises: which facts in your organisation would an agent need as reviewed, versioned records rather than retrievable text, and who would own them?
 
 ## 📚 Reading plan
 ### From the article
@@ -270,3 +271,4 @@ This is your interpretation, not the author's. Architecture governance could tre
 - [Large language model and foundation model](/concepts/ai-ml/large-language-model.md)
 - [Version control and code review](/concepts/software-engineering/version-control-code-review.md)
 - [Hallucination](/concepts/ai-ml/hallucination.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

@@ -23,6 +23,7 @@ domain: architecture
 subdomain: enterprise-architecture
 concepts:
 - platform-ecosystem
+- architecture-governance
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -160,3 +161,4 @@ Esta é a sua interpretação, não a do autor. No trabalho de um arquiteto, est
 
 ## 🔗 Conceitos
 - [Ecossistema de plataforma](/pt-br/concepts/architecture/platform-ecosystem.md)
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

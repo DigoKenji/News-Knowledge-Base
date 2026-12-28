@@ -42,6 +42,7 @@ concepts:
 - observability
 - least-privilege
 - software-architecture
+- vendor-lock-in
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -125,7 +126,7 @@ A kill switch can stop the agent. The author is clear that it does not keep the 
 ## When resilience creates concentration risk
 The author observes that as AI becomes more reliable, organisations become more comfortable depending on it. This is a rational response: reliable systems create trust, trust leads to wider adoption, and wider adoption creates chances to simplify processes and automate work that once needed human intervention. Each individual decision makes sense. A business team automates an activity because AI performs it more consistently. A platform team standardises AI services because common services reduce technical complexity. An operations team relies on AI-supported analysis because it considerably shortens the time needed to understand an incident. The architectural consequences appear only when the combined effect is considered. The organisation can gradually concentrate its operational knowledge, interpretation and decision support in a small number of AI platforms and capabilities, while alternative ways of doing the work become less relevant and eventually disappear.
 
-Consolidation can amplify this. Several AI solutions may each have their own recovery mechanisms and operational controls, yet ultimately depend on the same model provider, knowledge layer, AI platform or identity service. Each solution may look resilient in isolation, while the shared dependencies create concentration risk at enterprise level. The author notes that this concern appears under different labels, such as vendor lock-in, sovereignty, business continuity or platform strategy. The terms differ, but the architectural question underneath is the same: how much control does the organisation keep over a capability it increasingly depends on?
+Consolidation can amplify this. Several AI solutions may each have their own recovery mechanisms and operational controls, yet ultimately depend on the same model provider, knowledge layer, AI platform or identity service. Each solution may look resilient in isolation, while the shared dependencies create concentration risk at enterprise level. The author notes that this concern appears under different labels, such as [vendor lock-in](/concepts/architecture/vendor-lock-in.md), sovereignty, business continuity or platform strategy. The terms differ, but the architectural question underneath is the same: how much control does the organisation keep over a capability it increasingly depends on?
 
 ### Concentration risk
 Concentration risk is the exposure created when many capabilities share one dependency. Its danger is that it is invisible when each solution is reviewed separately. The author's remedy is enterprise-level visibility of shared dependencies, so that architects can see where many processes would fail together.
@@ -257,3 +258,4 @@ No links are cited in the article text. Read the article in full for the critica
 - [Software architecture](/concepts/architecture/software-architecture.md)
 - [AI resilience](/concepts/architecture/ai-resilience.md)
 - [Concentration risk](/concepts/security/concentration-risk.md)
+- [Vendor lock-in](/concepts/architecture/vendor-lock-in.md)

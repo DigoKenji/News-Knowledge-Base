@@ -29,6 +29,7 @@ concepts:
 - multi-agent-orchestration
 - ontology
 - semantic-layer
+- hallucination
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -149,3 +150,4 @@ Para um Staff Architect que decide como os agentes obtêm contexto corporativo, 
 - [Orquestração multiagente](/pt-br/concepts/ai-ml/multi-agent-orchestration.md)
 - [Ontologia](/pt-br/concepts/data/ontology.md)
 - [Camada semântica](/pt-br/concepts/data/semantic-layer.md)
+- [Alucinação](/pt-br/concepts/ai-ml/hallucination.md)

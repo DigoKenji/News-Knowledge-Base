@@ -18,7 +18,8 @@ source: AWS Architecture
 source_type: blog
 published: '2026-11-19'
 domain: cloud-infra
-concepts: []
+concepts:
+- bare-metal
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -256,3 +257,6 @@ O artigo lista estes pontos da documentação do usuário do Amazon EC2 como fat
 - Protocolo Network Block Device (NBD) — o anexo de disco que permitiu à Cognition manter seu design de armazenamento existente.
 - Virtual Network Computing (VNC) — o protocolo de área de trabalho remota por trás da visualização da área de trabalho.
 - Keyframes de vídeo e recuperação do decodificador — por que um quadro perdido pode tornar os quadros seguintes indecodificáveis.
+
+## 🔗 Conceitos
+- [Bare metal](/pt-br/concepts/cloud-infra/bare-metal.md)

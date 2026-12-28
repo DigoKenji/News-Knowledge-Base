@@ -42,6 +42,8 @@ concepts:
 - strangler-fig
 - data-governance-quality
 - microservices
+- agent-harness
+- data-model
 selected_by: architecture
 content: open
 complete: 'yes'
@@ -71,7 +73,7 @@ Before development starts, specialists spend months reconstructing what the syst
 
 > 🔎 Added context: The Strangler Fig pattern replaces a legacy system gradually, routing features one at a time to a new implementation until the old system can be switched off.
 
-The article works through four discovery steps for migrating an OFBiz-based system: understanding the business context, mapping module boundaries and the data model, planning a validation strategy, and deciding where to start. For each step it asks whether agentic tools make modernization cheaper and where human judgment and collaboration remain essential.
+The article works through four discovery steps for migrating an OFBiz-based system: understanding the business context, mapping module boundaries and the [data model](/concepts/data/data-model.md), planning a validation strategy, and deciding where to start. For each step it asks whether agentic tools make modernization cheaper and where human judgment and collaboration remain essential.
 
 OFBiz is an open-source ERP with modules for inventory management, accounting, order fulfillment, shipment, manufacturing and more. The authors analyzed the public project as of November 2026, so every finding can be checked against public code. Their business frame is a mid-size retailer running OFBiz largely as shipped. The retailer wants to add ship-from-store fulfillment, but every change to order handling takes weeks because orders, inventory and payments are built and released together.
 
@@ -181,7 +183,7 @@ The article lists five approaches to answering such questions:
 - **Specification-first testing.** Think through the rules from the business perspective, encode them as Gherkin/Cucumber scenarios, and let agents draft scenarios from a human-written specification. The article cites Bob Martin's 2026 livestream on this, and warns that agents should not be relied on to grasp the business requirements completely.
 
 #### Using discovery as the basis for tests
-The team should write down how each module of the replacement will be tested and what the intended business rules are. These specifications can serve as context for an agent harness that produces and runs test cases. They can also be reviewed with business experts so that product management and programmers agree on the requirements. At this stage agents reduce toil and highlight areas for closer examination, freeing people to evaluate requirements. They do not replace human judgment.
+The team should write down how each module of the replacement will be tested and what the intended business rules are. These specifications can serve as context for an [agent harness](/concepts/ai-ml/agent-harness.md) that produces and runs test cases. They can also be reviewed with business experts so that product management and programmers agree on the requirements. At this stage agents reduce toil and highlight areas for closer examination, freeing people to evaluate requirements. They do not replace human judgment.
 
 ## Core Problem Identification: Choosing Where to Start
 Once the business context, module boundaries and data flows are understood, the next question is where to start. The answer is rarely obvious, because many modules look important and almost every module depends on something else.
@@ -310,3 +312,5 @@ This is an interpretation, not the authors'. The article's method fits an archit
 - [Strangler fig migration](/concepts/architecture/strangler-fig.md)
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [Microservices](/concepts/architecture/microservices.md)
+- [Agent harness](/concepts/ai-ml/agent-harness.md)
+- [Data model (relational, document, graph)](/concepts/data/data-model.md)

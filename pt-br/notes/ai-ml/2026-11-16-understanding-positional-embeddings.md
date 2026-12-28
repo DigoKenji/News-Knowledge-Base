@@ -27,6 +27,7 @@ concepts:
 - kv-cache
 - embedding
 - caching
+- open-weight-model
 selected_by: discovery
 content: open
 notion_url: https://app.notion.com/p/41abaf74172d814881fcc33b2038e53a
@@ -107,3 +108,4 @@ Na galeria do autor, o RoPE completo em toda camada softmax continua sendo a esc
 ## 🔗 Conceitos
 - [Embedding](/pt-br/concepts/ai-ml/embedding.md)
 - [Cache (caching)](/pt-br/concepts/backend-systems/caching.md)
+- [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md)

@@ -19,7 +19,8 @@ source_type: blog
 published: '2026-12-08'
 domain: architecture
 subdomain: business-architecture
-concepts: []
+concepts:
+- architecture-governance
 selected_by: architecture-lane (PC run)
 content: member-session
 complete: 'yes'
@@ -144,3 +145,6 @@ O artigo não cita links.
 - Gestão de risco de modelos e validação de modelos em bancos — por que: os pontos do artigo sobre entender premissas e reutilizar modelos são centrais para a forma como instituições financeiras governam modelos.
 - Trajetórias de carreira de analistas quantitativos e a combinação de habilidades de finanças, matemática e programação — por que: para entender como a profissão é estruturada além deste artigo curto.
 - Comunidades de prática e aprendizado organizacional — por que: para ver como o compartilhamento de conhecimento entre especialidades é institucionalizado, algo que o artigo trata como parte da competência técnica.
+
+## 🔗 Conceitos
+- [Governança de arquitetura](/pt-br/concepts/architecture/architecture-governance.md)

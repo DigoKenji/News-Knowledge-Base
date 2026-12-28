@@ -29,6 +29,7 @@ concepts:
 - multi-agent-orchestration
 - ontology
 - semantic-layer
+- hallucination
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -97,7 +98,7 @@ James Kaplan, distinguished partner at McKinsey & Company, says that a year and 
 
 ## The flip side
 ### Hallucination and compounding inaccuracy
-Accuracy and hallucinations are a big problem for AI models in general, and in agentic systems with multiple LLM calls, inaccuracies can compound quickly. EY's Zakir Hussain, partner and Americas data and AI leader for industrials and energy, explains that all these models are probabilistic. When used for enterprise-level questions or decisions, "they start hallucinating because in many cases they don't understand or misinterpret the context." Generic training makes company-specific questions harder: "As soon as it becomes specific to a company, that's where things start going sideways."
+Accuracy and [hallucinations](/concepts/ai-ml/hallucination.md) are a big problem for AI models in general, and in agentic systems with multiple LLM calls, inaccuracies can compound quickly. EY's Zakir Hussain, partner and Americas data and AI leader for industrials and energy, explains that all these models are probabilistic. When used for enterprise-level questions or decisions, "they start hallucinating because in many cases they don't understand or misinterpret the context." Generic training makes company-specific questions harder: "As soon as it becomes specific to a company, that's where things start going sideways."
 
 ### Accuracy result
 According to a paper released at the end of 2025 by researchers at UC Santa Barbara and JP Morgan AI research, knowledge graphs improve accuracy by 26% or more over standard chain-of-thought baselines. The article gives no further detail on the benchmark, the tasks or the baselines, so treat the figure as the article reports it.
@@ -147,3 +148,4 @@ For a Staff Architect deciding how agents get enterprise context, the semantic l
 - [Multi-agent orchestration](/concepts/ai-ml/multi-agent-orchestration.md)
 - [Ontology](/concepts/data/ontology.md)
 - [Semantic layer](/concepts/data/semantic-layer.md)
+- [Hallucination](/concepts/ai-ml/hallucination.md)

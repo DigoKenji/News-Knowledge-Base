@@ -29,6 +29,7 @@ concepts:
 - data-governance-quality
 - ai-security
 - shadow-ai
+- architecture-governance
 selected_by: architecture-lane (PC run)
 content: member-session
 complete: 'yes'
@@ -152,7 +153,7 @@ The article closes by saying the five capabilities are interlinked. Strategy gui
 - [Technology Architecture](/foundations/technology-architecture.md) — the infrastructure section treats processing capacity as a constraint on which AI use cases can run.
 
 ## 🏛️ For Kenji
-Where this applies: when you advise on an AI initiative, the five capabilities give a checklist that goes beyond tool selection, covering strategy alignment, governance, skills, infrastructure and data, and value measurement. It maps to architecture governance (decision rights and approval rules) and to strategy and finance disciplines in your MBA (ROI and portfolio prioritisation). Question: for your own organisation, which of the five capabilities has evidence behind it, and which is only assumed? This is your interpretation, not the author's.
+Where this applies: when you advise on an AI initiative, the five capabilities give a checklist that goes beyond tool selection, covering strategy alignment, governance, skills, infrastructure and data, and value measurement. It maps to [architecture governance](/concepts/architecture/architecture-governance.md) (decision rights and approval rules) and to strategy and finance disciplines in your MBA (ROI and portfolio prioritisation). Question: for your own organisation, which of the five capabilities has evidence behind it, and which is only assumed? This is your interpretation, not the author's.
 
 ## 📚 Reading plan
 ### From the article
@@ -167,3 +168,4 @@ Where this applies: when you advise on an AI initiative, the five capabilities g
 - [Data governance and data quality](/concepts/data/data-governance-quality.md)
 - [AI security and adversarial machine learning](/concepts/security/ai-security.md)
 - [Shadow AI](/concepts/ai-ml/shadow-ai.md)
+- [Architecture governance](/concepts/architecture/architecture-governance.md)

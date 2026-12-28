@@ -23,6 +23,7 @@ subdomain: databases
 concepts:
 - consensus
 - object-storage
+- write-ahead-log
 selected_by: discovery
 content: open
 complete: 'yes'
@@ -176,3 +177,4 @@ Esta é a sua interpretação, não a do autor. Para um arquiteto que decide se 
 
 ## 🔗 Conceitos
 - [Armazenamento de objetos](/pt-br/concepts/cloud-infra/object-storage.md)
+- [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md)
