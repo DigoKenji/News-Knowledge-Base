@@ -57,6 +57,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Alucinação](/pt-br/concepts/ai-ml/hallucination.md) — **rascunho**
 - [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md) — **rascunho**
 - [Inferência local](/pt-br/concepts/ai-ml/local-inference.md) — **rascunho**
+- [Roteamento ciente do KV cache](/pt-br/concepts/ai-ml/kv-cache-aware-routing.md) — **rascunho**
 
 ## Recuperação e RAG
 
@@ -115,3 +116,4 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Drift de dados](/pt-br/concepts/ai-ml/data-drift.md)
 - [Humano no loop](/pt-br/concepts/ai-ml/human-in-the-loop.md) — **rascunho**
 - [Shadow AI](/pt-br/concepts/ai-ml/shadow-ai.md) — **rascunho**
+- [Gestão de risco de modelo](/pt-br/concepts/ai-ml/model-risk-management.md) — **rascunho**

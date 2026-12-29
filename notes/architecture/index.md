@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments](/notes/architecture/2026-12-29-separating-deterministic-and-probabilistic-tool-calls-enforc.md) — Separating deterministic tool calls from model output, with code enforcement, blocked every forbidden change in synthetic agent studies, though evidence is exploratory.
 - [The AI Change Radar for governing your portfolio and scaling value](/notes/architecture/2026-12-27-the-ai-change-radar-for-governing-your-portfolio-and-scaling.md) — Governing AI as a portfolio, with owners, readiness and verified outcomes, lets leaders decide what to scale, hold, redirect or stop.
 - [AI vendor dependence: Why the model is the wrong layer to rely on](/notes/architecture/2026-12-26-ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rel.md) — The model is the least defensible layer to bet on; the workflows built around it create the dependence that matters.
 - [The Enterprise Architect’s Paradox: Leading Through Influence, Not Authority](/notes/architecture/2026-12-25-the-enterprise-architects-paradox-leading-through-influence.md) — Enterprise architects lead through influence, credibility and consistency, because positional authority yields only superficial compliance.

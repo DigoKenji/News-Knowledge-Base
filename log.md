@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-29
+- **Creation:** Daily run (theme day: ai-ml): 3 notes (1 architecture-lane pick: arXiv 2612.45209 on enforcing deterministic and probabilistic tool-call controls in code, filed under software-architecture; 2 ai-ml theme picks: arXiv 2612.44307 on silent policy misses in cross-system AI workflows, and Cloudflare on TEPD disaggregation for multimodal LLM serving, chart values read from the images), 2 draft concepts (model-risk-management, kv-cache-aware-routing; taint-tracking mapped to information-flow-control, silent-policy-miss to silent-failure, tepd-disaggregation to prefill-decode-disaggregation; grader-false-acceptance not created, too narrow), 2 foundation candidates, 3 audio scripts + digest episode, digest /digests/daily/2026-12-29.md. Inbox empty; 2 Fetched Medium rows wait and were skipped again (scores 1 and 2); PC queue at 5, no refill (cursor stays 20). 467 discovery candidates scored (300 of them arXiv); no broken feeds, but the Netflix article page returned HTTP 403.
+
 ## 2026-12-28
 - **Review:** Monday review, digest /digests/review/2026-12-28.md: 18 notes last week (architecture lane 6/6, no empty theme slots, 0 Medium deep dives: both PC runs came back empty), recall questions on an architecture note of 4 Dec and a save of 10 Dec. No new articles.
 - **Review:** Certification checklist /reviews/2026-12-28-certification.md with 14 draft concepts from the daily runs of 22–27 Dec, waiting for Kenji.

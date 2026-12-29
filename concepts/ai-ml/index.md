@@ -57,6 +57,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Hallucination](/concepts/ai-ml/hallucination.md) — **draft**
 - [Open-weight model](/concepts/ai-ml/open-weight-model.md) — **draft**
 - [Local inference](/concepts/ai-ml/local-inference.md) — **draft**
+- [KV-cache-aware routing](/concepts/ai-ml/kv-cache-aware-routing.md) — **draft**
 
 ## Retrieval and RAG
 
@@ -115,3 +116,4 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Data drift](/concepts/ai-ml/data-drift.md)
 - [Human-in-the-loop](/concepts/ai-ml/human-in-the-loop.md) — **draft**
 - [Shadow AI](/concepts/ai-ml/shadow-ai.md) — **draft**
+- [Model risk management](/concepts/ai-ml/model-risk-management.md) — **draft**
