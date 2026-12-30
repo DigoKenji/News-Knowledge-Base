@@ -36,6 +36,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - ↗ [SLO error budget](/concepts/cloud-infra/slo-error-budget.md) — home: Cloud & Infrastructure
 - ↗ [Latent defect](/concepts/software-engineering/latent-defect.md) — home: Software Engineering Practice
 - [Fail-open validation](/concepts/backend-systems/fail-open-validation.md) — **draft**
+- [Bulkhead](/concepts/backend-systems/bulkhead.md) — **draft**
 
 ## Performance and scalability
 
@@ -56,6 +57,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - [Visibility timeout](/concepts/backend-systems/visibility-timeout.md) — **draft**
 - ↗ [Change data capture](/concepts/data/change-data-capture.md) — home: Data & Data Science
 - ↗ [Event-driven architecture](/concepts/architecture/event-driven-architecture.md) — home: Architecture
+- [Fan-out and fan-in](/concepts/backend-systems/fanout-fan-in.md) — **draft**
 
 ## APIs and protocols
 

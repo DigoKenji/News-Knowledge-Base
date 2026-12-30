@@ -12,6 +12,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 ## Arquitetura de negócios
 
 - [Ecossistema de plataforma](/pt-br/concepts/architecture/platform-ecosystem.md) — **rascunho**
+- [Gestão de processos de negócio](/pt-br/concepts/architecture/business-process-management.md) — **rascunho**
 
 ## Arquitetura de dados
 

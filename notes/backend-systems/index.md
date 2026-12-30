@@ -1,5 +1,7 @@
 # Notes — Backend & Systems Engineering
 
+- [FanOut and FanIn: Two Shapes of Distribution](/notes/backend-systems/2026-12-30-fanout-and-fanin-two-shapes-of-distribution.md) — Fanout and fan-in shape distributed work, and bounding branches, waits, retries and queued load keeps systems within capacity.
+- [How a shared merchant data service can degrade gracefully](/notes/backend-systems/2026-12-30-how-a-shared-merchant-data-service-can-degrade-gracefully.md) — A shared read service degrades gracefully only when every cache fallback is bounded, callers are isolated by business impact, and stale data is freshness-limited.
 - [Introducing global rate limiting](/notes/backend-systems/2026-12-23-introducing-global-rate-limiting.md) — Per-data-center rate limits miss distributed traffic, so Cloudflare counts globally and replicates only the keys that need it.
 - [How we swap the Paxos quorum behind every Lakebase Postgres commit](/notes/backend-systems/2026-12-23-how-we-swap-the-paxos-quorum-behind-every-lakebase-postgres.md) — Lakebase swaps safekeepers safely by versioning membership and fencing old quorums, so no committed WAL is lost.
 - [The Full Spectrum Of Data Consistency Models](/notes/backend-systems/2026-12-16-the-full-spectrum-of-data-consistency-models.md) — Consistency models are per-operation contracts for what replicated data may show, so guarantees must be chosen by consequence and verified along the whole path.

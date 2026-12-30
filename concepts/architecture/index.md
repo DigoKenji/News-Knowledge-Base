@@ -12,6 +12,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/archi
 ## Business architecture
 
 - [Platform ecosystem](/concepts/architecture/platform-ecosystem.md) — **draft**
+- [Business process management](/concepts/architecture/business-process-management.md) — **draft**
 
 ## Data architecture
 

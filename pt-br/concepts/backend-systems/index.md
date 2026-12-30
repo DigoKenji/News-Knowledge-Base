@@ -36,6 +36,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Orçamento de erros de SLO](/pt-br/concepts/cloud-infra/slo-error-budget.md) — origem: Nuvem e Infraestrutura
 - ↗ [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md) — origem: Práticas de Engenharia de Software
 - [Validação fail-open](/pt-br/concepts/backend-systems/fail-open-validation.md) — **rascunho**
+- [Bulkhead](/pt-br/concepts/backend-systems/bulkhead.md) — **rascunho**
 
 ## Desempenho e escalabilidade
 
@@ -56,6 +57,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Visibility timeout](/pt-br/concepts/backend-systems/visibility-timeout.md) — **draft**
 - ↗ [Captura de alterações de dados (CDC)](/pt-br/concepts/data/change-data-capture.md) — origem: Dados e Ciência de Dados
 - ↗ [Arquitetura orientada a eventos](/pt-br/concepts/architecture/event-driven-architecture.md) — origem: Arquitetura
+- [Fan-out e fan-in](/pt-br/concepts/backend-systems/fanout-fan-in.md) — **rascunho**
 
 ## APIs e protocolos
 
