@@ -1,5 +1,7 @@
 # Notas — Dados e Ciência de Dados
 
+- [Os Diferentes Formatos de Banco de Dados e Por Que Eles Existem](/pt-br/notes/data/2026-12-31-the-different-database-shapes-and-why-they-exist.md) — O formato do banco de dados deve seguir os padrões de acesso e quais fatos precisam mudar juntos, não os rótulos SQL ou NoSQL.
+- [Desconstruindo o Lakebase](/pt-br/notes/data/2026-12-31-deconstructing-lakebase.md) — O Lakebase separa o compute do Postgres do armazenamento no lake, permitindo branching instantâneo, redimensionamento online do buffer e leituras in-place no lakehouse.
 - [Um framework para anonimizar dados não estruturados](/pt-br/notes/data/2026-12-24-a-framework-for-anonymizing-unstructured-data.md) — A Meta reduz a identificabilidade de dados de texto para treinamento com um pipeline de seis etapas e, depois, certifica o risco residual de reidentificação contra um limite de 1%.
 - [Construindo um Ads Entity Graph em tempo real](/pt-br/notes/data/2026-12-24-building-a-real-time-ads-entity-graph.md) — O Ads Entity Graph da Netflix espelha entidades federadas no Neptune, permitindo travessias entre entidades que o GraphQL não consegue expressar.
 - [Do batch ao streaming: reaproveitando uma metodologia de migração na escala da Meta](/pt-br/notes/data/2026-12-17-from-batch-to-streaming-reusing-a-migration-methodology-at-m.md) — A Meta reaproveitou um playbook de migração em lote para pipelines de anúncios em streaming, mas o cutover, as verificações de correção e o rollback precisaram de um redesenho sensível ao tempo.

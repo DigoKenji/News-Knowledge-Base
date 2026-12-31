@@ -1,5 +1,7 @@
 # Notes — Data & Data Science
 
+- [The Different Database Shapes and Why They Exist](/notes/data/2026-12-31-the-different-database-shapes-and-why-they-exist.md) — Database shape should follow access patterns and which facts must change together, not SQL or NoSQL labels.
+- [Deconstructing Lakebase](/notes/data/2026-12-31-deconstructing-lakebase.md) — Lakebase separates Postgres compute from lake storage, enabling instant branching, online buffer resizing and in-place lakehouse reads.
 - [A Framework for Anonymizing Unstructured Data](/notes/data/2026-12-24-a-framework-for-anonymizing-unstructured-data.md) — Meta reduces identifiability of text training data with a six-step pipeline, then certifies residual re-identification risk against a 1% bar.
 - [Building a Real-Time Ads Entity Graph](/notes/data/2026-12-24-building-a-real-time-ads-entity-graph.md) — Netflix's Ads Entity Graph mirrors federated entities into Neptune, enabling cross-entity traversals GraphQL cannot express.
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](/notes/data/2026-12-17-from-batch-to-streaming-reusing-a-migration-methodology-at-m.md) — Meta reused a batch migration playbook for streaming ads pipelines, but cutover, correctness checks and rollback needed time-aware redesign.

@@ -58,6 +58,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Captura de alterações de dados (CDC)](/pt-br/concepts/data/change-data-capture.md) — origem: Dados e Ciência de Dados
 - ↗ [Arquitetura orientada a eventos](/pt-br/concepts/architecture/event-driven-architecture.md) — origem: Arquitetura
 - [Fan-out e fan-in](/pt-br/concepts/backend-systems/fanout-fan-in.md) — **rascunho**
+- [Outbox transacional](/pt-br/concepts/backend-systems/transactional-outbox.md) — **rascunho**
 
 ## APIs e protocolos
 

@@ -13,6 +13,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md) — **rascunho**
 - [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md) — **rascunho**
 - [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md) — **rascunho**
+- [Índice invertido](/pt-br/concepts/data/inverted-index.md) — **rascunho**
 
 ## Engenharia de dados
 

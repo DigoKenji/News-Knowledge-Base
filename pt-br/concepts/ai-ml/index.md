@@ -69,6 +69,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Grafo de conhecimento](/pt-br/concepts/data/knowledge-graph.md) — origem: Dados e Ciência de Dados
 - ↗ [Ontologia](/pt-br/concepts/data/ontology.md) — origem: Dados e Ciência de Dados
 - [Cross-encoder](/pt-br/concepts/ai-ml/cross-encoder.md) — **rascunho**
+- ↗ [Índice invertido](/pt-br/concepts/data/inverted-index.md) — origem: Dados e Ciência de Dados
 
 ## Agentes de IA
 

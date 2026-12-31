@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2026-12-31](/digests/daily/2026-12-31.md) — Data theme day: moving a 750 PB data lake to the cloud while running two lakes as one (Uber Engineering), choosing a database shape by access pattern (ByteByteGo), how Lakebase splits Postgres compute from lake storage (Databricks). 3 notes, 2 draft concepts
 - [2026-12-30](/digests/daily/2026-12-30.md) — Backend theme day: why AI agents make business process management a C-suite concern (CIO.com), containing cache-fallback cascades in a shared service with budgets and bulkheads (Grab Engineering), how fan-out and fan-in multiply and concentrate load (ByteByteGo). 3 notes, 3 draft concepts
 - [2026-12-29](/digests/daily/2026-12-29.md) — AI/ML theme day: enforcing agent tool-call controls in code for regulated work (arXiv), measuring silent policy misses when every layer reports success (arXiv), splitting multimodal LLM serving into tokenize, encode, prefill and decode stages (Cloudflare). 3 notes, 2 draft concepts
 - [2026-12-27](/digests/daily/2026-12-27.md) — Software engineering theme day: governing an AI portfolio with evidence gates and decision rights (CIO.com), ranking tech debt as a business case with six questions (InfoQ), a WebGPU library built so agents can test their own rendering (Vercel). 3 notes, 1 draft concept

@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud](/notes/architecture/2026-12-31-how-uber-migrated-1-5-million-cores-and-750-petabytes-of-dat.md) — Uber moved its 750 PB batch data lake to GCP by running two lakes as one namespace, with per-dataset replication and single write authority.
 - [Why AI has elevated business process management to the C-suite](/notes/architecture/2026-12-30-why-ai-has-elevated-business-process-management-to-the-c-sui.md) — Agentic AI makes business process redesign and governance a C-suite responsibility, because agents need an accurate picture of how work actually runs.
 - [Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments](/notes/architecture/2026-12-29-separating-deterministic-and-probabilistic-tool-calls-enforc.md) — Separating deterministic tool calls from model output, with code enforcement, blocked every forbidden change in synthetic agent studies, though evidence is exploratory.
 - [The AI Change Radar for governing your portfolio and scaling value](/notes/architecture/2026-12-27-the-ai-change-radar-for-governing-your-portfolio-and-scaling.md) — Governing AI as a portfolio, with owners, readiness and verified outcomes, lets leaders decide what to scale, hold, redirect or stop.

@@ -158,3 +158,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - Business process management — first seen in [Why AI has elevated business process management to the C-suite](/notes/architecture/2026-12-30-why-ai-has-elevated-business-process-management-to-the-c-sui.md)
 - Process context — first seen in [Why AI has elevated business process management to the C-suite](/notes/architecture/2026-12-30-why-ai-has-elevated-business-process-management-to-the-c-sui.md)
 - Digital twin of the organization — first seen in [Why AI has elevated business process management to the C-suite](/notes/architecture/2026-12-30-why-ai-has-elevated-business-process-management-to-the-c-sui.md)
+- Data lake — first seen in [How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud](/notes/architecture/2026-12-31-how-uber-migrated-1-5-million-cores-and-750-petabytes-of-dat.md)
+- Hybrid cloud — first seen in [How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud](/notes/architecture/2026-12-31-how-uber-migrated-1-5-million-cores-and-750-petabytes-of-dat.md)
+- Data replication — first seen in [How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud](/notes/architecture/2026-12-31-how-uber-migrated-1-5-million-cores-and-750-petabytes-of-dat.md)

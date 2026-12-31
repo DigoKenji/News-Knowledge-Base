@@ -13,6 +13,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Content-addressed storage](/concepts/data/content-addressed-storage.md) — **draft**
 - [Optimistic concurrency](/concepts/data/optimistic-concurrency.md) — **draft**
 - [Write-ahead log](/concepts/data/write-ahead-log.md) — **draft**
+- [Inverted index](/concepts/data/inverted-index.md) — **draft**
 
 ## Data engineering
 

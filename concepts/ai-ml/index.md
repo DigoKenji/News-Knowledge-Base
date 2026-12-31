@@ -69,6 +69,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - ↗ [Knowledge graph](/concepts/data/knowledge-graph.md) — home: Data & Data Science
 - ↗ [Ontology](/concepts/data/ontology.md) — home: Data & Data Science
 - [Cross-encoder](/concepts/ai-ml/cross-encoder.md) — **draft**
+- ↗ [Inverted index](/concepts/data/inverted-index.md) — home: Data & Data Science
 
 ## AI agents
 

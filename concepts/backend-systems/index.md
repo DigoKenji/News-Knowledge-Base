@@ -58,6 +58,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - ↗ [Change data capture](/concepts/data/change-data-capture.md) — home: Data & Data Science
 - ↗ [Event-driven architecture](/concepts/architecture/event-driven-architecture.md) — home: Architecture
 - [Fan-out and fan-in](/concepts/backend-systems/fanout-fan-in.md) — **draft**
+- [Transactional outbox](/concepts/backend-systems/transactional-outbox.md) — **draft**
 
 ## APIs and protocols
 
