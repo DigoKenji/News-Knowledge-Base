@@ -23,6 +23,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Delta Sync](/concepts/data/delta-sync.md)
 - [Schema evolution and data compatibility](/concepts/data/schema-evolution.md) — **draft**
 - [Time travel](/concepts/data/time-travel.md) — **draft**
+- ↗ [Reconciliation](/concepts/backend-systems/reconciliation.md) — home: Backend & Systems Engineering
 
 ## Analytics and warehousing
 

@@ -23,6 +23,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Sincronização Delta](/pt-br/concepts/data/delta-sync.md)
 - [Evolução de schema e compatibilidade de dados](/pt-br/concepts/data/schema-evolution.md) — **rascunho**
 - [Viagem no tempo](/pt-br/concepts/data/time-travel.md) — **rascunho**
+- ↗ [Conciliação](/pt-br/concepts/backend-systems/reconciliation.md) — origem: Engenharia de Backend e Sistemas
 
 ## Analytics e data warehousing
 

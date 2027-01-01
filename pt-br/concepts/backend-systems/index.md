@@ -16,6 +16,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Armazenamento endereçado por conteúdo](/pt-br/concepts/data/content-addressed-storage.md) — origem: Dados e Ciência de Dados
 - ↗ [Concorrência otimista](/pt-br/concepts/data/optimistic-concurrency.md) — origem: Dados e Ciência de Dados
 - ↗ [Log de escrita antecipada (write-ahead log)](/pt-br/concepts/data/write-ahead-log.md) — origem: Dados e Ciência de Dados
+- [Conciliação](/pt-br/concepts/backend-systems/reconciliation.md) — **rascunho**
 
 ## Confiabilidade e resiliência
 
@@ -37,6 +38,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Defeito latente](/pt-br/concepts/software-engineering/latent-defect.md) — origem: Práticas de Engenharia de Software
 - [Validação fail-open](/pt-br/concepts/backend-systems/fail-open-validation.md) — **rascunho**
 - [Bulkhead](/pt-br/concepts/backend-systems/bulkhead.md) — **rascunho**
+- [Drenagem de tráfego](/pt-br/concepts/backend-systems/traffic-drain.md) — **rascunho**
 
 ## Desempenho e escalabilidade
 

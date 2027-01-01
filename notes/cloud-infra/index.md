@@ -1,5 +1,7 @@
 # Notes — Cloud & Infrastructure
 
+- [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](/notes/cloud-infra/2027-01-01-re-architecting-githubs-dns-building-a-simpler-more-resilien.md) — GitHub consolidated its DNS onto one PowerDNS stack that answers from locally replicated state instead of zone transfers.
+- [How Uber Validates Failover Resilience In Production](/notes/cloud-infra/2027-01-01-how-uber-validates-failover-resilience-in-production.md) — Uber validates failover capacity by automating live-traffic load tests per service in production, with a PID controller and layered safety checks.
 - [Building partition-aware infrastructure as code for the AWS European Sovereign Cloud](/notes/cloud-infra/2026-12-25-building-partition-aware-infrastructure-as-code-for-the-aws.md) — Partition-aware infrastructure code lets one CDK or Terraform codebase and pipeline deploy to both AWS partitions without hardcoded ARNs or long-lived keys.
 - [Observing BGP during an RPKI outage](/notes/cloud-infra/2026-12-25-observing-bgp-during-an-rpki-outage.md) — The article argues failing open on NotFound is the safest RPKI design, shown by a November 2026 RIPE NCC certificate incident.
 - [How Meltwater boosted Elasticsearch performance with AWS Graviton4](/notes/cloud-infra/2026-12-18-how-meltwater-boosted-elasticsearch-performance-with-aws-gra.md) — Meltwater moved its Elasticsearch warm tier from I3en to Graviton4 I8ge instances, cutting nodes 13 percent with zero code changes.

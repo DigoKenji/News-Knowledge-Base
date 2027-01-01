@@ -16,6 +16,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - ↗ [Content-addressed storage](/concepts/data/content-addressed-storage.md) — home: Data & Data Science
 - ↗ [Optimistic concurrency](/concepts/data/optimistic-concurrency.md) — home: Data & Data Science
 - ↗ [Write-ahead log](/concepts/data/write-ahead-log.md) — home: Data & Data Science
+- [Reconciliation](/concepts/backend-systems/reconciliation.md) — **draft**
 
 ## Reliability and resilience
 
@@ -37,6 +38,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - ↗ [Latent defect](/concepts/software-engineering/latent-defect.md) — home: Software Engineering Practice
 - [Fail-open validation](/concepts/backend-systems/fail-open-validation.md) — **draft**
 - [Bulkhead](/concepts/backend-systems/bulkhead.md) — **draft**
+- [Traffic drain](/concepts/backend-systems/traffic-drain.md) — **draft**
 
 ## Performance and scalability
 
