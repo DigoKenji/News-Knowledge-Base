@@ -1,5 +1,6 @@
 # Notes — Architecture
 
+- [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](/notes/architecture/2027-01-02-the-rise-of-the-streamhouse-idea-trade-offs-and-evolution.md) — Modelling streams as queryable tables with a changelog, tiered to open table formats, can replace a chain of separate streaming and batch systems.
 - [Is Your Approved Architecture Still Valid? Managing Dependencies Beyond the Architecture Review](/notes/architecture/2027-01-01-is-your-approved-architecture-still-valid-managing-dependenc.md) — A shared API version cannot be retired on traffic alone; confirm every dependent owner, recovery procedure and unresolved payment first.
 - [How Uber Migrated 1.5 Million cores and 750 Petabytes of Datalake to the Cloud](/notes/architecture/2026-12-31-how-uber-migrated-1-5-million-cores-and-750-petabytes-of-dat.md) — Uber moved its 750 PB batch data lake to GCP by running two lakes as one namespace, with per-dataset replication and single write authority.
 - [Why AI has elevated business process management to the C-suite](/notes/architecture/2026-12-30-why-ai-has-elevated-business-process-management-to-the-c-sui.md) — Agentic AI makes business process redesign and governance a C-suite responsibility, because agents need an accurate picture of how work actually runs.

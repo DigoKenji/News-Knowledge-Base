@@ -24,6 +24,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/data.
 - [Schema evolution and data compatibility](/concepts/data/schema-evolution.md) — **draft**
 - [Time travel](/concepts/data/time-travel.md) — **draft**
 - ↗ [Reconciliation](/concepts/backend-systems/reconciliation.md) — home: Backend & Systems Engineering
+- [Stream-table duality](/concepts/data/stream-table-duality.md) — **draft**
 
 ## Analytics and warehousing
 

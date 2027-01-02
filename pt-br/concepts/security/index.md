@@ -49,6 +49,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Inferência de pertencimento](/pt-br/concepts/security/membership-inference.md) — **rascunho**
 - [Guarda de chamadas de ferramenta](/pt-br/concepts/security/tool-call-guard.md) — **rascunho**
 - ↗ [Raciocínio automatizado](/pt-br/concepts/software-engineering/automated-reasoning.md) — origem: Práticas de Engenharia de Software
+- ↗ [Skill de agente](/pt-br/concepts/ai-ml/agent-skill.md) — origem: Engenharia de IA/ML
 
 ## Segurança em nuvem
 

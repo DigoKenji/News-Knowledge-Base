@@ -12,6 +12,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Treino vs inferência](/pt-br/concepts/ai-ml/training-vs-inference.md) — core
 - [Aprendizado não supervisionado e auto-supervisionado](/pt-br/concepts/ai-ml/unsupervised-learning.md) — core
 - [Regularização e o trade-off viés-variância](/pt-br/concepts/ai-ml/regularization.md) — **rascunho**
+- [Atribuição de crédito](/pt-br/concepts/ai-ml/credit-assignment.md) — **rascunho**
 
 ## ML clássico
 
@@ -58,6 +59,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Modelo de pesos abertos](/pt-br/concepts/ai-ml/open-weight-model.md) — **rascunho**
 - [Inferência local](/pt-br/concepts/ai-ml/local-inference.md) — **rascunho**
 - [Roteamento ciente do KV cache](/pt-br/concepts/ai-ml/kv-cache-aware-routing.md) — **rascunho**
+- [Otimização direta de preferência (DPO)](/pt-br/concepts/ai-ml/direct-preference-optimization.md) — **rascunho**
 
 ## Recuperação e RAG
 
@@ -89,6 +91,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Guarda de chamadas de ferramenta](/pt-br/concepts/security/tool-call-guard.md) — origem: Cibersegurança
 - [Ralph loop](/pt-br/concepts/ai-ml/ralph-loop.md) — **rascunho**
 - [Ciclo de verificação](/pt-br/concepts/ai-ml/verification-loop.md) — **rascunho**
+- [Skill de agente](/pt-br/concepts/ai-ml/agent-skill.md) — **rascunho**
 
 ## Avaliação
 

@@ -61,6 +61,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/backe
 - ↗ [Event-driven architecture](/concepts/architecture/event-driven-architecture.md) — home: Architecture
 - [Fan-out and fan-in](/concepts/backend-systems/fanout-fan-in.md) — **draft**
 - [Transactional outbox](/concepts/backend-systems/transactional-outbox.md) — **draft**
+- ↗ [Stream-table duality](/concepts/data/stream-table-duality.md) — home: Data & Data Science
 
 ## APIs and protocols
 

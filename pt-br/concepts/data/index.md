@@ -24,6 +24,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - [Evolução de schema e compatibilidade de dados](/pt-br/concepts/data/schema-evolution.md) — **rascunho**
 - [Viagem no tempo](/pt-br/concepts/data/time-travel.md) — **rascunho**
 - ↗ [Conciliação](/pt-br/concepts/backend-systems/reconciliation.md) — origem: Engenharia de Backend e Sistemas
+- [Dualidade stream-tabela](/pt-br/concepts/data/stream-table-duality.md) — **rascunho**
 
 ## Analytics e data warehousing
 

@@ -1,5 +1,6 @@
 # Daily digests
 
+- [2027-01-02](/digests/daily/2027-01-02.md) — Security theme day: storing streams as queryable tables, the streamhouse (InfoQ), a campaign of about 10,000 malicious agent skills on skills.sh (JFrog), agents that create their own need for sensitive access (arXiv). 3 notes, 4 draft concepts
 - [2027-01-01](/digests/daily/2027-01-01.md) — Cloud theme day: when a shared API version can really be retired (Architecture & Governance), rebuilding GitHub’s internal DNS on one PowerDNS stack (GitHub), testing failover capacity with live traffic (Uber Engineering). 3 notes, 2 draft concepts
 - [2026-12-31](/digests/daily/2026-12-31.md) — Data theme day: moving a 750 PB data lake to the cloud while running two lakes as one (Uber Engineering), choosing a database shape by access pattern (ByteByteGo), how Lakebase splits Postgres compute from lake storage (Databricks). 3 notes, 2 draft concepts
 - [2026-12-30](/digests/daily/2026-12-30.md) — Backend theme day: why AI agents make business process management a C-suite concern (CIO.com), containing cache-fallback cascades in a shared service with budgets and bulkheads (Grab Engineering), how fan-out and fan-in multiply and concentrate load (ByteByteGo). 3 notes, 3 draft concepts

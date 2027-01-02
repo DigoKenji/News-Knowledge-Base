@@ -61,6 +61,7 @@ Agrupados por subdomínio, conforme a taxonomia da [página do domínio](/pt-br/
 - ↗ [Arquitetura orientada a eventos](/pt-br/concepts/architecture/event-driven-architecture.md) — origem: Arquitetura
 - [Fan-out e fan-in](/pt-br/concepts/backend-systems/fanout-fan-in.md) — **rascunho**
 - [Outbox transacional](/pt-br/concepts/backend-systems/transactional-outbox.md) — **rascunho**
+- ↗ [Dualidade stream-tabela](/pt-br/concepts/data/stream-table-duality.md) — origem: Dados e Ciência de Dados
 
 ## APIs e protocolos
 

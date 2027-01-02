@@ -164,3 +164,6 @@ Seed list from the MBA syllabus (2026-11-18). Daily runs append terms they meet 
 - API retirement — first seen in [Is Your Approved Architecture Still Valid? Managing Dependencies Beyond the Architecture Review](/notes/architecture/2027-01-01-is-your-approved-architecture-still-valid-managing-dependenc.md)
 - Rollback plan — first seen in [Is Your Approved Architecture Still Valid? Managing Dependencies Beyond the Architecture Review](/notes/architecture/2027-01-01-is-your-approved-architecture-still-valid-managing-dependenc.md)
 - Approved design — first seen in [Is Your Approved Architecture Still Valid? Managing Dependencies Beyond the Architecture Review](/notes/architecture/2027-01-01-is-your-approved-architecture-still-valid-managing-dependenc.md)
+- Changelog — first seen in [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](/notes/architecture/2027-01-02-the-rise-of-the-streamhouse-idea-trade-offs-and-evolution.md)
+- Write-ahead log — first seen in [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](/notes/architecture/2027-01-02-the-rise-of-the-streamhouse-idea-trade-offs-and-evolution.md)
+- Data lakehouse — first seen in [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](/notes/architecture/2027-01-02-the-rise-of-the-streamhouse-idea-trade-offs-and-evolution.md)

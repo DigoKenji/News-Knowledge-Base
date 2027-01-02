@@ -12,6 +12,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Training vs inference](/concepts/ai-ml/training-vs-inference.md) — core
 - [Unsupervised and self-supervised learning](/concepts/ai-ml/unsupervised-learning.md) — core
 - [Regularization and the bias-variance trade-off](/concepts/ai-ml/regularization.md) — **draft**
+- [Credit assignment](/concepts/ai-ml/credit-assignment.md) — **draft**
 
 ## Classical ML
 
@@ -58,6 +59,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - [Open-weight model](/concepts/ai-ml/open-weight-model.md) — **draft**
 - [Local inference](/concepts/ai-ml/local-inference.md) — **draft**
 - [KV-cache-aware routing](/concepts/ai-ml/kv-cache-aware-routing.md) — **draft**
+- [Direct preference optimization (DPO)](/concepts/ai-ml/direct-preference-optimization.md) — **draft**
 
 ## Retrieval and RAG
 
@@ -89,6 +91,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/ai-ml
 - ↗ [Tool-call guard](/concepts/security/tool-call-guard.md) — home: Cybersecurity
 - [Ralph loop](/concepts/ai-ml/ralph-loop.md) — **draft**
 - [Verification loop](/concepts/ai-ml/verification-loop.md) — **draft**
+- [Agent skill](/concepts/ai-ml/agent-skill.md) — **draft**
 
 ## Evaluation
 

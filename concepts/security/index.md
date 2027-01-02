@@ -49,6 +49,7 @@ Grouped by subdomain, following the taxonomy on the [domain page](/domains/secur
 - [Membership inference](/concepts/security/membership-inference.md) — **draft**
 - [Tool-call guard](/concepts/security/tool-call-guard.md) — **draft**
 - ↗ [Automated reasoning](/concepts/software-engineering/automated-reasoning.md) — home: Software Engineering Practice
+- ↗ [Agent skill](/concepts/ai-ml/agent-skill.md) — home: AI/ML Engineering
 
 ## Cloud security
 
